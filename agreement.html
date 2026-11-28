@@ -8,6 +8,16 @@
     name="description"
     content="Standard Fee Agreement and commercial engagement terms for The Beachwood Helix Corporation (Beachwood Quantum)."
   />
+  <link rel="canonical" href="https://beachwoodquantum.com/agreement.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="theme-color" content="#1d3c45" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Beachwood Quantum | Beachwood Helix Corporation" />
+  <meta property="og:url" content="https://beachwoodquantum.com/agreement.html" />
+  <meta property="og:title" content="Fee Agreement &amp; Commercial Engagement Terms | The Beachwood Helix Corporation" />
+  <meta property="og:description" content="Published nine-section commercial engagement and transaction fee terms for The Beachwood Helix Corporation." />
+  <meta property="og:image" content="https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <style>
     :root {
       --bg: #faf9f6;
@@ -673,9 +683,21 @@
           <li>
             <span class="sub-marker">(b)</span>
             &ldquo;Prior Relationship&rdquo; shall mean any entity, opportunity, sale, transaction,
-            funding or other agreement with which Client or any of its representatives has a prior
-            business relationship or of which Client or any of its representatives is aware prior to
-            or as of the date Provider introduces such party to Client.
+            funding or other agreement with which Client or any of its representatives has an
+            active, documented prior business relationship or substantive prior discussions as of
+            the date Provider introduces such party to Client.
+          </li>
+          <li>
+            <span class="sub-marker">(c)</span>
+            <strong>Introduction &amp; Registration Protocol.</strong> To register a prospective
+            party as an Interested Party under this Agreement, Provider shall deliver written notice
+            (including by email) to an authorized representative of Client identifying the entity
+            prior to or contemporaneously with initiating substantive discussions. Client shall have
+            five (5) business days following receipt of such written notice to notify Provider in
+            writing, with reasonable confirmation, if a Prior Relationship exists under Section
+            2(b). Absent timely written objection within such five (5) business day period, the
+            identified entity shall be deemed a registered Interested Party for all purposes under
+            this Agreement.
           </li>
         </ul>
       </div>
@@ -685,7 +707,8 @@
         <ul class="subclauses">
           <li>
             <span class="sub-marker">(a)</span>
-            In consideration of the Services, Client agrees to pay Provider on the following schedule:
+            In consideration of the Services, Client agrees to pay Provider on the following
+            schedule (the &ldquo;Retainer Fees&rdquo;):
             <ul class="roman-list">
               <li>
                 <span class="roman-marker">(i)</span>
@@ -706,9 +729,9 @@
           </li>
           <li>
             <span class="sub-marker">(b)</span>
-            Client shall pay a cash fee to Provider (the &ldquo;Provider&rsquo;s Fee&rdquo;) equal
-            to (i) <strong>three percent (3.0%)</strong> of Consideration (as defined in Section
-            3(d)).
+            Client shall pay a cash transaction fee to Provider (the &ldquo;Provider&rsquo;s
+            Fee&rdquo;) equal to <strong>three percent (3.0%)</strong> of Consideration (as defined
+            in Section 3(d)).
           </li>
           <li>
             <span class="sub-marker">(c)</span>
@@ -720,9 +743,10 @@
             Provider&rsquo;s Fee derived from such Deferred Consideration until such time as the
             Deferred Consideration is actually paid to the Interested Party. No other fee (including
             any expense or cost incurred by Provider with respect to the Interested Party or pursuant
-            to this Agreement) other than the Provider&rsquo;s Fee shall be payable to Provider by
-            Client without express written approval of each such fee by Client. The Provider&rsquo;s
-            Fee and payment thereof is expressly contingent upon the Closing of the Transaction.
+            to this Agreement) other than the Retainer Fees set forth in Section 3(a) and the
+            Provider&rsquo;s Fee set forth in Section 3(b) shall be payable to Provider by Client
+            without express written approval of each such fee by Client. Payment of the
+            Provider&rsquo;s Fee is expressly contingent upon the Closing of the Transaction.
           </li>
           <li>
             <span class="sub-marker">(d)</span>
@@ -1175,18 +1199,26 @@
         const dateStr = formatDisplayDate(dateInput.value);
         const govState = stateInput.value.trim() || "To be confirmed by counsel";
 
-        const subject = encodeURIComponent(`Executed Fee Agreement — ${org}`);
-        const body = encodeURIComponent(
+        const rawSubject = `Executed Fee Agreement — ${org}`;
+        const rawBody =
           `The Beachwood Helix Corporation Mandate Desk,\n\n` +
           `Attached / ready for countersignature is the executed Fee Agreement for ${org}.\n\n` +
           `Effective Date: ${dateStr}\n` +
           `Authorized Signatory: ${name}${title ? " (" + title + ")" : ""}\n` +
           `Governing Law Preference: ${govState}\n\n` +
-          `Please attach the saved PDF copy and reply with countersignature and direct settlement instructions.`
-        );
+          `Please attach the saved PDF copy and reply with countersignature and direct settlement instructions.`;
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard
+            .writeText(`To: joshua@beachwoodquantum.com\nSubject: ${rawSubject}\n\n${rawBody}`)
+            .catch(() => {});
+        }
+
+        const subject = encodeURIComponent(rawSubject);
+        const body = encodeURIComponent(rawBody);
 
         statusEl.textContent =
-          "Prepared execution notice email to joshua@beachwoodquantum.com. Attach your saved PDF copy before sending.";
+          "Prepared execution email to joshua@beachwoodquantum.com (and copied text to clipboard for browser webmail). Attach your saved PDF copy before sending.";
         window.location.href = `mailto:joshua@beachwoodquantum.com?subject=${subject}&body=${body}`;
       });
 

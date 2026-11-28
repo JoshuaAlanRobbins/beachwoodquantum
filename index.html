@@ -6,8 +6,21 @@
   <title>Beachwood Quantum | Beachwood Helix Corporation</title>
   <meta
     name="description"
-    content="Beachwood Quantum and Beachwood Helix Corporation — twelve years of disciplined oil and gas execution, Full Principal Recovery underwriting, published commercial advisory terms, and the 515,000-asset GEM System."
+    content="Beachwood Quantum and Beachwood Helix Corporation — twelve years building billion-dollar energy platforms, aligning banking capital, Lower 48 operators, and quantum/compute leadership around Full Principal Recovery and real-world commercial execution."
   />
+  <link rel="canonical" href="https://beachwoodquantum.com/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="theme-color" content="#1d3c45" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Beachwood Quantum | Beachwood Helix Corporation" />
+  <meta property="og:url" content="https://beachwoodquantum.com/" />
+  <meta property="og:title" content="Beachwood Quantum | Energy Capital &amp; Frontier Compute Commercialization" />
+  <meta property="og:description" content="Twelve years building billion-dollar energy platforms—aligning banking capital, Lower 48 operators, and quantum/compute leadership around Full Principal Recovery and contract-ready execution." />
+  <meta property="og:image" content="https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Beachwood Quantum | Energy Capital &amp; Frontier Compute Commercialization" />
+  <meta name="twitter:description" content="Aligned energy underwriting across 515,000 Lower 48 assets and executive commercialization for quantum and frontier compute teams." />
+  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg" />
   <style>
     :root {
       --bg: #faf9f6;
@@ -880,12 +893,127 @@
       margin: 0.25rem 0;
     }
 
+    /* Mobile Nav Toggle */
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.75rem;
+      cursor: pointer;
+    }
+
+    /* Section 03: Dual-Track Commercialization Architecture */
+    .track-divider {
+      margin: 2.35rem 0 1.5rem 0;
+      padding-top: 2rem;
+      border-top: 2px solid var(--accent);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      scroll-margin-top: 92px;
+    }
+
+    .track-divider h3 {
+      font-size: 1.42rem;
+      margin: 0 0 0.35rem 0;
+    }
+
+    .track-divider p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 66ch;
+      font-size: 0.95rem;
+    }
+
+    .commercialization-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .track-badge {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.6rem;
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Section 04: Commercial vs. Frontier Research Firewall Labels */
+    .division-tier-label {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem 1rem;
+      margin: 1.85rem 0 0.95rem 0;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    .division-tier-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .division-tier-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .division-tier-label.tier-frontier .division-tier-title {
+      color: var(--brass);
+    }
+
+    /* Mandate Desk Webmail Fallback Row */
+    .direct-contact-strip {
+      margin-top: 0.95rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem 1.25rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.81rem;
+      color: var(--muted);
+    }
+
+    .direct-contact-strip button {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
     @media (max-width: 920px) {
       .hero-grid,
       .recovery-layout,
       .card-grid-2,
       .card-grid-3,
       .engagement-grid,
+      .commercialization-grid,
       .repo-grid,
       .intake-grid {
         grid-template-columns: 1fr;
@@ -903,6 +1031,25 @@
 
       h1 {
         font-size: 1.98rem;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-toggle {
+        display: inline-block;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0.7rem;
+        padding-top: 0.85rem;
+        border-top: 1px solid var(--border);
+      }
+
+      .nav-links.is-open {
+        display: flex;
       }
     }
 
@@ -925,12 +1072,21 @@
         <span class="brand-title">Beachwood Quantum</span>
         <span class="brand-sub">Beachwood Helix Corporation</span>
       </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
+      <button
+        type="button"
+        class="nav-toggle"
+        id="bw-nav-toggle"
+        aria-expanded="false"
+        aria-controls="bw-primary-nav"
+      >
+        Menu
+      </button>
+      <nav class="nav-links" id="bw-primary-nav" aria-label="Primary Navigation">
         <a href="#evolution">2014&ndash;2026 Arc</a>
         <a href="#recovery">Principal Recovery</a>
-        <a href="#mandate">Commercial Terms</a>
-        <a href="#repository">Four Divisions</a>
-        <a href="gem.html">GEM System</a>
+        <a href="#mandate">Energy Terms</a>
+        <a href="#commercialization">Tech Commercialization</a>
+        <a href="gem.html">GEM Assets</a>
         <a href="#contact">Mandate Desk</a>
       </nav>
     </div>
@@ -942,18 +1098,22 @@
       <div class="container">
         <div class="hero-grid">
           <div>
-            <p class="eyebrow">Beachwood Helix Corporation &bull; 2014&ndash;2026</p>
-            <h1>Twelve years building energy platforms&mdash;now mapped across 515,000 Lower 48 assets.</h1>
+            <p class="eyebrow">Beachwood Helix Corporation &bull; Energy Capital &amp; Frontier Compute</p>
+            <h1>Twelve years building billion-dollar energy platforms&mdash;now bridging 515,000 Lower 48 assets with frontier computation.</h1>
             <p class="lead">
               From a single operating client in 2014 to multi-billion-dollar oil enterprises and a
-              nationwide mapped asset system, Beachwood Helix Corporation aligns banking capital and
-              professional regional operators around one transparent standard:
-              <strong>Full Principal Recovery</strong>.
+              nationwide mapped asset system, Beachwood Helix Corporation aligns banking capital,
+              regional operators, and quantum and compute C-suites around one transparent standard:
+              <strong>Full Principal Recovery</strong> and contract-ready industrial execution.
             </p>
             <div class="hero-actions">
-              <a href="#mandate" class="btn btn-primary">Review Commercial Terms</a>
-              <a href="gem.html" class="btn btn-secondary">Explore the GEM System</a>
+              <a href="#mandate" class="btn btn-primary">Energy &amp; Capital Terms</a>
+              <a href="#commercialization" class="btn btn-secondary">Quantum &amp; Tech Commercialization</a>
             </div>
+            <p class="visual-caption" style="margin-top: 0.9rem;">
+              Inspect the mapped asset layer directly:
+              <a href="gem.html"><strong>Explore the 515,000-Asset GEM Prototype &rarr;</strong></a>
+            </p>
           </div>
 
           <!-- Context-First Strategy Growth Trajectory SVG -->
@@ -1025,32 +1185,19 @@
         <div class="record-strip" aria-label="Institutional Track Record Summary">
           <div class="record-item">
             <div class="record-num mono">12+ Years</div>
-            <div class="record-label">Multi-basin execution across operating oil &amp; gas companies</div>
+            <div class="record-label">Multi-basin execution across operating oil &amp; gas enterprises and institutional mandates</div>
           </div>
           <div class="record-item">
             <div class="record-num mono">$0 &rarr; $1B+</div>
-            <div class="record-label">Multiple enterprises built from zero assets, each delivering multi-million-dollar returns</div>
+            <div class="record-label">Multiple energy enterprises built from zero assets, delivering institutional-scale returns</div>
           </div>
           <div class="record-item">
             <div class="record-num mono">515,000+</div>
-            <div class="record-label">Individually mapped Lower 48 API well files inside the GEM framework</div>
+            <div class="record-label">Individually mapped Lower 48 API well files inside the GEM underwriting framework</div>
           </div>
           <div class="record-item">
-            <div class="record-num mono">~2,000</div>
-            <div class="record-label">
-              Global readers of
-              <a
-                href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
-                target="_blank"
-                rel="noopener noreferrer"
-              ><em>Energy For Everyone</em></a>, growing organically on LinkedIn
-              (<a
-                href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
-                target="_blank"
-                rel="noopener noreferrer"
-                style="white-space:nowrap;"
-              >Subscribe&nbsp;&nearr;</a>)
-            </div>
+            <div class="record-num mono">12&ndash;22 Mo</div>
+            <div class="record-label">Verified principal recovery benchmarks across conventional workover and buy-and-hold mandates</div>
           </div>
         </div>
       </div>
@@ -1200,36 +1347,40 @@
       </div>
     </section>
 
-    <!-- Section 3: Index 01 Published Commercial Engagement Architecture -->
+    <!-- Section 3: Published Commercial Architecture (Track 01 + Track 02) -->
     <section id="mandate">
       <div class="container">
         <div class="mandate-shell">
           <div class="mandate-header">
             <div>
-              <p class="eyebrow">Section 03 &bull; Index 01 &bull; Cumulative Engagement Architecture</p>
+              <p class="eyebrow">Section 03 &bull; Published Commercial Architecture</p>
               <h2>Published Terms. Sovereign Execution.</h2>
               <p>
-                Beachwood Helix Corporation publishes a three-stage cumulative engagement
-                progression&mdash;examine the underwriting math on Beachwood&rsquo;s own benchmark
-                deals first, apply that exact lens to a live asset you bring, or retain ongoing
-                multi-basin strategic execution.
+                Beachwood Helix Corporation operates two distinct commercial desks with published
+                scopes and finite timelines&mdash;one for <strong>energy operators and capital
+                allocators</strong> underwriting physical assets, and one for <strong>quantum,
+                compute, and deep-tech leadership teams</strong> structuring bankable industrial
+                contracts.
               </p>
             </div>
             <a href="agreement.html" class="btn btn-secondary">Review Full Agreement</a>
           </div>
 
           <div class="mandate-anchor-bar" aria-label="Direct Engagement Links">
-            <span class="mandate-anchor-label">Direct Index:</span>
-            <a href="#briefing" data-jump-engagement="briefing">01 &middot; Deal-Math Briefing ($2,000)</a>
-            <a href="#blueprint" data-jump-engagement="blueprint">02 &middot; Single-Asset Blueprint ($5,000)</a>
-            <a href="#retainer" data-jump-engagement="retainer">03 &middot; Charter Advisory ($9,000 / 90d)</a>
+            <span class="mandate-anchor-label">Track 01 (Energy &amp; Capital):</span>
+            <a href="#briefing" data-jump-engagement="briefing">01 &middot; Briefing ($2,000)</a>
+            <a href="#blueprint" data-jump-engagement="blueprint">02 &middot; Asset Blueprint ($5,000)</a>
+            <a href="#retainer" data-jump-engagement="retainer">03 &middot; Charter ($9,000 / 90d)</a>
+            <span class="mandate-anchor-label" style="margin-left: 0.4rem;">Track 02 (Quantum &amp; Compute):</span>
+            <a href="#comm-arch" data-jump-engagement="comm-arch">04 &middot; Commercialization Architecture ($15,000)</a>
+            <a href="#pilot-origination" data-jump-engagement="pilot-mission">05 &middot; Pilot Origination Mission ($25,000 / 90d)</a>
           </div>
 
           <div class="engagement-grid">
             <!-- Engagement 01: Principal Deal-Math Briefing -->
             <article id="briefing" class="engagement-card" data-engagement-card="briefing">
               <div>
-                <p class="card-tag">Engagement 01 &bull; Closed Working Briefing</p>
+                <p class="card-tag">Track 01 &middot; Engagement 01 &bull; Closed Working Briefing</p>
                 <h3>The Principal Deal-Math Briefing</h3>
                 <p class="term-val mono">$2,000 / seat</p>
                 <span class="engagement-progression">01 &middot; Benchmark Deals</span>
@@ -1264,7 +1415,7 @@
             <!-- Engagement 02: The Single-Asset Strategic Blueprint -->
             <article id="blueprint" class="engagement-card accent-sage" data-engagement-card="blueprint">
               <div>
-                <p class="card-tag">Engagement 02 &bull; Bespoke Deal Underwriting</p>
+                <p class="card-tag">Track 01 &middot; Engagement 02 &bull; Bespoke Deal Underwriting</p>
                 <h3>The Single-Asset Strategic Blueprint</h3>
                 <p class="term-val mono">$5,000 fixed</p>
                 <span class="engagement-progression">01 + Your Live Deal</span>
@@ -1304,7 +1455,7 @@
             <!-- Engagement 03: Charter Strategic Advisory -->
             <article id="retainer" class="engagement-card accent-brass" data-engagement-card="retainer">
               <div>
-                <p class="card-tag">Engagement 03 &bull; Retained Architecture</p>
+                <p class="card-tag">Track 01 &middot; Engagement 03 &bull; Retained Architecture</p>
                 <h3>Charter Strategic Advisory</h3>
                 <p class="term-val mono">$9,000 / 90 days</p>
                 <span class="engagement-progression">02 + Ongoing Execution</span>
@@ -1320,7 +1471,7 @@
                 </p>
                 <ul class="lane-list">
                   <li><strong>Includes 01 &amp; 02:</strong> Benchmark deal math + bespoke asset underwriting across live targets</li>
-                  <li><strong>Ongoing Cadence:</strong> $3,000 / 30 days after initial 90-day commitment (cancellable with written notice)</li>
+                  <li><strong>Alignment Gate:</strong> $9,000 / 90d ($3,000 / 30d ongoing) paired with deal-level closing participation</li>
                   <li><strong>Transaction Terms:</strong> 3.0% of cash Consideration at Closing with 12-month post-term coverage</li>
                 </ul>
               </div>
@@ -1339,14 +1490,106 @@
             </article>
           </div>
 
+          <!-- Track 02: Enterprise Technology, Quantum & Compute Commercialization -->
+          <div id="commercialization" class="track-divider">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 0.45rem;">Track 02 &bull; Enterprise Technology, Quantum &amp; Compute Commercialization</p>
+              <h3>Translating Frontier Compute into Signed Industrial Contracts</h3>
+              <p>
+                Built for quantum, AI, and frontier-compute C-suites moving from laboratory
+                benchmarks and molecular simulation to real enterprise balance sheets. Finite
+                scopes, explicit deliverables, and direct CEO-to-CEO access across Lower 48 energy
+                operators and institutional capital corridors&mdash;without permanent advisory bloat.
+              </p>
+            </div>
+            <span class="track-badge">Fixed-Scope Missions</span>
+          </div>
+
+          <div class="commercialization-grid">
+            <!-- Engagement 04: Industrial Commercialization Architecture -->
+            <article id="comm-arch" class="engagement-card" data-engagement-card="comm-arch">
+              <div>
+                <p class="card-tag">Track 02 &middot; Engagement 04 &bull; Buyer-Ready Specification</p>
+                <h3>Industrial Commercialization Architecture</h3>
+                <p class="term-val mono">$15,000 fixed</p>
+                <span class="engagement-progression">04 &middot; Lab to Purchase Order</span>
+                <div class="engagement-meta">
+                  <div><span>Turnaround:</span> <strong>21 Days</strong></div>
+                  <div><span>Commitment:</span> <strong>Fixed Deliverable</strong></div>
+                </div>
+                <p class="engagement-desc">
+                  We translate one quantum, molecular-modeling, sensing, or compute capability into
+                  an energy-buyer-ready commercial specification&mdash;mapping the exact subsurface
+                  or operational bottleneck, unit economics against conventional tools, the real
+                  P&amp;L budget owner, and a contractable pilot invoice structure.
+                </p>
+                <ul class="lane-list">
+                  <li><strong>Deliverables:</strong> Written Industrial Commercialization Dossier + buyer-ready pilot pricing &amp; ROI model + 90-minute executive review</li>
+                  <li><strong>Built For:</strong> Quantum/AI CEOs, CTOs, commercialization leads &amp; venture boards preparing for energy or industrial market entry</li>
+                  <li><strong>Invoice Clarity:</strong> Structured as a concrete commercial deliverable suitable for executive budget, board, or commercialization-grant line items</li>
+                </ul>
+                <p class="engagement-credit">
+                  <strong>100% Fee Credit:</strong> Credits in full toward Engagement 05 when
+                  initiated within 45 days of dossier delivery.
+                </p>
+              </div>
+              <div class="engagement-actions">
+                <a
+                  href="#contact"
+                  class="btn btn-primary"
+                  data-select-engagement="comm-arch"
+                >
+                  Commission Commercialization Architecture
+                </a>
+                <span class="engagement-subnote">Fixed-fee SOW issued by The Beachwood Helix Corporation</span>
+              </div>
+            </article>
+
+            <!-- Engagement 05: Principal Pilot Origination & Strike-Team Deployment -->
+            <article id="pilot-origination" class="engagement-card accent-brass" data-engagement-card="pilot-mission">
+              <div>
+                <p class="card-tag">Track 02 &middot; Engagement 05 &bull; Time-Boxed Mission</p>
+                <h3>Principal Pilot Origination &amp; Strike-Team Deployment</h3>
+                <p class="term-val mono">$25,000 / 90 days</p>
+                <span class="engagement-progression">05 &middot; Signed JDA / Field Pilot</span>
+                <div class="engagement-meta">
+                  <div><span>Horizon:</span> <strong>90-Day Finite Mission</strong></div>
+                  <div><span>Success Fee:</span> <strong>Negotiated / JDA</strong></div>
+                </div>
+                <p class="engagement-desc">
+                  Direct CEO-to-CEO origination into vetted Lower 48 energy operators and
+                  energy-capital sponsors to structure and close a funded industrial pilot or Joint
+                  Development Agreement (JDA). Beachwood Helix serves as principal architect,
+                  mobilizing vetted specialists from our 20-person mission bench strictly for the
+                  life of the contract&mdash;and winding down cleanly once the objective is achieved.
+                </p>
+                <ul class="lane-list">
+                  <li><strong>Origination Scope:</strong> Direct executive targeting across operating O&amp;G CEOs, regional operators &amp; institutional capital partners</li>
+                  <li><strong>Deployable Bench:</strong> Subsurface, commercial, and systems specialists mobilized per mission&mdash;zero permanent payroll burden</li>
+                  <li><strong>Exit Cleanliness:</strong> Defined 90-day finish line with optional milestone/closing alignment on executed industrial contracts</li>
+                </ul>
+              </div>
+              <div class="engagement-actions">
+                <a
+                  href="#contact"
+                  class="btn btn-primary"
+                  data-select-engagement="pilot-mission"
+                >
+                  Scope a 90-Day Origination Mission
+                </a>
+                <span class="engagement-subnote">Principal-to-principal scoping call &middot; Limited active missions</span>
+              </div>
+            </article>
+          </div>
+
           <div class="systems-companion">
             <div class="systems-companion-copy">
               <p class="card-tag" style="margin-bottom:0.3rem;">Beachwood Systems (GEM) &bull; Mapped Asset Valuation</p>
               <h3>515,000+ Lower 48 API Well Files &amp; First-Party Job Economics</h3>
               <p>
-                For banking and field teams evaluating specific wells through living API files,
-                tangible hardware, pad, crew, and iron quotes, and probability of success per
-                dollar spent.
+                For banking, operator, and technical teams evaluating real producing wells through
+                living API files, first-party hardware, pad, crew, and iron quotes, and probability
+                of success per dollar spent.
               </p>
             </div>
             <a href="gem.html" class="btn btn-secondary">
@@ -1360,7 +1603,8 @@
               target="_blank"
               rel="noopener noreferrer"
             ><em>Energy For Everyone</em></a> remains 100% free public research on LinkedIn.
-            Engagements 01 and 02 are standalone underwriting and strategic architecture engagements
+            Track 01 Engagements 01&ndash;02 and Track 02 Engagements 04&ndash;05 are standalone
+            architecture and origination engagements governed by fixed-scope Statements of Work
             independent of the Transaction Fee Agreement (<a href="agreement.html">agreement.html</a>,
             Section 1); the $5,000 Single-Asset Strategic Blueprint fee credits 100% toward the
             initial 90-day Charter Strategic Advisory commitment when executed within 30 days of
@@ -1371,14 +1615,16 @@
       </div>
     </section>
 
-    <!-- Section 4: Four Divisions Index -->
+    <!-- Section 4: Four Divisions Index with Explicit Commercial vs. Research Firewall -->
     <section id="repository" class="section-alt">
       <div class="container">
-        <p class="eyebrow">Section 04 &bull; Architecture &amp; Four Operating Divisions</p>
+        <p class="eyebrow">Section 04 &bull; Operating Architecture &amp; Epistemic Firewall</p>
         <h2>Beachwood Helix Corporation Index</h2>
         <p class="section-intro">
-          Capital discipline anchors research, edge instrumentation, and generational field literacy
-          across four coordinated divisions.
+          Beachwood maintains a strict boundary between <strong>active commercial execution</strong>
+          (bankable underwriting, mapped Lower 48 well files, and C-suite commercialization) and
+          <strong>long-horizon R&amp;D</strong> (explicitly governed as unvalidated until
+          field-tested).
         </p>
 
         <figure class="bridge-plate" aria-label="Subsurface Rock to Computational Lattice Visual Bridge">
@@ -1387,22 +1633,28 @@
               src="assets/subsurface-lattice-bridge.jpg"
               alt="Fractured subsurface rock formations bridged by golden geometric lattice networks and molecular structures, connecting present-day basin underwriting with frontier physics-informed optimization"
               loading="lazy"
+              decoding="async"
             />
           </div>
           <figcaption class="bridge-plate-caption">
             <span class="bridge-plate-text">
-              <strong>Present Execution &times; Future Horizon &mdash; Subsurface to Lattice:</strong>
-              Every frontier model inside Beachwood grows directly out of real producing rock and
-              conservative capital recovery&mdash;bridging today&rsquo;s Lower 48 underwriting with
-              lattice optimization, molecular-scale reservoir modeling, and deterministic edge
-              computation.
+              <strong>Commercial Execution &times; Horizon Research &mdash; Subsurface to Lattice:</strong>
+              Client underwriting always rests on conservative rock economics and verified
+              first-party quotes. Long-horizon molecular and lattice research grows alongside real
+              producing data&mdash;never substituted for bankable underwriting.
             </span>
             <span class="bridge-plate-meta mono">
-              <span>INDEX 01 &rarr; INDEX 02 &times; 03</span>
-              <a href="gem.html#research">Inspect Research &amp; Horizon &rarr;</a>
+              <span>ACTIVE COMMERCIAL | WALLED-OFF R&amp;D</span>
+              <a href="spec.html#calibration">Inspect Epistemic Boundary &rarr;</a>
             </span>
           </figcaption>
         </figure>
+
+        <!-- Tier 1: Active Commercial Operations -->
+        <div class="division-tier-label">
+          <span class="division-tier-title">Active Commercial Operations &bull; Today&rsquo;s Balance Sheet</span>
+          <span class="division-tier-note">Bankable deal underwriting, C-suite commercialization &amp; 515,000 mapped Lower 48 assets</span>
+        </div>
 
         <div class="repo-grid">
           <article class="repo-card">
@@ -1410,25 +1662,25 @@
               <p class="card-tag">Index 01 &bull; Corporate &amp; Capital Logic</p>
               <h3>Beachwood Helix Corporation</h3>
               <p>
-                Commercial mandates, backward-integrated asset valuation frameworks, and multi-basin
-                acquisition and divestiture methodology.
+                Commercial mandates, backward-integrated asset valuation frameworks, executive
+                quantum/energy commercialization, and multi-basin acquisition methodology.
               </p>
               <ul class="repo-index-list">
                 <li><strong>Valuation Models:</strong> Full principal recovery &amp; multi-tier reserve pricing</li>
-                <li><strong>Deal Architecture:</strong> Off-market structuring &amp; portfolio staging</li>
+                <li><strong>Deal Architecture:</strong> Off-market structuring &amp; CEO-to-CEO pilot origination</li>
                 <li>
                   <strong>Public Commentary:</strong>
                   <a
                     href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
                     target="_blank"
                     rel="noopener noreferrer"
-                  ><em>Energy For Everyone</em></a> (~2,000 global subscribers &mdash;
-                  <a
+                  ><em>Energy For Everyone</em></a> on LinkedIn
+                  (<a
                     href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
                     target="_blank"
                     rel="noopener noreferrer"
                     style="white-space:nowrap;"
-                  >Subscribe on LinkedIn&nbsp;&nearr;</a>)
+                  >Subscribe&nbsp;&nearr;</a>)
                 </li>
               </ul>
             </div>
@@ -1439,20 +1691,51 @@
 
           <article class="repo-card">
             <div>
-              <p class="card-tag">Index 02 &bull; Theoretical &amp; Applied Research</p>
+              <p class="card-tag">Index 03 &bull; Mapped Assets &amp; Edge Systems</p>
+              <h3>Beachwood Systems</h3>
+              <p>
+                Home to the 515,000-asset Lower 48 <strong>GEM Mapped Asset System</strong>, living
+                API well files, first-party job quotes, and the C++20 deterministic telemetry and
+                micro-utility roadmap.
+              </p>
+              <ul class="repo-index-list">
+                <li><strong>Platform Architecture:</strong> <a href="gem.html">GEM Mapped Asset System</a> &amp; GEM Console2028</li>
+                <li><strong>Transparent Economics:</strong> First-party quote verification &amp; living API well files</li>
+                <li><strong>Runtime &amp; Loops:</strong> Zero-allocation C++20 edge control &amp; thermofluidic balance</li>
+              </ul>
+            </div>
+            <div class="repo-link-row">
+              <a href="gem.html">Explore the Interactive GEM Prototype &rarr;</a>
+              &nbsp;&middot;&nbsp;
+              <a href="spec.html#systems">Control Equations</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tier 2: Walled-Off Horizon R&D & Foundational Stewardship -->
+        <div class="division-tier-label tier-frontier">
+          <span class="division-tier-title">Horizon R&amp;D &amp; Stewardship &bull; Separate From Active Underwriting</span>
+          <span class="division-tier-note">Governed under our &ldquo;No Solved Reality&rdquo; calibration standard (spec.html)</span>
+        </div>
+
+        <div class="repo-grid">
+          <article class="repo-card">
+            <div>
+              <p class="card-tag">Index 02 &bull; Theoretical &amp; Applied Research (R&amp;D)</p>
               <h3>Beachwood Research Lab</h3>
               <p>
-                Technical monographs and formal models exploring physics-informed computation,
-                lattice structures, and verifiable data lineage.
+                Independent technical monographs exploring molecular-scale reservoir modeling,
+                lattice structures, and verifiable data lineage&mdash;explicitly quarantined from
+                active deal underwriting until validated by physical core and metered field data.
               </p>
               <ul class="repo-index-list">
                 <li><strong>Monograph Series:</strong> Quantum Helix Research technical papers (through Paper 010)</li>
                 <li><strong>Lattice &amp; Field Models:</strong> Kagome geometry, boundary containment &amp; noise control</li>
-                <li><strong>Deterministic Logic:</strong> Spiking neural networks &amp; verifiable data lineage</li>
+                <li><strong>Epistemic Standard:</strong> Open Calibration Log (<code class="mono">CAL-000</code>&ndash;<code class="mono">CAL-003</code>)</li>
               </ul>
             </div>
             <div class="repo-link-row">
-              <a href="spec.html#physical">Open Field Equations &amp; Spec &rarr;</a>
+              <a href="spec.html#physical">Open Field Equations &amp; Calibration Log &rarr;</a>
               &nbsp;&middot;&nbsp;
               <a href="gem.html#research">Kagome Study</a>
             </div>
@@ -1460,37 +1743,17 @@
 
           <article class="repo-card">
             <div>
-              <p class="card-tag">Index 03 &bull; Mapped Assets &amp; Edge Systems</p>
-              <h3>Beachwood Systems</h3>
-              <p>
-                Home to the 515,000-asset Lower 48 GEM framework, living API well files, and the
-                C++20 deterministic telemetry and micro-utility roadmap.
-              </p>
-              <ul class="repo-index-list">
-                <li><strong>Platform Architecture:</strong> <a href="gem.html">Gamified Energy Machine (GEM)</a> &amp; GEM Console2028</li>
-                <li><strong>Transparent Economics:</strong> First-party quote verification &amp; living API well files</li>
-                <li><strong>Runtime &amp; Loops:</strong> Zero-allocation C++20 edge control &amp; thermofluidic balance</li>
-              </ul>
-            </div>
-            <div class="repo-link-row">
-              <a href="gem.html">Explore the Interactive GEM System &rarr;</a>
-              &nbsp;&middot;&nbsp;
-              <a href="spec.html#systems">Control Equations</a>
-            </div>
-          </article>
-
-          <article class="repo-card">
-            <div>
-              <p class="card-tag">Index 04 &bull; Foundational Ecosystem</p>
+              <p class="card-tag">Index 04 &bull; Foundational Stewardship</p>
               <h3>Beachwood Foundational Ecosystem</h3>
               <p>
-                Practical community resilience, generational field knowledge transfer, and digital
-                and non-digital energy learning environments.
+                Practical community resilience, public literacy, and generational field knowledge
+                transfer&mdash;extending hands-on energy and scientific literacy beyond corporate
+                balance sheets.
               </p>
               <ul class="repo-index-list">
                 <li><strong>Modular Field Horizons:</strong> Modular Field Pads &amp; on-location Energy Libraries</li>
                 <li><strong>Workstations &amp; Literacy:</strong> Operational workstations transferring hands-on field craft</li>
-                <li><strong>Educational Artifacts:</strong> Astaria bilingual scroll &amp; classroom literacy materials</li>
+                <li><strong>Educational Artifacts:</strong> Bilingual classroom &amp; community literacy materials</li>
               </ul>
             </div>
             <div class="repo-link-row">
@@ -1508,23 +1771,23 @@
       <div class="container">
         <div class="intake-panel">
           <p class="eyebrow">Section 05 &bull; Institutional Correspondence &bull; Mandate Desk</p>
-          <h2>Initiate an Engagement or Technical Correspondence</h2>
+          <h2>Initiate an Engagement or Principal Correspondence</h2>
           <p class="section-intro">
-            Reserve a seat for the Thursday, December 10 (1:00&ndash;2:30 PM ET) Deal-Math
-            Briefing, commission a 48-hour Single-Asset Strategic Blueprint, or inquire on Charter
-            Strategic Advisory directly with
+            Select a Track 01 energy underwriting engagement or a Track 02 quantum/compute
+            commercialization mission directly with
             <a href="mailto:joshua@beachwoodquantum.com">joshua@beachwoodquantum.com</a>.
-            Completing the fields below prepares a structured correspondence or copies a formatted
-            brief for your mail client.
+            Completing the fields below prepares a structured correspondence and automatically
+            copies the brief for browser webmail (Gmail / O365) or desktop mail clients.
           </p>
 
           <div id="bw-engagement-context" class="engagement-context-bar" aria-live="polite"></div>
 
-          <form id="bw-direct-email-form" novalidate>
+          <!-- Optional: populate data-endpoint="https://formspree.io/f/YOUR_ID" for direct serverless delivery -->
+          <form id="bw-direct-email-form" data-endpoint="" novalidate>
             <div class="intake-grid">
               <div class="field">
                 <label for="sender-name">Name &amp; Organization</label>
-                <input id="sender-name" name="senderName" type="text" required placeholder="Full name / Company or Family Office" />
+                <input id="sender-name" name="senderName" type="text" required placeholder="Full name / Company, Fund, or Lab" />
               </div>
               <div class="field">
                 <label for="sender-contact">Direct Email or Phone (Optional)</label>
@@ -1534,22 +1797,30 @@
                 <label for="sender-topic">Engagement or Inquiry Focus</label>
                 <select id="sender-topic" name="topic" required>
                   <option value="">Select engagement or focus</option>
-                  <option value="The Principal Deal-Math Briefing ($2,000/seat — Dec 10, 1:00–2:30 PM ET)">01 &middot; The Principal Deal-Math Briefing ($2,000/seat &mdash; Dec 10, 1:00&ndash;2:30 PM ET)</option>
-                  <option value="The Single-Asset Strategic Blueprint ($5,000 — 48-Hour Plan)">02 &middot; The Single-Asset Strategic Blueprint ($5,000 &mdash; 48-Hour Plan)</option>
-                  <option value="Charter Strategic Advisory ($9,000 / 90 days + 3.0% Closing Fee)">03 &middot; Charter Strategic Advisory ($9,000 / 90 days + 3.0% Closing Fee)</option>
-                  <option value="GEM System / Mapped Lower 48 APIs">GEM System / Mapped Lower 48 APIs</option>
-                  <option value="Research, Systems or Ecosystem Collaboration">Research, Systems or Ecosystem Collaboration</option>
+                  <optgroup label="Track 01 · Energy Operators &amp; Capital">
+                    <option value="The Principal Deal-Math Briefing ($2,000/seat — Dec 10, 1:00–2:30 PM ET)">01 &middot; The Principal Deal-Math Briefing ($2,000/seat &mdash; Dec 10, 1:00&ndash;2:30 PM ET)</option>
+                    <option value="The Single-Asset Strategic Blueprint ($5,000 — 48-Hour Plan)">02 &middot; The Single-Asset Strategic Blueprint ($5,000 &mdash; 48-Hour Plan)</option>
+                    <option value="Charter Strategic Advisory ($9,000 / 90 days + 3.0% Closing Fee)">03 &middot; Charter Strategic Advisory ($9,000 / 90 days + 3.0% Closing Fee)</option>
+                  </optgroup>
+                  <optgroup label="Track 02 · Quantum, Compute &amp; Deep-Tech">
+                    <option value="Industrial Commercialization Architecture ($15,000 — 21-Day Fixed Scope)">04 &middot; Industrial Commercialization Architecture ($15,000 &mdash; 21-Day Fixed Scope)</option>
+                    <option value="Principal Pilot Origination &amp; Strike-Team Mission ($25,000 / 90 days)">05 &middot; Principal Pilot Origination &amp; Strike-Team Mission ($25,000 / 90 days)</option>
+                  </optgroup>
+                  <optgroup label="Systems &amp; Research">
+                    <option value="GEM System / Mapped Lower 48 APIs">GEM System / Mapped Lower 48 APIs</option>
+                    <option value="Research, Systems or Ecosystem Collaboration">Research, Policy or Ecosystem Correspondence</option>
+                  </optgroup>
                 </select>
               </div>
               <div class="field">
-                <label id="sender-scope-label" for="sender-scope">Seats, Basin, or Decision Window (Optional)</label>
-                <input id="sender-scope" name="scope" type="text" placeholder="e.g. 2 seats, Permian non-op, Q4 closing deadline" />
+                <label id="sender-scope-label" for="sender-scope">Basin, Technology Domain, or Decision Window (Optional)</label>
+                <input id="sender-scope" name="scope" type="text" placeholder="e.g. Permian non-op, molecular simulation pilot, Q1 deadline" />
               </div>
             </div>
 
             <div class="field">
               <label for="sender-message">Brief Summary</label>
-              <textarea id="sender-message" name="message" required placeholder="Outline your basin or asset scope, current operational status, and underwriting objectives."></textarea>
+              <textarea id="sender-message" name="message" required placeholder="Outline your asset, technology capability, or commercial objective and target decision window."></textarea>
             </div>
 
             <div class="hero-actions" style="margin-top: 1.1rem;">
@@ -1557,11 +1828,20 @@
                 Prepare Mandate Correspondence
               </button>
               <button type="button" id="bw-copy-brief-btn" class="btn btn-secondary">
-                Copy Structured Brief
+                Copy Structured Brief (Webmail)
               </button>
               <a href="agreement.html" class="btn btn-secondary">
                 Review Published Agreement
               </a>
+            </div>
+
+            <div class="direct-contact-strip">
+              <span>Prefer webmail or direct line?</span>
+              <button type="button" id="bw-copy-email-btn">Copy joshua@beachwoodquantum.com</button>
+              <span>&bull;</span>
+              <a href="tel:+16674935648">667-493-5648</a>
+              <span>&bull;</span>
+              <span>Annapolis, Maryland</span>
             </div>
 
             <p id="bw-email-status" class="intake-status" role="status" aria-live="polite"></p>
@@ -1598,6 +1878,23 @@
 
   <script>
     (function () {
+      /* Mobile Sticky Header Menu Toggle */
+      const navToggle = document.getElementById("bw-nav-toggle");
+      const navLinks = document.getElementById("bw-primary-nav");
+      if (navToggle && navLinks) {
+        navToggle.addEventListener("click", function () {
+          const expanded = navToggle.getAttribute("aria-expanded") === "true";
+          navToggle.setAttribute("aria-expanded", String(!expanded));
+          navLinks.classList.toggle("is-open", !expanded);
+        });
+        navLinks.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            navToggle.setAttribute("aria-expanded", "false");
+            navLinks.classList.remove("is-open");
+          });
+        });
+      }
+
       const form = document.getElementById("bw-direct-email-form");
       const statusEl = document.getElementById("bw-email-status");
       const nameInput = document.getElementById("sender-name");
@@ -1608,6 +1905,7 @@
       const messageInput = document.getElementById("sender-message");
       const contextBar = document.getElementById("bw-engagement-context");
       const copyBtn = document.getElementById("bw-copy-brief-btn");
+      const copyEmailBtn = document.getElementById("bw-copy-email-btn");
 
       if (!form || !statusEl || !topicSelect) return;
 
@@ -1615,7 +1913,7 @@
         briefing: {
           optionValue: "The Principal Deal-Math Briefing ($2,000/seat — Dec 10, 1:00–2:30 PM ET)",
           contextHtml:
-            "<strong>Selected: Engagement 01 &mdash; The Principal Deal-Math Briefing</strong> " +
+            "<strong>Selected: Track 01 &middot; Engagement 01 &mdash; The Principal Deal-Math Briefing</strong> " +
             "($2,000/seat &bull; Thu, December 10, 2026 &middot; 1:00&ndash;2:30 PM ET &bull; 10&ndash;12 seats max). " +
             "Covers Beachwood&rsquo;s Lower 48 benchmark deals, PV37 anchoring, and workover cash velocity. " +
             "Confirm seat count and entity below; direct invoice and settlement instructions are issued upon seat confirmation.",
@@ -1627,7 +1925,7 @@
         blueprint: {
           optionValue: "The Single-Asset Strategic Blueprint ($5,000 — 48-Hour Plan)",
           contextHtml:
-            "<strong>Selected: Engagement 02 &mdash; The Single-Asset Strategic Blueprint</strong> " +
+            "<strong>Selected: Track 01 &middot; Engagement 02 &mdash; The Single-Asset Strategic Blueprint</strong> " +
             "(Engagement 01 + Your Live Deal &bull; $5,000 fixed &bull; 48-hour written underwriting &amp; execution plan + 60-min walkthrough &bull; 100% credits toward Charter Advisory within 30 days). " +
             "Outline the asset or thesis and decision window below; flat-fee invoice is issued upon scope confirmation.",
           scopeLabel: "Target Basin & Capital Decision Deadline",
@@ -1638,24 +1936,46 @@
         retainer: {
           optionValue: "Charter Strategic Advisory ($9,000 / 90 days + 3.0% Closing Fee)",
           contextHtml:
-            "<strong>Selected: Engagement 03 &mdash; Charter Strategic Advisory</strong> " +
+            "<strong>Selected: Track 01 &middot; Engagement 03 &mdash; Charter Strategic Advisory</strong> " +
             "(Engagements 01 &amp; 02 + Ongoing Execution &bull; $9,000 initial 90-day commitment, $3,000/30-day ongoing cadence, 3.0% Closing Fee &bull; 2&ndash;3 active slots). " +
             "You may also inspect or execute the formal nine-section contract directly on agreement.html.",
           scopeLabel: "Target Deployment Profile & Horizon",
           scopePlaceholder: "e.g. Lower 48 conventional/horizontal acquisition program, 12-month horizon",
           messagePlaceholder:
             "Outline your acquisition program parameters, preferred Lower 48 basins, operating posture, and desired start timeline for charter advisory alignment."
+        },
+        "comm-arch": {
+          optionValue: "Industrial Commercialization Architecture ($15,000 — 21-Day Fixed Scope)",
+          contextHtml:
+            "<strong>Selected: Track 02 &middot; Engagement 04 &mdash; Industrial Commercialization Architecture</strong> " +
+            "($15,000 fixed &bull; 21-day turnaround &bull; Written Industrial Commercialization Dossier, buyer-ready pilot pricing/ROI model, and 90-minute executive review &bull; 100% credits toward Engagement 05 within 45 days).",
+          scopeLabel: "Technology Capability & Target Industrial Segment",
+          scopePlaceholder: "e.g. Quantum molecular simulation / subsurface sensing / edge compute — Q1 board target",
+          messagePlaceholder:
+            "Outline your core technology capability, current TRL or lab validation status, and the industrial or energy buyer problem you want translated into a contractable pilot specification."
+        },
+        "pilot-mission": {
+          optionValue: "Principal Pilot Origination & Strike-Team Mission ($25,000 / 90 days)",
+          contextHtml:
+            "<strong>Selected: Track 02 &middot; Engagement 05 &mdash; Principal Pilot Origination &amp; Strike-Team Deployment</strong> " +
+            "($25,000 / 90-day finite mission + negotiated pilot/JDA alignment). Direct CEO-to-CEO origination into vetted Lower 48 operators and energy-capital sponsors with mission-scoped specialist deployment.",
+          scopeLabel: "Target Counterparty Profile & 90-Day Objective",
+          scopePlaceholder: "e.g. 1 signed Lower 48 operator JDA or capital-backed field pilot within 90 days",
+          messagePlaceholder:
+            "Outline the capability ready for field piloting, your ideal industrial counterparty profile, commercial decision-makers on your side, and target start date."
         }
       };
 
       const HASH_ALIASES = {
-        audit: "blueprint"
+        audit: "blueprint",
+        commercialization: "comm-arch",
+        "pilot-origination": "pilot-mission"
       };
 
-      const DEFAULT_SCOPE_LABEL = "Seats, Basin, or Decision Window (Optional)";
-      const DEFAULT_SCOPE_PLACEHOLDER = "e.g. 2 seats, Permian non-op, Q4 closing deadline";
+      const DEFAULT_SCOPE_LABEL = "Basin, Technology Domain, or Decision Window (Optional)";
+      const DEFAULT_SCOPE_PLACEHOLDER = "e.g. Permian non-op, molecular simulation pilot, Q1 deadline";
       const DEFAULT_MESSAGE_PLACEHOLDER =
-        "Outline your basin or asset scope, current operational status, and underwriting objectives.";
+        "Outline your asset, technology capability, or commercial objective and target decision window.";
 
       function findKeyByOptionValue(val) {
         return Object.keys(ENGAGEMENTS).find((k) => ENGAGEMENTS[k].optionValue === val) || null;
@@ -1692,7 +2012,7 @@
         const resolvedKey = HASH_ALIASES[rawHash] || rawHash;
         if (ENGAGEMENTS[resolvedKey]) {
           applyEngagementContext(resolvedKey);
-          if (HASH_ALIASES[rawHash]) {
+          if (HASH_ALIASES[rawHash] && rawHash !== "commercialization" && rawHash !== "pilot-origination") {
             const targetEl = document.getElementById(resolvedKey);
             if (targetEl) targetEl.scrollIntoView({ behavior: "smooth" });
           }
@@ -1754,10 +2074,67 @@
         return { subject: subject, body: lines.join("\n") };
       }
 
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener("click", function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText("joshua@beachwoodquantum.com").then(
+              function () {
+                statusEl.textContent = "Copied joshua@beachwoodquantum.com to your clipboard.";
+              },
+              function () {
+                statusEl.textContent = "Direct address: joshua@beachwoodquantum.com";
+              }
+            );
+          } else {
+            statusEl.textContent = "Direct address: joshua@beachwoodquantum.com";
+          }
+        });
+      }
+
       form.addEventListener("submit", function (event) {
         event.preventDefault();
         const payload = buildPayload();
         if (!payload) return;
+
+        const clipText =
+          "To: joshua@beachwoodquantum.com\n" +
+          "Subject: " + payload.subject + "\n\n" +
+          payload.body;
+
+        const endpoint = (form.getAttribute("data-endpoint") || "").trim();
+        if (endpoint) {
+          statusEl.textContent = "Transmitting mandate brief to The Beachwood Helix Corporation...";
+          fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({
+              name: nameInput.value.trim(),
+              contact: contactInput ? contactInput.value.trim() : "",
+              topic: topicSelect.value,
+              scope: scopeInput ? scopeInput.value.trim() : "",
+              message: messageInput.value.trim()
+            })
+          })
+            .then(function (res) {
+              if (!res.ok) throw new Error("HTTP " + res.status);
+              statusEl.textContent =
+                "Mandate brief received. Confirmation will follow directly from joshua@beachwoodquantum.com.";
+              form.reset();
+              applyEngagementContext(null);
+            })
+            .catch(function () {
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(clipText).catch(function () {});
+              }
+              statusEl.textContent =
+                "Direct relay unavailable — your structured brief was copied to clipboard. Please email joshua@beachwoodquantum.com.";
+            });
+          return;
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(clipText).catch(function () {});
+        }
 
         const mailtoUrl =
           "mailto:joshua@beachwoodquantum.com?subject=" +
@@ -1766,7 +2143,7 @@
           encodeURIComponent(payload.body);
 
         statusEl.textContent =
-          "Prepared structured correspondence for The Beachwood Helix Corporation. Opening your mail client...";
+          "Opening your mail client — your formatted brief was also copied to clipboard in case you use browser webmail (Gmail / O365).";
         window.location.href = mailtoUrl;
       });
 

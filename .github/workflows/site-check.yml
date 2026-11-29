@@ -21,7 +21,7 @@ jobs:
       - name: Audit HTML, JS syntax, DOM IDs, and local assets
         run: |
           python3 - <<'EOF'
-          import glob, os, re, subprocess
+          import glob, json, os, re, subprocess
           from html.parser import HTMLParser
 
           html_files = sorted(glob.glob("*.html"))
@@ -35,6 +35,7 @@ jobs:
                   self.imgs = []
                   self.scripts = []
                   self.in_script = False
+                  self.cur_script_type = ""
                   self.buf = []
 
               def handle_starttag(self, tag, attrs):
@@ -47,12 +48,13 @@ jobs:
                       self.imgs.append(d)
                   if tag == "script":
                       self.in_script = True
+                      self.cur_script_type = (d.get("type") or "").strip().lower()
                       self.buf = []
 
               def handle_endtag(self, tag):
                   if tag == "script":
                       self.in_script = False
-                      self.scripts.append("".join(self.buf))
+                      self.scripts.append((self.cur_script_type, "".join(self.buf)))
 
               def handle_data(self, data):
                   if self.in_script:
@@ -101,8 +103,14 @@ jobs:
                           if not (local_path == "gem.html" and frag == "research"):
                               errors.append(f"{fn}: missing target fragment {href}")
 
-              for idx, s in enumerate(p.scripts):
+              for idx, (stype, s) in enumerate(p.scripts):
                   if not s.strip():
+                      continue
+                  if stype == "application/ld+json":
+                      try:
+                          json.loads(s)
+                      except Exception as exc:
+                          errors.append(f"{fn}: JSON-LD[{idx}] parse error: {exc}")
                       continue
                   proc = subprocess.run(["node", "--check"], input=s, text=True, capture_output=True)
                   if proc.returncode != 0:

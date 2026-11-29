@@ -1394,7 +1394,7 @@
                 <p class="term-val mono">$2,000 / seat</p>
                 <span class="engagement-progression">01 &middot; Benchmark Deals</span>
                 <div class="engagement-meta">
-                  <div><span>Session:</span> <strong>Dec 10, 2026 &middot; 1:00&ndash;2:30 PM ET</strong></div>
+                  <div><span>Session:</span> <strong id="bw-briefing-session">Dec 10, 2026 &middot; 1:00&ndash;2:30 PM ET</strong></div>
                   <div><span>Capacity:</span> <strong>10&ndash;12 Seats Max</strong></div>
                 </div>
                 <p class="engagement-desc">
@@ -1833,7 +1833,7 @@
                 <select id="sender-topic" name="topic" required>
                   <option value="">Select engagement or focus</option>
                   <optgroup label="Track 01 · Energy Operators &amp; Capital">
-                    <option value="The Principal Deal-Math Briefing ($2,000/seat — Dec 10, 1:00–2:30 PM ET)">01 &middot; The Principal Deal-Math Briefing ($2,000/seat &mdash; Dec 10, 1:00&ndash;2:30 PM ET)</option>
+                    <option id="bw-briefing-option" value="The Principal Deal-Math Briefing ($2,000/seat — Dec 10, 2026, 1:00–2:30 PM ET)">01 &middot; The Principal Deal-Math Briefing ($2,000/seat &mdash; Dec 10, 2026, 1:00&ndash;2:30 PM ET)</option>
                     <option value="The Single-Asset Strategic Blueprint ($5,000 — 48-Hour Plan)">02 &middot; The Single-Asset Strategic Blueprint ($5,000 &mdash; 48-Hour Plan)</option>
                     <option value="Charter Strategic Advisory ($9,000 / 90 days + 3.0% Closing Fee)">03 &middot; Charter Strategic Advisory ($9,000 / 90 days + 3.0% Closing Fee)</option>
                   </optgroup>
@@ -1951,12 +1951,62 @@
 
       if (!form || !statusEl || !topicSelect) return;
 
+      /* Single source of truth for Engagement 01 Briefing sessions (rolls automatically after 2:30 PM ET cutoff) */
+      const BRIEFING_SESSIONS = [
+        {
+          cutoffIso: "2026-12-10T14:30:00-05:00",
+          shortLabel: "Dec 10, 2026 · 1:00–2:30 PM ET",
+          fullLabel: "Thu, December 10, 2026 · 1:00–2:30 PM ET",
+          optionValue: "The Principal Deal-Math Briefing ($2,000/seat — Dec 10, 2026, 1:00–2:30 PM ET)",
+          optionText: "01 · The Principal Deal-Math Briefing ($2,000/seat — Dec 10, 2026, 1:00–2:30 PM ET)"
+        },
+        {
+          cutoffIso: "2027-01-07T14:30:00-05:00",
+          shortLabel: "Jan 7, 2027 · 1:00–2:30 PM ET",
+          fullLabel: "Thu, January 7, 2027 · 1:00–2:30 PM ET",
+          optionValue: "The Principal Deal-Math Briefing ($2,000/seat — Jan 7, 2027, 1:00–2:30 PM ET)",
+          optionText: "01 · The Principal Deal-Math Briefing ($2,000/seat — Jan 7, 2027, 1:00–2:30 PM ET)"
+        }
+      ];
+
+      const BRIEFING_FALLBACK = {
+        shortLabel: "Next Monthly Session · 1:00–2:30 PM ET",
+        fullLabel: "Next Scheduled Session · 1:00–2:30 PM ET (Date Confirmed Upon Inquiry)",
+        optionValue: "The Principal Deal-Math Briefing ($2,000/seat — Next Scheduled Session)",
+        optionText: "01 · The Principal Deal-Math Briefing ($2,000/seat — Next Scheduled Session)"
+      };
+
+      function resolveActiveBriefing() {
+        let nowMs = Date.now();
+        try {
+          const previewParam = new URLSearchParams(window.location.search).get("previewDate");
+          if (previewParam) {
+            const parsed = Date.parse(previewParam.includes("T") ? previewParam : previewParam + "T12:00:00-05:00");
+            if (!Number.isNaN(parsed)) nowMs = parsed;
+          }
+        } catch (e) {}
+        return (
+          BRIEFING_SESSIONS.find(function (session) {
+            return nowMs <= Date.parse(session.cutoffIso);
+          }) || BRIEFING_FALLBACK
+        );
+      }
+
+      const activeBriefing = resolveActiveBriefing();
+      const briefingSessionEl = document.getElementById("bw-briefing-session");
+      const briefingOptionEl = document.getElementById("bw-briefing-option");
+      if (briefingSessionEl) briefingSessionEl.textContent = activeBriefing.shortLabel;
+      if (briefingOptionEl) {
+        briefingOptionEl.value = activeBriefing.optionValue;
+        briefingOptionEl.textContent = activeBriefing.optionText;
+      }
+
       const ENGAGEMENTS = {
         briefing: {
-          optionValue: "The Principal Deal-Math Briefing ($2,000/seat — Dec 10, 1:00–2:30 PM ET)",
+          optionValue: activeBriefing.optionValue,
           contextHtml:
             "<strong>Selected: Track 01 &middot; Engagement 01 &mdash; The Principal Deal-Math Briefing</strong> " +
-            "($2,000/seat &bull; Thu, December 10, 2026 &middot; 1:00&ndash;2:30 PM ET &bull; 10&ndash;12 seats max). " +
+            "($2,000/seat &bull; " + activeBriefing.fullLabel + " &bull; 10&ndash;12 seats max). " +
             "Covers Beachwood&rsquo;s Lower 48 benchmark deals, PV37 anchoring, and workover cash velocity. " +
             "Confirm seat count and entity below; direct invoice and settlement instructions are issued upon seat confirmation.",
           scopeLabel: "Requested Seats & Entity Type",

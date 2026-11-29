@@ -1650,6 +1650,16 @@
           </figcaption>
         </figure>
 
+        <div class="highlight-strip" style="margin-top: 0; margin-bottom: 1.75rem;">
+          <strong>Kagome Lattice Track Architecture (Purposeful Friction on a Frictionless Foundation):</strong>
+          Commercial Tracks 01&ndash;02 above and Specification Tracks 01&ndash;02 in
+          <a href="spec.html">spec.html</a> share the <em>Track</em> structure intentionally. Built
+          on a frictionless commercial foundation, desks, labs, fields, and deterministic controls
+          meet at explicit boundary nodes where purposeful friction transforms unvalidated frontier
+          ideas into validated engineering through time&mdash;recording every ditch, every bridge
+          built to cross it, and the empirical plans for the next bridge.
+        </div>
+
         <!-- Tier 1: Active Commercial Operations -->
         <div class="division-tier-label">
           <span class="division-tier-title">Active Commercial Operations &bull; Today&rsquo;s Balance Sheet</span>
@@ -1782,8 +1792,8 @@
 
           <div id="bw-engagement-context" class="engagement-context-bar" aria-live="polite"></div>
 
-          <!-- Optional: populate data-endpoint="https://formspree.io/f/YOUR_ID" for direct serverless delivery -->
-          <form id="bw-direct-email-form" data-endpoint="" novalidate>
+          <!-- Serverless relay ready: set data-endpoint (Formspree) or data-access-key (Web3Forms) -->
+          <form id="bw-direct-email-form" data-endpoint="" data-access-key="" novalidate>
             <div class="intake-grid">
               <div class="field">
                 <label for="sender-name">Name &amp; Organization</label>
@@ -2102,18 +2112,23 @@
           payload.body;
 
         const endpoint = (form.getAttribute("data-endpoint") || "").trim();
-        if (endpoint) {
+        const accessKey = (form.getAttribute("data-access-key") || "").trim();
+        const targetUrl = endpoint || (accessKey ? "https://api.web3forms.com/submit" : "");
+        if (targetUrl) {
           statusEl.textContent = "Transmitting mandate brief to The Beachwood Helix Corporation...";
-          fetch(endpoint, {
+          const requestBody = {
+            name: nameInput.value.trim(),
+            contact: contactInput ? contactInput.value.trim() : "",
+            topic: topicSelect.value,
+            scope: scopeInput ? scopeInput.value.trim() : "",
+            message: messageInput.value.trim(),
+            subject: payload.subject
+          };
+          if (accessKey) requestBody.access_key = accessKey;
+          fetch(targetUrl, {
             method: "POST",
             headers: { "Content-Type": "application/json", Accept: "application/json" },
-            body: JSON.stringify({
-              name: nameInput.value.trim(),
-              contact: contactInput ? contactInput.value.trim() : "",
-              topic: topicSelect.value,
-              scope: scopeInput ? scopeInput.value.trim() : "",
-              message: messageInput.value.trim()
-            })
+            body: JSON.stringify(requestBody)
           })
             .then(function (res) {
               if (!res.ok) throw new Error("HTTP " + res.status);

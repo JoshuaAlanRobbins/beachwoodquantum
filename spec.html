@@ -124,6 +124,20 @@
       color: var(--muted);
     }
 
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.75rem;
+      cursor: pointer;
+    }
+
     .nav-links {
       display: flex;
       flex-wrap: wrap;
@@ -608,6 +622,25 @@
       }
     }
 
+    @media (max-width: 760px) {
+      .nav-toggle {
+        display: inline-block;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0.7rem;
+        padding-top: 0.85rem;
+        border-top: 1px solid var(--border);
+      }
+
+      .nav-links.is-open {
+        display: flex;
+      }
+    }
+
     @media (max-width: 520px) {
       .meta-strip {
         grid-template-columns: 1fr;
@@ -654,7 +687,16 @@
         <span class="brand-title">Beachwood Quantum</span>
         <span class="brand-sub">Beachwood Helix Corporation</span>
       </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
+      <button
+        type="button"
+        class="nav-toggle"
+        id="bw-nav-toggle"
+        aria-expanded="false"
+        aria-controls="bw-primary-nav"
+      >
+        Menu
+      </button>
+      <nav class="nav-links" id="bw-primary-nav" aria-label="Primary Navigation">
         <a href="index.html">Overview</a>
         <a href="gem.html">GEM System</a>
         <a href="#charter">Charter</a>
@@ -1280,12 +1322,24 @@
         </div>
 
         <p
-          style="margin: -0.35rem 0 1.65rem 0; padding: 0.9rem 1.15rem; background-color: var(--surface); border-left: 3px solid var(--accent); font-size: 0.96rem; color: var(--text);"
+          style="margin: -0.35rem 0 1rem 0; padding: 0.9rem 1.15rem; background-color: var(--surface); border-left: 3px solid var(--accent); font-size: 0.96rem; color: var(--text);"
         >
           <strong>Calibration Principle:</strong> Hiding where a framework hits a wall only causes
           others to fall blindly into the same ditch. A real working record marks plainly where
           someone has fallen&mdash;either real physical solutions begin from that marker, or the
           record stands as the record.
+        </p>
+
+        <p
+          style="margin: 0 0 1.65rem 0; padding: 0.9rem 1.15rem; background-color: var(--surface); border-left: 3px solid var(--brass); font-size: 0.94rem; color: var(--muted);"
+        >
+          <strong style="color: var(--text);">Kagome Lattice Track Coupling (Friction With Purpose):</strong>
+          The shared <em>Track</em> nomenclature between <a href="index.html#mandate">commercial
+          execution</a> and this technical specification is designed by intent. Built on a
+          frictionless operational foundation, desks, labs, fields, tracks, and deterministic controls
+          intersect at governed friction nodes&mdash;preserving the empirical record of the ditch, the
+          bridge built across it, and the verified design plans connecting to stronger bridges through
+          time.
         </p>
 
         <div class="spec-table-wrap" aria-label="Open Calibration Log Entries">
@@ -1371,5 +1425,25 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const navToggle = document.getElementById("bw-nav-toggle");
+      const navLinks = document.getElementById("bw-primary-nav");
+      if (navToggle && navLinks) {
+        navToggle.addEventListener("click", function () {
+          const expanded = navToggle.getAttribute("aria-expanded") === "true";
+          navToggle.setAttribute("aria-expanded", String(!expanded));
+          navLinks.classList.toggle("is-open", !expanded);
+        });
+        navLinks.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            navToggle.setAttribute("aria-expanded", "false");
+            navLinks.classList.remove("is-open");
+          });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

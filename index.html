@@ -1786,22 +1786,36 @@
             Select a Track 01 energy underwriting engagement or a Track 02 quantum/compute
             commercialization mission directly with
             <a href="mailto:joshua@beachwoodquantum.com">joshua@beachwoodquantum.com</a>.
-            Completing the fields below prepares a structured correspondence and automatically
-            copies the brief for browser webmail (Gmail / O365) or desktop mail clients.
+            Submit your brief directly below for immediate in-page confirmation, or copy the
+            formatted summary for your own records or email client.
           </p>
 
           <div id="bw-engagement-context" class="engagement-context-bar" aria-live="polite"></div>
 
-          <!-- Serverless relay ready: set data-endpoint (Formspree) or data-access-key (Web3Forms) -->
-          <form id="bw-direct-email-form" data-endpoint="" data-access-key="" novalidate>
+          <!-- Serverless delivery via Web3Forms (automatic clipboard + mailto fallback on error) -->
+          <form
+            id="bw-direct-email-form"
+            data-endpoint=""
+            data-access-key="3033362e-359c-4bf2-a6c7-b9526f018925"
+            novalidate
+          >
+            <input
+              type="checkbox"
+              id="bw-botcheck"
+              name="botcheck"
+              style="display:none;"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+            />
             <div class="intake-grid">
               <div class="field">
                 <label for="sender-name">Name &amp; Organization</label>
                 <input id="sender-name" name="senderName" type="text" required placeholder="Full name / Company, Fund, or Lab" />
               </div>
               <div class="field">
-                <label for="sender-contact">Direct Email or Phone (Optional)</label>
-                <input id="sender-contact" name="senderContact" type="text" placeholder="Reply address or direct line for confirmation" />
+                <label for="sender-contact">Direct Email or Phone</label>
+                <input id="sender-contact" name="senderContact" type="text" required placeholder="Reply email address or direct phone line" />
               </div>
               <div class="field">
                 <label for="sender-topic">Engagement or Inquiry Focus</label>
@@ -1834,11 +1848,11 @@
             </div>
 
             <div class="hero-actions" style="margin-top: 1.1rem;">
-              <button type="submit" class="btn btn-primary">
-                Prepare Mandate Correspondence
+              <button type="submit" id="bw-submit-brief-btn" class="btn btn-primary">
+                Transmit Mandate Brief
               </button>
               <button type="button" id="bw-copy-brief-btn" class="btn btn-secondary">
-                Copy Structured Brief (Webmail)
+                Copy Structured Brief
               </button>
               <a href="agreement.html" class="btn btn-secondary">
                 Review Published Agreement
@@ -2115,27 +2129,60 @@
         const accessKey = (form.getAttribute("data-access-key") || "").trim();
         const targetUrl = endpoint || (accessKey ? "https://api.web3forms.com/submit" : "");
         if (targetUrl) {
+          const contactVal = contactInput ? contactInput.value.trim() : "";
+          if (!contactVal) {
+            statusEl.textContent =
+              "Enter a direct email address or phone number so The Beachwood Helix Corporation can confirm receipt.";
+            if (contactInput) contactInput.focus();
+            return;
+          }
+
+          const submitBtn = document.getElementById("bw-submit-brief-btn");
+          const botCheck = document.getElementById("bw-botcheck");
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Transmitting...";
+          }
           statusEl.textContent = "Transmitting mandate brief to The Beachwood Helix Corporation...";
+
           const requestBody = {
             name: nameInput.value.trim(),
-            contact: contactInput ? contactInput.value.trim() : "",
+            contact: contactVal,
             topic: topicSelect.value,
             scope: scopeInput ? scopeInput.value.trim() : "",
             message: messageInput.value.trim(),
             subject: payload.subject
           };
-          if (accessKey) requestBody.access_key = accessKey;
+          if (accessKey) {
+            requestBody.access_key = accessKey;
+            requestBody.from_name = "Beachwood Quantum Mandate Desk";
+            requestBody.botcheck = botCheck ? Boolean(botCheck.checked) : false;
+            if (contactVal.includes("@")) {
+              requestBody.email = contactVal;
+              requestBody.replyto = contactVal;
+            }
+          }
+
           fetch(targetUrl, {
             method: "POST",
             headers: { "Content-Type": "application/json", Accept: "application/json" },
             body: JSON.stringify(requestBody)
           })
             .then(function (res) {
-              if (!res.ok) throw new Error("HTTP " + res.status);
-              statusEl.textContent =
-                "Mandate brief received. Confirmation will follow directly from joshua@beachwoodquantum.com.";
-              form.reset();
-              applyEngagementContext(null);
+              return res
+                .json()
+                .catch(function () {
+                  return {};
+                })
+                .then(function (data) {
+                  if (!res.ok || data.success === false) {
+                    throw new Error(data.message || "HTTP " + res.status);
+                  }
+                  statusEl.textContent =
+                    "Mandate brief received. Confirmation will follow directly from joshua@beachwoodquantum.com.";
+                  form.reset();
+                  applyEngagementContext(null);
+                });
             })
             .catch(function () {
               if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -2143,6 +2190,12 @@
               }
               statusEl.textContent =
                 "Direct relay unavailable — your structured brief was copied to clipboard. Please email joshua@beachwoodquantum.com.";
+            })
+            .finally(function () {
+              if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = "Transmit Mandate Brief";
+              }
             });
           return;
         }

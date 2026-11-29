@@ -64,6 +64,15 @@
       color: var(--accent-hover);
     }
 
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
     .sans {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
@@ -1632,6 +1641,8 @@
             <img
               src="assets/subsurface-lattice-bridge.jpg"
               alt="Fractured subsurface rock formations bridged by golden geometric lattice networks and molecular structures, connecting present-day basin underwriting with frontier physics-informed optimization"
+              width="1024"
+              height="571"
               loading="lazy"
               decoding="async"
             />
@@ -1916,6 +1927,13 @@
             navToggle.setAttribute("aria-expanded", "false");
             navLinks.classList.remove("is-open");
           });
+        });
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && navLinks.classList.contains("is-open")) {
+            navToggle.setAttribute("aria-expanded", "false");
+            navLinks.classList.remove("is-open");
+            navToggle.focus();
+          }
         });
       }
 

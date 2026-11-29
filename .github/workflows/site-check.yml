@@ -1,0 +1,121 @@
+name: Site Integrity Check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  verify-site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Audit HTML, JS syntax, DOM IDs, and local assets
+        run: |
+          python3 - <<'EOF'
+          import glob, os, re, subprocess
+          from html.parser import HTMLParser
+
+          html_files = sorted(glob.glob("*.html"))
+          assert html_files, "No HTML files found"
+
+          class SiteCheck(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = []
+                  self.links = []
+                  self.imgs = []
+                  self.scripts = []
+                  self.in_script = False
+                  self.buf = []
+
+              def handle_starttag(self, tag, attrs):
+                  d = dict(attrs)
+                  if "id" in d:
+                      self.ids.append(d["id"])
+                  if tag == "a" and "href" in d:
+                      self.links.append((d["href"], d.get("target", ""), d.get("rel", "")))
+                  if tag == "img":
+                      self.imgs.append(d)
+                  if tag == "script":
+                      self.in_script = True
+                      self.buf = []
+
+              def handle_endtag(self, tag):
+                  if tag == "script":
+                      self.in_script = False
+                      self.scripts.append("".join(self.buf))
+
+              def handle_data(self, data):
+                  if self.in_script:
+                      self.buf.append(data)
+
+          parsed = {}
+          for fn in html_files:
+              raw = open(fn, encoding="utf-8").read()
+              p = SiteCheck()
+              p.feed(raw)
+              parsed[fn] = (raw, p)
+
+          errors = []
+          for fn, (raw, p) in parsed.items():
+              dups = sorted({i for i in p.ids if p.ids.count(i) > 1})
+              if dups:
+                  errors.append(f"{fn}: duplicate IDs {dups}")
+
+              for img in p.imgs:
+                  src = img.get("src", "")
+                  if src and not src.startswith(("http://", "https://", "data:")):
+                      local_src = src.lstrip("/")
+                      if not os.path.exists(local_src):
+                          errors.append(f"{fn}: missing image {src}")
+                  if not img.get("alt", "").strip():
+                      errors.append(f"{fn}: image missing alt text ({src})")
+                  if not img.get("width") or not img.get("height"):
+                      errors.append(f"{fn}: image missing width/height CLS lock ({src})")
+
+              for href, target, rel in p.links:
+                  if target == "_blank" and "noopener" not in rel:
+                      errors.append(f"{fn}: target=_blank missing noopener on {href}")
+                  if href.startswith(("http://", "https://", "mailto:", "tel:")):
+                      continue
+                  if href.startswith("#"):
+                      frag = href[1:]
+                      if frag and frag not in p.ids:
+                          errors.append(f"{fn}: missing same-page anchor #{frag}")
+                  else:
+                      path, _, frag = href.partition("#")
+                      local_path = path.lstrip("/")
+                      if local_path and not os.path.exists(local_path):
+                          errors.append(f"{fn}: broken internal link {href}")
+                      elif frag and local_path in parsed and frag not in parsed[local_path][1].ids:
+                          # Allow explicit JS-handled hash routes (e.g. gem.html#research)
+                          if not (local_path == "gem.html" and frag == "research"):
+                              errors.append(f"{fn}: missing target fragment {href}")
+
+              for idx, s in enumerate(p.scripts):
+                  if not s.strip():
+                      continue
+                  proc = subprocess.run(["node", "--check"], input=s, text=True, capture_output=True)
+                  if proc.returncode != 0:
+                      errors.append(f"{fn}: JS[{idx}] syntax error: {proc.stderr.strip()}")
+                  for dom_id in sorted(set(re.findall(r'getElementById\(\s*["\']([^"\']+)["\']\s*\)', s))):
+                      if dom_id not in p.ids:
+                          errors.append(f"{fn}: JS[{idx}] references missing DOM id '{dom_id}'")
+
+          if errors:
+              print("SITE INTEGRITY CHECK FAILED:")
+              for e in errors:
+                  print(" -", e)
+              raise SystemExit(1)
+
+          print(f"SITE INTEGRITY CHECK PASSED ({len(html_files)} pages verified)")
+          EOF

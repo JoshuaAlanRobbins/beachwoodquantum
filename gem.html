@@ -72,6 +72,18 @@
       color: var(--accent-hover);
     }
 
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .console-frame button:focus-visible,
+    .console-frame input:focus-visible {
+      outline-color: var(--console-teal);
+    }
+
     .sans {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
@@ -1829,7 +1841,10 @@
               <img
                 src="assets/anadarko-kagome-pilot.jpg"
                 alt="Anadarko Basin Garvin County Oklahoma 5x5 mile pilot subsurface cutaway showing Deese Group, Simpson Group, en echelon fault boundary, and Kagome Lattice (z=4, L(T)) overlay"
+                width="1024"
+                height="571"
                 loading="lazy"
+                decoding="async"
               />
               <figcaption>
                 <strong>Study Plate &bull; Garvin County, OK (Anadarko Basin):</strong>
@@ -1906,7 +1921,10 @@
             <img
               src="assets/anadarko-kagome-pilot.jpg"
               alt="3D subsurface geological cutaway of Garvin County, Oklahoma (5x5 mile pilot, T4N-5N, R3W-4W) in the Anadarko Basin illustrating 0 to 15,000 ft depth, Deese Group, Simpson Group, an en echelon fault boundary, and a Kagome Lattice (z=4, L(T)) conceptual overlay"
+              width="1024"
+              height="571"
               loading="lazy"
+              decoding="async"
             />
             <figcaption class="horizon-figcaption">
               <span>
@@ -2642,6 +2660,13 @@
             navToggle.setAttribute("aria-expanded", "false");
             navLinks.classList.remove("is-open");
           });
+        });
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && navLinks.classList.contains("is-open")) {
+            navToggle.setAttribute("aria-expanded", "false");
+            navLinks.classList.remove("is-open");
+            navToggle.focus();
+          }
         });
       }
 

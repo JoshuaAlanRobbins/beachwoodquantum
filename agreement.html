@@ -1131,7 +1131,7 @@
       </p>
       <p>
         For mandate desk correspondence or counsel redlines, write to
-        <a href="mailto:joshua@beachwoodquantum.com">joshua@beachwoodquantum.com</a>.
+        <a href="mailto:desk@beachwoodquantum.com">desk@beachwoodquantum.com</a>.
       </p>
     </section>
   </main>
@@ -1144,7 +1144,7 @@
       </div>
       <div>
         <p>
-          <a href="mailto:joshua@beachwoodquantum.com">joshua@beachwoodquantum.com</a>
+          <a href="mailto:desk@beachwoodquantum.com">desk@beachwoodquantum.com</a>
           &bull; <a href="tel:+16674935648">667-493-5648</a>
         </p>
         <p>
@@ -1273,7 +1273,7 @@
 
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard
-            .writeText(`To: joshua@beachwoodquantum.com\nSubject: ${rawSubject}\n\n${rawBody}`)
+            .writeText(`To: desk@beachwoodquantum.com\nSubject: ${rawSubject}\n\n${rawBody}`)
             .catch(() => {});
         }
 
@@ -1281,8 +1281,8 @@
         const body = encodeURIComponent(rawBody);
 
         statusEl.textContent =
-          "Prepared execution email to joshua@beachwoodquantum.com (and copied text to clipboard for browser webmail). Attach your saved PDF copy before sending.";
-        window.location.href = `mailto:joshua@beachwoodquantum.com?subject=${subject}&body=${body}`;
+          "Prepared execution email to desk@beachwoodquantum.com (and copied text to clipboard for browser webmail). Attach your saved PDF copy before sending.";
+        window.location.href = `mailto:desk@beachwoodquantum.com?subject=${subject}&body=${body}`;
       });
 
       /* Mobile Sticky Header Menu Toggle */

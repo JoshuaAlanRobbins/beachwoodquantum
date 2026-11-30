@@ -31,7 +31,7 @@
     "logo": "https://beachwoodquantum.com/favicon.svg",
     "image": "https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg",
     "description": "The Helix Price Guide (PV10–PV40) clearing standard, 515,000 mapped Lower 48 API well files, bilateral 3-day / 90-day upstream execution, and industrial commercialization for frontier compute teams.",
-    "email": "mailto:joshua@beachwoodquantum.com",
+    "email": "mailto:desk@beachwoodquantum.com",
     "telephone": "+1-667-493-5648",
     "address": {
       "@type": "PostalAddress",
@@ -2053,6 +2053,8 @@
               <a href="spec.html#physical">Open Field Equations &amp; Calibration Log &rarr;</a>
               &nbsp;&middot;&nbsp;
               <a href="gem.html#research">Kagome Study</a>
+              &nbsp;&middot;&nbsp;
+              <a href="mailto:qhr@beachwoodquantum.com">qhr@beachwoodquantum.com</a>
             </div>
           </article>
 
@@ -2075,6 +2077,8 @@
               <a href="spec.html#charter">Community Energy Charter &rarr;</a>
               &nbsp;&middot;&nbsp;
               <a href="gem.html#roadmap">Ecosystem Horizon</a>
+              &nbsp;&middot;&nbsp;
+              <a href="mailto:foundation@beachwoodquantum.com">foundation@beachwoodquantum.com</a>
             </div>
           </article>
         </div>
@@ -2090,7 +2094,7 @@
           <p class="section-intro">
             Select a Track 01 energy underwriting engagement or a Track 02 quantum/compute
             commercialization mission directly with
-            <a href="mailto:joshua@beachwoodquantum.com">joshua@beachwoodquantum.com</a>.
+            <a href="mailto:desk@beachwoodquantum.com">desk@beachwoodquantum.com</a>.
             Submit your brief directly below for immediate in-page confirmation, or copy the
             formatted summary for your own records or email client.
           </p>
@@ -2166,7 +2170,7 @@
 
             <div class="direct-contact-strip">
               <span>Prefer webmail or direct line?</span>
-              <button type="button" id="bw-copy-email-btn">Copy joshua@beachwoodquantum.com</button>
+              <button type="button" id="bw-copy-email-btn">Copy desk@beachwoodquantum.com</button>
               <span>&bull;</span>
               <a href="tel:+16674935648">667-493-5648</a>
               <span>&bull;</span>
@@ -2188,7 +2192,7 @@
       </div>
       <div>
         <p>
-          <a href="mailto:joshua@beachwoodquantum.com">joshua@beachwoodquantum.com</a>
+          <a href="mailto:desk@beachwoodquantum.com">desk@beachwoodquantum.com</a>
           &bull; <a href="tel:+16674935648">667-493-5648</a>
         </p>
         <p>
@@ -2463,16 +2467,16 @@
       if (copyEmailBtn) {
         copyEmailBtn.addEventListener("click", function () {
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText("joshua@beachwoodquantum.com").then(
+            navigator.clipboard.writeText("desk@beachwoodquantum.com").then(
               function () {
-                statusEl.textContent = "Copied joshua@beachwoodquantum.com to your clipboard.";
+                statusEl.textContent = "Copied desk@beachwoodquantum.com to your clipboard.";
               },
               function () {
-                statusEl.textContent = "Direct address: joshua@beachwoodquantum.com";
+                statusEl.textContent = "Direct address: desk@beachwoodquantum.com";
               }
             );
           } else {
-            statusEl.textContent = "Direct address: joshua@beachwoodquantum.com";
+            statusEl.textContent = "Direct address: desk@beachwoodquantum.com";
           }
         });
       }
@@ -2483,7 +2487,7 @@
         if (!payload) return;
 
         const clipText =
-          "To: joshua@beachwoodquantum.com\n" +
+          "To: desk@beachwoodquantum.com\n" +
           "Subject: " + payload.subject + "\n\n" +
           payload.body;
 
@@ -2541,7 +2545,7 @@
                     throw new Error(data.message || "HTTP " + res.status);
                   }
                   statusEl.textContent =
-                    "Mandate brief received. Confirmation will follow directly from joshua@beachwoodquantum.com.";
+                    "Mandate brief received. Confirmation will follow directly from desk@beachwoodquantum.com.";
                   form.reset();
                   applyEngagementContext(null);
                 });
@@ -2551,7 +2555,7 @@
                 navigator.clipboard.writeText(clipText).catch(function () {});
               }
               statusEl.textContent =
-                "Direct relay unavailable — your structured brief was copied to clipboard. Please email joshua@beachwoodquantum.com.";
+                "Direct relay unavailable — your structured brief was copied to clipboard. Please email desk@beachwoodquantum.com.";
             })
             .finally(function () {
               if (submitBtn) {
@@ -2567,7 +2571,7 @@
         }
 
         const mailtoUrl =
-          "mailto:joshua@beachwoodquantum.com?subject=" +
+          "mailto:desk@beachwoodquantum.com?subject=" +
           encodeURIComponent(payload.subject) +
           "&body=" +
           encodeURIComponent(payload.body);
@@ -2583,7 +2587,7 @@
           if (!payload) return;
 
           const clipText =
-            "To: joshua@beachwoodquantum.com\n" +
+            "To: desk@beachwoodquantum.com\n" +
             "Subject: " + payload.subject + "\n\n" +
             payload.body;
 
@@ -2591,16 +2595,16 @@
             navigator.clipboard.writeText(clipText).then(
               function () {
                 statusEl.textContent =
-                  "Copied structured brief and recipient (joshua@beachwoodquantum.com) to your clipboard.";
+                  "Copied structured brief and recipient (desk@beachwoodquantum.com) to your clipboard.";
               },
               function () {
                 statusEl.textContent =
-                  "Unable to access clipboard automatically. Click Prepare Mandate Correspondence or email joshua@beachwoodquantum.com directly.";
+                  "Unable to access clipboard automatically. Click Prepare Mandate Correspondence or email desk@beachwoodquantum.com directly.";
               }
             );
           } else {
             statusEl.textContent =
-              "Clipboard API unavailable in this browser. Click Prepare Mandate Correspondence or email joshua@beachwoodquantum.com directly.";
+              "Clipboard API unavailable in this browser. Click Prepare Mandate Correspondence or email desk@beachwoodquantum.com directly.";
           }
         });
       }

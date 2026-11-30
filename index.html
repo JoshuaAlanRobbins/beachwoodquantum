@@ -6,20 +6,20 @@
   <title>Beachwood Quantum | Beachwood Helix Corporation</title>
   <meta
     name="description"
-    content="Beachwood Quantum and Beachwood Helix Corporation — twelve years building billion-dollar energy platforms, aligning banking capital, Lower 48 operators, and quantum/compute leadership around Full Principal Recovery and real-world commercial execution."
+    content="The Helix Price Guide (PV10–PV40) by The Beachwood Helix Corporation — objective Lower 48 upstream clearing math, 60-month Full Principal Recovery ceiling, Beta One (≤12 mo) and Beta Two (≤24 mo) capital velocity, and bilateral 3-day / 90-day execution across 515,000 mapped APIs."
   />
   <link rel="canonical" href="https://beachwoodquantum.com/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content="#1d3c45" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Beachwood Quantum | Beachwood Helix Corporation" />
+  <meta property="og:site_name" content="Beachwood Quantum | The Beachwood Helix Corporation" />
   <meta property="og:url" content="https://beachwoodquantum.com/" />
-  <meta property="og:title" content="Beachwood Quantum | Energy Capital &amp; Frontier Compute Commercialization" />
-  <meta property="og:description" content="Twelve years building billion-dollar energy platforms—aligning banking capital, Lower 48 operators, and quantum/compute leadership around Full Principal Recovery and contract-ready execution." />
+  <meta property="og:title" content="Beachwood Quantum | The Helix Price Guide (PV10–PV40) &amp; Capital Velocity" />
+  <meta property="og:description" content="Objective PV10–PV40 Lower 48 clearing math, 60-month principal ceiling, audited 64-day digital close, and bilateral 3-day / 90-day execution across 515,000 mapped APIs." />
   <meta property="og:image" content="https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Beachwood Quantum | Energy Capital &amp; Frontier Compute Commercialization" />
-  <meta name="twitter:description" content="Aligned energy underwriting across 515,000 Lower 48 assets and executive commercialization for quantum and frontier compute teams." />
+  <meta name="twitter:title" content="Beachwood Quantum | The Helix Price Guide (PV10–PV40) &amp; Capital Velocity" />
+  <meta name="twitter:description" content="Objective PV10–PV40 clearing math, ≤12-month Beta One / ≤24-month Beta Two recovery benchmarks, and 515,000 mapped Lower 48 APIs." />
   <meta name="twitter:image" content="https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg" />
   <script type="application/ld+json">
   {
@@ -1039,9 +1039,132 @@
       cursor: pointer;
     }
 
+    /* Helix Price Guide (PV10–PV40) Grading Grid */
+    .pv-grade-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.05rem;
+      margin: 0 0 2rem 0;
+    }
+
+    .pv-grade-card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      padding: 1.25rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.7rem;
+    }
+
+    .pv-grade-card.grade-beta1 {
+      border-top-color: var(--sage);
+    }
+
+    .pv-grade-card.grade-beta2 {
+      border-top-color: var(--brass);
+    }
+
+    .pv-grade-card.grade-ceiling {
+      border-top-color: var(--border);
+      background-color: var(--surface-alt);
+    }
+
+    .pv-grade-card .pv-band {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.2;
+      margin: 0 0 0.25rem 0;
+    }
+
+    .pv-grade-card.grade-beta1 .pv-band {
+      color: var(--sage);
+    }
+
+    .pv-grade-card.grade-beta2 .pv-band {
+      color: #7c5c24;
+    }
+
+    .pv-grade-card.grade-ceiling .pv-band {
+      color: var(--muted);
+    }
+
+    .pv-velocity {
+      display: inline-block;
+      margin: 0.25rem 0 0.65rem 0;
+      padding: 0.18rem 0.45rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .pv-grade-card p:not(.card-tag):not(.pv-band) {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--muted);
+      line-height: 1.56;
+    }
+
+    /* Bilateral 3-Day / 90-Day Execution Protocol Strip */
+    .protocol-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 0 0 1.55rem 0;
+      padding: 1.15rem 1.25rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      scroll-margin-top: 92px;
+    }
+
+    .protocol-step {
+      padding-right: 0.6rem;
+    }
+
+    .protocol-step-kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin: 0 0 0.25rem 0;
+    }
+
+    .protocol-step h3 {
+      font-size: 1rem;
+      margin: 0 0 0.3rem 0;
+      color: var(--text);
+    }
+
+    .protocol-step p {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.52;
+    }
+
+    /* Section 03 Pedigree Header Pairing Text + Preserved Trajectory SVG */
+    .lineage-intro-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 2rem;
+      align-items: center;
+      margin-bottom: 1.85rem;
+    }
+
     @media (max-width: 920px) {
       .hero-grid,
       .recovery-layout,
+      .lineage-intro-grid,
+      .protocol-strip,
       .card-grid-2,
       .card-grid-3,
       .engagement-grid,
@@ -1056,6 +1179,7 @@
         padding: 1.45rem;
       }
 
+      .pv-grade-grid,
       .era-grid,
       .record-strip {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1086,6 +1210,7 @@
     }
 
     @media (max-width: 560px) {
+      .pv-grade-grid,
       .era-grid,
       .record-strip {
         grid-template-columns: 1fr;
@@ -1114,10 +1239,10 @@
         Menu
       </button>
       <nav class="nav-links" id="bw-primary-nav" aria-label="Primary Navigation">
-        <a href="#evolution">2014&ndash;2026 Arc</a>
-        <a href="#recovery">Principal Recovery</a>
-        <a href="#mandate">Energy Terms</a>
+        <a href="#recovery">Helix Price Guide</a>
+        <a href="#mandate">Execution &amp; Terms</a>
         <a href="#commercialization">Tech Commercialization</a>
+        <a href="#evolution">12-Year Record</a>
         <a href="gem.html">GEM Assets</a>
         <a href="#contact">Mandate Desk</a>
       </nav>
@@ -1125,197 +1250,188 @@
   </header>
 
   <main id="top">
-    <!-- Hero: Institutional Trajectory First -->
+    <!-- Hero: Clearing Math First (Helix Price Guide PV10–PV40) -->
     <section class="hero">
       <div class="container">
         <div class="hero-grid">
           <div>
-            <p class="eyebrow">Beachwood Helix &bull; Energy Capital &amp; Frontier Compute</p>
-            <h1>Twelve years building billion-dollar energy platforms&mdash;now bridging 515,000 Lower 48 assets with frontier computation.</h1>
+            <p class="eyebrow">The Helix Price Guide &bull; PV10&ndash;PV40 Clearing Standard</p>
+            <h1>Objective PV10&ndash;PV40 clearing math for Lower 48 capital velocity.</h1>
             <p class="lead">
-              From a single operating client in 2014 to multi-billion-dollar oil enterprises and a
-              nationwide mapped asset system, Beachwood Helix Corporation aligns banking capital,
-              regional operators, and quantum and compute C-suites around one transparent standard:
-              <strong>Full Principal Recovery</strong> and contract-ready industrial execution.
+              Conventional SEC PV10 treats distant tail reserves as near-certain cash flow while
+              underpricing field friction and duration risk. Beachwood Helix Corporation anchors
+              Lower 48 acquisitions, reserve-based lending, and industrial compute contracts around
+              one verifiable standard: a <strong>60-month Full Principal Recovery ceiling</strong>,
+              compressed to <strong>&le;12 months (Beta One)</strong> and
+              <strong>&le;24 months (Beta Two)</strong>.
             </p>
             <div class="hero-actions">
-              <a href="#mandate" class="btn btn-primary">Energy &amp; Capital Terms</a>
-              <a href="#commercialization" class="btn btn-secondary">Quantum &amp; Tech Commercialization</a>
+              <a href="#recovery" class="btn btn-primary">Inspect Helix Price Guide</a>
+              <a href="#mandate" class="btn btn-secondary">3-Day / 90-Day Clearing Terms</a>
             </div>
             <p class="visual-caption" style="margin-top: 0.9rem;">
-              Inspect the mapped asset layer directly:
-              <a href="gem.html"><strong>Explore the 515,000-Asset GEM Prototype &rarr;</strong></a>
+              Direct portals:
+              <a href="gem.html" style="white-space:nowrap;"><strong>515,000-Asset GEM&nbsp;&rarr;</strong></a>
+              &nbsp;&middot;&nbsp;
+              <a href="#commercialization" style="white-space:nowrap;"><strong>Tech Commercialization&nbsp;&rarr;</strong></a>
             </p>
           </div>
 
-          <!-- Context-First Strategy Growth Trajectory SVG -->
-          <aside class="visual-frame" aria-label="Beachwood 2014 to 2026 Strategy Growth Trajectory">
-            <svg viewBox="0 0 420 245" role="img" aria-labelledby="arc-title arc-desc">
-              <title id="arc-title">2014 to 2026 Beachwood Strategy Evolution</title>
-              <desc id="arc-desc">
-                Progression from 1 operating client in 2014, to 10 institutional clients with multi-hundred-million-dollar budgets in 2018, to 200+ Helix subscribers after the 2021 digital redesign, to 515,000 mapped Lower 48 assets in the 2024-2026 GEM System.
+          <!-- Clearing Math Hero Visual: The Helix Price Guide (PV10–PV40) -->
+          <aside class="visual-frame" aria-label="The Helix Price Guide PV10 to PV40 Clearing Bands">
+            <svg viewBox="0 0 420 245" role="img" aria-labelledby="guide-title guide-desc">
+              <title id="guide-title">The Helix Price Guide: PV10 to PV40 Capital Velocity Bands</title>
+              <desc id="guide-desc">
+                Horizontal clearing bar matrix comparing Beachwood Helix Corporation PV10 to PV40 underwriting grades: Beta One PV37 to PV40 at 12 months or less, Beta Two PV25 to PV36 at 12 to 24 months, RBL Banking Grade PV15 to PV24 at 24 to 60 months, and Non-Clearing Ceiling PV10 to PV14 beyond the 60-month principal recovery ceiling.
               </desc>
               <rect x="0" y="0" width="420" height="245" fill="#faf9f6" />
 
-              <!-- Subtle horizontal guide lines -->
-              <line x1="28" y1="196" x2="394" y2="196" stroke="#dad6cc" stroke-width="1.2" />
-              <line x1="28" y1="146" x2="394" y2="146" stroke="#eae7df" stroke-width="1" stroke-dasharray="3 3" />
-              <line x1="28" y1="96" x2="394" y2="96" stroke="#eae7df" stroke-width="1" stroke-dasharray="3 3" />
-              <line x1="28" y1="46" x2="394" y2="46" stroke="#eae7df" stroke-width="1" stroke-dasharray="3 3" />
+              <!-- Header Labels -->
+              <text x="16" y="22" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#1d3c45" letter-spacing="0.8">HELIX PRICE GUIDE &middot; PRINCIPAL RECOVERY</text>
+              <line x1="16" y1="30" x2="404" y2="30" stroke="#dad6cc" stroke-width="1" />
 
-              <!-- Soft stepped area -->
-              <path
-                d="M 56 196 L 56 174 L 154 138 L 260 98 L 368 48 L 368 196 Z"
-                fill="rgba(29, 60, 69, 0.08)"
-              />
+              <!-- Vertical Grid Lines (0m, 12m, 24m, 60m ceiling) -->
+              <line x1="118" y1="36" x2="118" y2="206" stroke="#dad6cc" stroke-width="1" />
+              <line x1="176" y1="36" x2="176" y2="206" stroke="#eae7df" stroke-width="1" stroke-dasharray="2 2" />
+              <line x1="234" y1="36" x2="234" y2="206" stroke="#eae7df" stroke-width="1" stroke-dasharray="2 2" />
+              <line x1="342" y1="36" x2="342" y2="206" stroke="#1d3c45" stroke-width="1.3" stroke-dasharray="4 3" />
 
-              <!-- Trajectory curve -->
-              <path
-                d="M 56 174 C 102 162, 118 148, 154 138 C 198 126, 224 112, 260 98 C 304 82, 332 64, 368 48"
-                fill="none"
-                stroke="#1d3c45"
-                stroke-width="2.4"
-              />
+              <!-- Row 1: PV37–PV40 (Beta One <= 12m) -->
+              <text x="16" y="59" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#3d5a4c">PV37&ndash;PV40</text>
+              <text x="16" y="71" font-family="sans-serif" font-size="8.5" fill="#57554f">Beta One &middot; Cash Flow</text>
+              <rect x="118" y="48" width="58" height="22" fill="#3d5a4c" />
+              <text x="184" y="63" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#181816">&le; 12 mo ($536K&rarr;$658K)</text>
 
-              <!-- Milestone 1: 2014 -->
-              <line x1="56" y1="174" x2="56" y2="196" stroke="#c8c3b6" stroke-width="1" stroke-dasharray="2 2" />
-              <circle cx="56" cy="174" r="5" fill="#1d3c45" />
-              <text x="56" y="152" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#181816">1 Client</text>
-              <text x="56" y="164" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#57554f">Foundation</text>
-              <text x="56" y="216" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#57554f">2014</text>
+              <!-- Row 2: PV25–PV36 (Beta Two 12–24m) -->
+              <text x="16" y="101" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#7c5c24">PV25&ndash;PV36</text>
+              <text x="16" y="113" font-family="sans-serif" font-size="8.5" fill="#57554f">Beta Two &middot; Scale</text>
+              <rect x="118" y="90" width="116" height="22" fill="#9a7432" />
+              <text x="242" y="105" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#181816">12&ndash;24 mo ($2.2M Bench)</text>
 
-              <!-- Milestone 2: 2018 -->
-              <line x1="154" y1="138" x2="154" y2="196" stroke="#c8c3b6" stroke-width="1" stroke-dasharray="2 2" />
-              <circle cx="154" cy="138" r="5" fill="#1d3c45" />
-              <text x="154" y="114" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#181816">10 Institutional</text>
-              <text x="154" y="126" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#57554f">$100M+ Budgets</text>
-              <text x="154" y="216" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#57554f">2018</text>
+              <!-- Row 3: PV15–PV24 (RBL Banking 24–60m) -->
+              <text x="16" y="143" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1d3c45">PV15&ndash;PV24</text>
+              <text x="16" y="155" font-family="sans-serif" font-size="8.5" fill="#57554f">RBL / Bank Grade</text>
+              <rect x="118" y="132" width="224" height="22" fill="#1d3c45" />
+              <text x="348" y="147" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#1d3c45">24&ndash;60 mo</text>
 
-              <!-- Milestone 3: 2021 -->
-              <line x1="260" y1="98" x2="260" y2="196" stroke="#c8c3b6" stroke-width="1" stroke-dasharray="2 2" />
-              <circle cx="260" cy="98" r="5" fill="#3d5a4c" />
-              <text x="260" y="66" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3d5a4c">200+ Helix</text>
-              <text x="260" y="78" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#57554f">Digital Redesign</text>
-              <text x="260" y="216" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#57554f">2021</text>
+              <!-- Row 4: PV10–PV14 (Non-Clearing Ceiling >60m) -->
+              <text x="16" y="185" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#77746c">PV10&ndash;PV14</text>
+              <text x="16" y="197" font-family="sans-serif" font-size="8.5" fill="#77746c">Non-Clearing</text>
+              <rect x="118" y="174" width="276" height="22" fill="#eae7df" stroke="#b9b4a8" stroke-width="1" stroke-dasharray="3 2" />
+              <text x="256" y="189" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#57554f">Theoretical Engineering Ceiling (Pre-RAF)</text>
 
-              <!-- Milestone 4: 2024-26 -->
-              <line x1="368" y1="48" x2="368" y2="196" stroke="#9a7432" stroke-width="1.2" stroke-dasharray="2 2" />
-              <circle cx="368" cy="48" r="5.5" fill="#9a7432" />
-              <text x="360" y="22" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1d3c45">515,000 APIs</text>
-              <text x="360" y="34" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#9a7432">GEM System</text>
-              <text x="368" y="216" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#1d3c45">2024&ndash;26</text>
+              <!-- Bottom Axis Labels -->
+              <line x1="118" y1="206" x2="404" y2="206" stroke="#dad6cc" stroke-width="1" />
+              <text x="118" y="220" text-anchor="middle" font-family="monospace" font-size="9" fill="#57554f">0m</text>
+              <text x="176" y="220" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#3d5a4c">12m</text>
+              <text x="234" y="220" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#7c5c24">24m</text>
+              <text x="342" y="220" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#1d3c45">60m Ceiling</text>
+              <text x="342" y="234" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#57554f">Full Principal Recovery Limit</text>
             </svg>
             <p class="visual-caption">
-              <strong>Twelve-Year Strategy Trajectory:</strong> Evolving from large equity-backed
-              mandates, through a 2021 digital redesign, into a mapped nationwide platform built for
-              professional regional operators and bankable underwriting.
+              <strong>The Helix Price Guide (PV10&ndash;PV40):</strong> Clearing prices are governed
+              by how rapidly principal returns to the buyer&rsquo;s balance sheet&mdash;not seller
+              sunk costs or theoretical type curves.
             </p>
           </aside>
         </div>
 
-        <!-- Quiet Institutional Record Strip -->
-        <div class="record-strip" aria-label="Institutional Track Record Summary">
+        <!-- Audited Empirical Proof Strip -->
+        <div class="record-strip" aria-label="Audited Clearing and Underwriting Benchmarks">
           <div class="record-item">
-            <div class="record-num mono">12+ Years</div>
-            <div class="record-label">Multi-basin execution across operating oil &amp; gas enterprises and institutional mandates</div>
+            <div class="record-num mono">PV10&ndash;PV40</div>
+            <div class="record-label">Objective Helix Price Guide calibrated to a 60-month Full Principal Recovery ceiling</div>
           </div>
           <div class="record-item">
-            <div class="record-num mono">$1B+</div>
-            <div class="record-label">Multiple energy enterprises built from zero assets, delivering institutional-scale returns</div>
+            <div class="record-num mono">64 Days</div>
+            <div class="record-label">100% digital/phone close (May 29&ndash;Aug 1, 2025), 12-mo realized ROI verified through Aug 2026</div>
           </div>
           <div class="record-item">
             <div class="record-num mono">515,000+</div>
             <div class="record-label">Individually mapped Lower 48 API well files inside the GEM underwriting framework</div>
           </div>
           <div class="record-item">
-            <div class="record-num mono">12&ndash;22 Mo</div>
-            <div class="record-label">Verified principal recovery benchmarks across conventional workover and buy-and-hold mandates</div>
+            <div class="record-num mono">$1B+</div>
+            <div class="record-label">Multiple energy enterprises built from zero assets across 12+ years of multi-basin execution</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 1: The 12-Year Evolution & Structural Market Discovery -->
-    <section id="evolution">
+    <!-- Section 1: The Helix Price Guide (PV10–PV40) & Empirical Proof Block -->
+    <section id="recovery" class="section-alt">
       <div class="container">
-        <p class="eyebrow">Section 01 &bull; Institutional Lineage</p>
-        <h2>How Twelve Years in the Field Revealed the Real Opportunity</h2>
+        <p class="eyebrow">Section 01 &bull; The Helix Price Guide &amp; Empirical Proof</p>
+        <h2>PV10&ndash;PV40 Underwriting &amp; Audited Clearing Benchmarks</h2>
         <p class="section-intro">
-          Beachwood Quantum did not begin as software. It grew out of twelve years bridging both
-          ends of the energy market—from multi-hundred-million-dollar institutional budgets down to
-          hands-on regional wellheads—revealing the exact middle-market gap no one was mapping cleanly.
+          In selective-capital environments, clearing prices are governed by verifiable wellhead
+          cash velocity and principal protection&mdash;not seller sunk costs or theoretical tail
+          reserves. Every Lower 48 package is graded across four objective PV bands anchored to
+          time-stamped field performance.
         </p>
 
-        <div class="era-grid">
-          <article class="era-card">
+        <!-- Four-Grade Helix Price Guide Scale -->
+        <div id="price-guide" class="pv-grade-grid" aria-label="The PV10 to PV40 Helix Grading Scale">
+          <article class="pv-grade-card grade-beta1">
             <div>
-              <div class="era-year mono">2014 &ndash; 2018</div>
-              <h3 class="era-metric">1 Client to 10 Institutional Mandates</h3>
+              <p class="card-tag">Beta One &bull; Immediate Cash-Flow</p>
+              <p class="pv-band mono">PV37&ndash;PV40</p>
+              <span class="pv-velocity">&le; 12 Mo Principal Recovery</span>
               <p>
-                Built from a single operating client in 2014 to ten active equity-backed clients
-                carrying multi-hundred-million-dollar acquisition budgets—forging conservative
-                underwriting math across multiple basins and operating companies.
+                Structured for four-quarter principal recovery via verified trailing net operating
+                income (NOI) and targeted workover remediation&mdash;benchmarked at the
+                <strong>$536,450.00</strong> acquisition / <strong>$657,826.40</strong> post-workover
+                standard.
               </p>
             </div>
           </article>
 
-          <article class="era-card accent-sage">
+          <article class="pv-grade-card grade-beta2">
             <div>
-              <div class="era-year mono">2021</div>
-              <h3 class="era-metric">Digital Redesign &amp; 200+ Helix Subscribers</h3>
+              <p class="card-tag">Beta Two &bull; Strategic Scale</p>
+              <p class="pv-band mono">PV25&ndash;PV36</p>
+              <span class="pv-velocity">12&ndash;24 Mo Principal Recovery</span>
               <p>
-                A digital redesign expanded advisory reach beyond large private-equity buyers. The
-                initial Helix platform grew past 200 subscribers evaluating smaller ~$10,000 regional
-                wells near Oklahoma—hands-on &ldquo;wrench&rdquo; opportunities at local scale.
+                Multi-well or horizontal packages balancing immediate cash velocity with
+                institutional exit scalability&mdash;benchmarked by a <strong>$2.2M Delaware
+                Basin</strong> anchor achieving sub-24-month recovery (~22 months) on a
+                <strong>$1B+</strong> exit path.
               </p>
             </div>
           </article>
 
-          <article class="era-card accent-brass">
+          <article class="pv-grade-card">
             <div>
-              <div class="era-year mono">2022 &ndash; 2024</div>
-              <h3 class="era-metric">Uncovering the 200-Year Backlog</h3>
+              <p class="card-tag">RBL &bull; Conventional Banking</p>
+              <p class="pv-band mono">PV15&ndash;PV24</p>
+              <span class="pv-velocity">24&ndash;60 Mo Principal Recovery</span>
               <p>
-                Operating across both extremes exposed the real structural crisis: an estimated
-                200-year backlog of aging, mismanaged wells—too fragmented for institutional
-                spreadsheets, yet far beyond hobby scale.
+                Proved developed producing (PDP) assets clearing inside the 60-month principal
+                ceiling, engineered to satisfy conservative borrowing-base coverage and hedged
+                cash-flow covenants.
               </p>
             </div>
           </article>
 
-          <article class="era-card">
+          <article class="pv-grade-card grade-ceiling">
             <div>
-              <div class="era-year mono">2024 &ndash; 2026</div>
-              <h3 class="era-metric">515,000 Mapped Professional Assets</h3>
+              <p class="card-tag">Ceiling &bull; Pre-RAF Engineering</p>
+              <p class="pv-band mono">PV10&ndash;PV14</p>
+              <span class="pv-velocity">Non-Clearing Ceiling</span>
               <p>
-                Developed the <a href="gem.html">GEM System</a> around 515,000 individually mapped
-                Lower 48 APIs—production-backed assets in the hundreds-of-thousands range built to
-                match the mindset of professional regional operators and clear banking language.
+                Theoretical engineering reserve value prior to risk-adjustment factors (RAFs),
+                saltwater disposal drag, field downtime, and buyer cost of capital.
               </p>
             </div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <!-- Section 2: Underwriting Discipline & Full Principal Recovery (Now With Full Context) -->
-    <section id="recovery" class="section-alt">
-      <div class="container">
-        <p class="eyebrow">Section 02 &bull; Underwriting Discipline &amp; Proven Benchmarks</p>
-        <h2>Full Principal Recovery Across a 60-Month Conventional Cycle</h2>
-        <p class="section-intro">
-          That twelve-year history rests on one underwriting discipline: model conservatively for real
-          field risk—production settling uncertainty, operating cost pressure, and severe price
-          drawdowns—so invested principal returns cleanly and remaining reserves operate free of
-          capital drag.
-        </p>
 
         <div class="recovery-layout">
           <div class="visual-frame" style="background-color: var(--bg);">
             <svg viewBox="0 0 380 225" role="img" aria-labelledby="horizon-title horizon-desc">
               <title id="horizon-title">Full Principal Recovery Horizon</title>
               <desc id="horizon-desc">
-                A horizon diagram illustrating accelerated principal recovery at roughly 12 months through active workovers and 22 months through conservative buy-and-hold positioning compared to a 60-month conventional commodity cycle.
+                A horizon diagram illustrating accelerated principal recovery at 12 months or less through Beta One active workovers and under 24 months through Beta Two conservative positioning compared to a 60-month conventional commodity cycle.
               </desc>
               <rect x="0" y="0" width="380" height="225" fill="#faf9f6" />
               <rect x="0" y="150" width="380" height="75" fill="#eae7df" />
@@ -1328,74 +1444,106 @@
               />
               <circle cx="102" cy="150" r="4.8" fill="#3d5a4c" />
               <text x="102" y="134" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#181816">
-                ~12m Workover
+                Beta One (&le;12m)
               </text>
               <circle cx="176" cy="150" r="4.8" fill="#9a7432" />
               <text x="176" y="172" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#181816">
-                ~22m Buy &amp; Hold
+                Beta Two (&le;24m)
               </text>
               <circle cx="314" cy="150" r="4.8" fill="#1d3c45" />
               <text x="314" y="134" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#57554f">
-                60m Baseline
+                60m Ceiling
               </text>
             </svg>
             <p class="visual-caption">
-              <strong>Conservative Math First:</strong> Underwritten to recover 100% of principal
-              within a 60-month cycle—leaving upside from active fieldwork and disciplined positioning
-              to compress payback cleanly without relying on aggressive price forecasts.
+              <strong>Conservative Math First:</strong> Every transaction is underwritten to recover
+              100% of principal within a 60-month cycle—leaving active workover execution and
+              disciplined positioning to compress payback cleanly without aggressive price forecasts.
             </p>
           </div>
 
           <div style="display:flex;flex-direction:column;gap:1.25rem;">
             <article class="card">
-              <p class="card-tag">Benchmark 01 &bull; Active Field &amp; Workover Execution</p>
-              <p class="metric-line">~12-Month Capital Recovery vs. 60-Month Horizon</p>
+              <p class="card-tag">Empirical Proof 01 &bull; Audited 64-Day Digital Close</p>
+              <p class="metric-line">May 29 &ndash; Aug 1, 2025 Close &bull; Verified Through Aug 2026</p>
               <p>
-                Returned nearly all initial capital in roughly <strong>12 months</strong>—four years
-                ahead of a standard five-year cycle—through targeted field work and direct operational
-                oversight that generated immediate production response.
+                Structured and closed a Lower 48 upstream acquisition <strong>100% digitally and by
+                phone in 64 days</strong> using the bilateral 3-day price lock and 90-day field
+                validation protocol. Stayed on the books for twelve full post-close months through
+                <strong>August 2026</strong>, confirming realized production and cash-flow ROI to
+                the dollar.
               </p>
             </article>
 
             <article class="card">
-              <p class="card-tag">Benchmark 02 &bull; Conservative Buy-and-Hold Positioning</p>
-              <p class="metric-line">~22-Month Recovery &amp; $2M+ Anchor to $1B+ Exit</p>
+              <p class="card-tag">Empirical Proof 02 &bull; Beta One &amp; Beta Two Velocity</p>
+              <p class="metric-line">$536,450 &rarr; $657,826.40 Workover &amp; $2.2M Delaware Benchmark</p>
               <p>
-                Structured to withstand horizontal settling uncertainty, operating cost sensitivity,
-                and severe commodity drawdowns (such as 2020 price levels). Disciplined buy-and-hold
-                positioning still netted full recovery in roughly <strong>22 months</strong>—deploying
-                over <strong>$2 million</strong> into an immediately paying anchor that contributed to
-                an exit exceeding <strong>$1 billion</strong>.
+                Demonstrated <strong>&le;12-month principal recovery</strong> via targeted workover
+                remediation (Beta One) and <strong>sub-24-month recovery (~22 months)</strong> on a
+                <strong>$2.2M Delaware Basin</strong> anchor structured to withstand horizontal
+                settling uncertainty, LOE sensitivity, and severe commodity drawdowns on a
+                <strong>$1B+</strong> exit trajectory.
               </p>
             </article>
           </div>
         </div>
 
         <div class="highlight-strip">
-          <strong>Post-Payback Reserve Leverage:</strong> Once initial principal is recovered cleanly,
-          remaining producing reserves and surface infrastructure stand free of capital drag—funding
-          measured reinvestment and long-term operational endurance.
+          <strong>Post-Payback Reserve Leverage:</strong> Once initial principal returns cleanly to
+          the buyer&rsquo;s balance sheet, remaining producing reserves and surface infrastructure
+          operate free of capital drag&mdash;funding measured reinvestment and multi-year endurance.
         </div>
       </div>
     </section>
 
-    <!-- Section 3: Published Commercial Architecture (Track 01 + Track 02) -->
+    <!-- Section 2: Bilateral Execution Protocol & Published Commercial Architecture -->
     <section id="mandate">
       <div class="container">
         <div class="mandate-shell">
           <div class="mandate-header">
             <div>
-              <p class="eyebrow">Section 03 &bull; Published Commercial Architecture</p>
+              <p class="eyebrow">Section 02 &bull; Bilateral Execution Protocol &amp; Commercial Terms</p>
               <h2>Published Terms. Sovereign Execution.</h2>
               <p>
-                Beachwood Helix Corporation operates two distinct commercial desks with published
-                scopes and finite timelines&mdash;one for <strong>energy operators and capital
-                allocators</strong> underwriting physical assets, and one for <strong>quantum,
-                compute, and deep-tech leadership teams</strong> structuring bankable industrial
-                contracts.
+                Beachwood Helix Corporation anchors every engagement to verifiable clearing gates
+                rather than open-ended advisory bloat&mdash;operating two distinct commercial desks
+                for <strong>energy principals</strong> executing physical acquisitions and
+                <strong>quantum and compute leadership teams</strong> closing industrial contracts.
               </p>
             </div>
             <a href="agreement.html" class="btn btn-secondary">Review Full Agreement</a>
+          </div>
+
+          <!-- Bilateral 3-Day / 90-Day Clearing Protocol -->
+          <div id="protocol" class="protocol-strip" aria-label="Bilateral 3-Day Price Lock and 90-Day Field Validation Protocol">
+            <div class="protocol-step">
+              <p class="protocol-step-kicker">Gate 01 &middot; Days 1&ndash;3</p>
+              <h3>Objective Price Lock</h3>
+              <p>
+                Buyer and seller align on a binding Helix Price Guide (PV10&ndash;PV40) clearing
+                band backed by verified buyer liquidity. Seller operational focus stays
+                uninterrupted.
+              </p>
+            </div>
+            <div class="protocol-step">
+              <p class="protocol-step-kicker">Gate 02 &middot; Days 4&ndash;90</p>
+              <h3>Front-Loaded Field &amp; NRI Validation</h3>
+              <p>
+                Buyer runs physical wellhead testing, production verification, and Net Revenue
+                Interest (NRI) optimization. If field output diverges from reported volumes, buyer
+                commitment releases cleanly without penalty.
+              </p>
+            </div>
+            <div class="protocol-step">
+              <p class="protocol-step-kicker">Gate 03 &middot; Clearing Standard</p>
+              <h3>Disciplined Alignment, Zero Bloat</h3>
+              <p>
+                Fixed-fee scopes and charter retainers operate as a reproducible clearing
+                mechanism&mdash;protecting buyer principal and seller time across 515,000 mapped
+                Lower 48 APIs.
+              </p>
+            </div>
           </div>
 
           <div class="mandate-anchor-bar" aria-label="Direct Engagement Links">
@@ -1415,20 +1563,20 @@
                 <p class="card-tag">Track 01 &middot; Engagement 01 &bull; Closed Working Briefing</p>
                 <h3>The Principal Deal-Math Briefing</h3>
                 <p class="term-val mono">$2,000 / seat</p>
-                <span class="engagement-progression">01 &middot; Benchmark Deals</span>
+                <span class="engagement-progression">01 &middot; Helix Price Guide</span>
                 <div class="engagement-meta">
                   <div><span>Session:</span> <strong id="bw-briefing-session">Dec 10, 2026 &middot; 1:00&ndash;2:30 PM ET</strong></div>
                   <div><span>Capacity:</span> <strong>10&ndash;12 Seats Max</strong></div>
                 </div>
                 <p class="engagement-desc">
-                  Live working session plus written dossier on Beachwood&rsquo;s actual Lower 48
-                  underwriting benchmarks&mdash;sub-24-month horizontal payback versus 60-month
-                  recovery, PV37 anchoring, and workover cash velocity&mdash;so you see how our
-                  math holds on real deals before putting yours on the table.
+                  Live working session plus written dossier unpacking the Helix Price Guide
+                  (PV10&ndash;PV40), Beta One (&le;12m) and Beta Two (&le;24m) benchmarks, and the
+                  64-day digital close&mdash;so you see how our clearing math holds before putting
+                  a live asset on the table.
                 </p>
                 <ul class="lane-list">
-                  <li><strong>Deliverables:</strong> Closed live principal session + written benchmark deal dossier</li>
-                  <li><strong>Built For:</strong> Independent operators, family offices &amp; capital allocators evaluating non-op or workover acquisitions</li>
+                  <li><strong>Deliverables:</strong> Closed live principal session + written PV10&ndash;PV40 benchmark deal dossier</li>
+                  <li><strong>Built For:</strong> Independent operators, family offices &amp; RBL/capital allocators evaluating Lower 48 acquisitions</li>
                   <li><strong>Settlement:</strong> Corporate card, ACH, or wire invoice issued upon seat confirmation</li>
                 </ul>
               </div>
@@ -1447,7 +1595,7 @@
             <!-- Engagement 02: The Single-Asset Strategic Blueprint -->
             <article id="blueprint" class="engagement-card accent-sage" data-engagement-card="blueprint">
               <div>
-                <p class="card-tag">Track 01 &middot; Engagement 02 &bull; Bespoke Deal Underwriting</p>
+                <p class="card-tag">Track 01 &middot; Engagement 02 &bull; 3-Day Price Lock Readiness</p>
                 <h3>The Single-Asset Strategic Blueprint</h3>
                 <p class="term-val mono">$5,000 fixed</p>
                 <span class="engagement-progression">01 + Your Live Deal</span>
@@ -1457,14 +1605,14 @@
                 </div>
                 <p class="engagement-desc">
                   Everything in Engagement 01, plus a bespoke 48-hour written underwriting and
-                  execution plan built around one specific asset, wellbore package, or thesis you
-                  bring&mdash;complete with PV10&ndash;PV40 sensitivity, Anchor&ndash;Disturbance&ndash;Drift
-                  (ADD) stress-testing, and a 60-minute principal walkthrough so you know whether to
-                  wire capital, re-trade price, or walk away.
+                  3-day price-lock clearing plan built around one specific asset, wellbore package,
+                  or thesis you bring&mdash;complete with PV10&ndash;PV40 grading, ADD
+                  stress-testing, and a 60-minute walkthrough so you know whether to lock price,
+                  re-trade, or walk clean.
                 </p>
                 <ul class="lane-list">
                   <li><strong>Includes 01:</strong> Full Deal-Math Briefing access &amp; written benchmark dossier</li>
-                  <li><strong>Deliverables:</strong> 48-hour written underwriting &amp; execution plan + 60-minute principal walkthrough</li>
+                  <li><strong>Deliverables:</strong> 48-hour PV10&ndash;PV40 clearing plan + 90-day field validation checklist + 60-minute principal walkthrough</li>
                   <li><strong>Settlement:</strong> Flat-fee invoice (corporate card, ACH, or wire) issued upon scope confirmation</li>
                 </ul>
                 <p class="engagement-credit">
@@ -1487,23 +1635,22 @@
             <!-- Engagement 03: Charter Strategic Advisory -->
             <article id="retainer" class="engagement-card accent-brass" data-engagement-card="retainer">
               <div>
-                <p class="card-tag">Track 01 &middot; Engagement 03 &bull; Retained Architecture</p>
+                <p class="card-tag">Track 01 &middot; Engagement 03 &bull; Bilateral Clearing Mandate</p>
                 <h3>Charter Strategic Advisory</h3>
                 <p class="term-val mono">$9,000 / 90 days</p>
-                <span class="engagement-progression">02 + Ongoing Execution</span>
+                <span class="engagement-progression">02 + 3-Day / 90-Day Close</span>
                 <div class="engagement-meta">
                   <div><span>Slots:</span> <strong>2&ndash;3 Active</strong></div>
                   <div><span>Closing Fee:</span> <strong>3.0%</strong></div>
                 </div>
                 <p class="engagement-desc">
-                  Everything in Engagements 01 and 02, expanded into a retained multi-asset
-                  strategic plan, off-market origination alignment, and ongoing principal
-                  representation across your entire acquisition program under our published
-                  nine-section Fee Agreement.
+                  Everything in Engagements 01 and 02, expanded into full bilateral 3-day price
+                  lock and 90-day field/NRI validation execution across an active Lower 48
+                  acquisition program under our published nine-section Fee Agreement.
                 </p>
                 <ul class="lane-list">
-                  <li><strong>Includes 01 &amp; 02:</strong> Benchmark deal math + bespoke asset underwriting across live targets</li>
-                  <li><strong>Alignment Gate:</strong> $9,000 / 90d ($3,000 / 30d ongoing) paired with deal-level closing participation</li>
+                  <li><strong>Includes 01 &amp; 02:</strong> Helix Price Guide grading + bespoke asset underwriting across live targets</li>
+                  <li><strong>Clearing Gate:</strong> $9,000 / 90d ($3,000 / 30d ongoing) aligned to verified liquidity &amp; field-tested closes</li>
                   <li><strong>Transaction Terms:</strong> 3.0% of cash Consideration at Closing with 12-month post-term coverage</li>
                 </ul>
               </div>
@@ -1643,6 +1790,128 @@
             delivery. Direct invoice, corporate card, ACH, or domestic wire instructions are issued
             privately upon confirmation under <strong>The Beachwood Helix Corporation</strong>.
           </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Institutional Lineage & 12-Year Pedigree (Supporting Proof) -->
+    <section id="evolution">
+      <div class="container">
+        <div class="lineage-intro-grid">
+          <div>
+            <p class="eyebrow">Section 03 &bull; Institutional Lineage &amp; 12-Year Pedigree</p>
+            <h2>Twelve Years in the Field Behind the Standard</h2>
+            <p class="section-intro" style="margin-bottom: 0;">
+              The Helix Price Guide did not originate as software. It was forged over twelve years
+              operating across both extremes of American energy&mdash;from multi-hundred-million-dollar
+              equity-backed acquisition budgets down to hands-on regional wellheads&mdash;exposing
+              the middle-market clearing gap that 515,000 mapped APIs now make legible.
+            </p>
+          </div>
+
+          <aside class="visual-frame" aria-label="Beachwood 2014 to 2026 Strategy Growth Trajectory">
+            <svg viewBox="0 0 420 245" role="img" aria-labelledby="arc-title arc-desc">
+              <title id="arc-title">2014 to 2026 Beachwood Strategy Evolution</title>
+              <desc id="arc-desc">
+                Progression from 1 operating client in 2014, to 10 institutional clients with multi-hundred-million-dollar budgets in 2018, to 200+ Helix subscribers after the 2021 digital redesign, to 515,000 mapped Lower 48 assets in the 2024-2026 GEM System.
+              </desc>
+              <rect x="0" y="0" width="420" height="245" fill="#faf9f6" />
+
+              <line x1="28" y1="196" x2="394" y2="196" stroke="#dad6cc" stroke-width="1.2" />
+              <line x1="28" y1="146" x2="394" y2="146" stroke="#eae7df" stroke-width="1" stroke-dasharray="3 3" />
+              <line x1="28" y1="96" x2="394" y2="96" stroke="#eae7df" stroke-width="1" stroke-dasharray="3 3" />
+              <line x1="28" y1="46" x2="394" y2="46" stroke="#eae7df" stroke-width="1" stroke-dasharray="3 3" />
+
+              <path
+                d="M 56 196 L 56 174 L 154 138 L 260 98 L 368 48 L 368 196 Z"
+                fill="rgba(29, 60, 69, 0.08)"
+              />
+              <path
+                d="M 56 174 C 102 162, 118 148, 154 138 C 198 126, 224 112, 260 98 C 304 82, 332 64, 368 48"
+                fill="none"
+                stroke="#1d3c45"
+                stroke-width="2.4"
+              />
+
+              <line x1="56" y1="174" x2="56" y2="196" stroke="#c8c3b6" stroke-width="1" stroke-dasharray="2 2" />
+              <circle cx="56" cy="174" r="5" fill="#1d3c45" />
+              <text x="56" y="152" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#181816">1 Client</text>
+              <text x="56" y="164" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#57554f">Foundation</text>
+              <text x="56" y="216" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#57554f">2014</text>
+
+              <line x1="154" y1="138" x2="154" y2="196" stroke="#c8c3b6" stroke-width="1" stroke-dasharray="2 2" />
+              <circle cx="154" cy="138" r="5" fill="#1d3c45" />
+              <text x="154" y="114" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#181816">10 Institutional</text>
+              <text x="154" y="126" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#57554f">$100M+ Budgets</text>
+              <text x="154" y="216" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#57554f">2018</text>
+
+              <line x1="260" y1="98" x2="260" y2="196" stroke="#c8c3b6" stroke-width="1" stroke-dasharray="2 2" />
+              <circle cx="260" cy="98" r="5" fill="#3d5a4c" />
+              <text x="260" y="66" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3d5a4c">200+ Helix</text>
+              <text x="260" y="78" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#57554f">Digital Redesign</text>
+              <text x="260" y="216" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#57554f">2021</text>
+
+              <line x1="368" y1="48" x2="368" y2="196" stroke="#9a7432" stroke-width="1.2" stroke-dasharray="2 2" />
+              <circle cx="368" cy="48" r="5.5" fill="#9a7432" />
+              <text x="360" y="22" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1d3c45">515,000 APIs</text>
+              <text x="360" y="34" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#9a7432">GEM System</text>
+              <text x="368" y="216" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#1d3c45">2024&ndash;26</text>
+            </svg>
+            <p class="visual-caption">
+              <strong>Twelve-Year Operational Lineage:</strong> From equity-backed mandates and a
+              2021 digital redesign to 515,000 mapped Lower 48 assets and audited digital execution.
+            </p>
+          </aside>
+        </div>
+
+        <div class="era-grid">
+          <article class="era-card">
+            <div>
+              <div class="era-year mono">2014 &ndash; 2018</div>
+              <h3 class="era-metric">1 Client to 10 Institutional Mandates</h3>
+              <p>
+                Built from a single operating client in 2014 to ten active equity-backed clients
+                carrying multi-hundred-million-dollar acquisition budgets—forging conservative
+                underwriting math across multiple basins and operating companies.
+              </p>
+            </div>
+          </article>
+
+          <article class="era-card accent-sage">
+            <div>
+              <div class="era-year mono">2021</div>
+              <h3 class="era-metric">Digital Redesign &amp; 200+ Helix Subscribers</h3>
+              <p>
+                A digital redesign expanded advisory reach beyond large private-equity buyers. The
+                initial Helix platform grew past 200 subscribers evaluating smaller ~$10,000 regional
+                wells near Oklahoma—hands-on &ldquo;wrench&rdquo; opportunities at local scale.
+              </p>
+            </div>
+          </article>
+
+          <article class="era-card accent-brass">
+            <div>
+              <div class="era-year mono">2022 &ndash; 2024</div>
+              <h3 class="era-metric">Uncovering the 200-Year Backlog</h3>
+              <p>
+                Operating across both extremes exposed the real structural gap: an estimated
+                200-year backlog of aging, mismanaged wells—too fragmented for institutional
+                spreadsheets, yet far beyond hobby scale.
+              </p>
+            </div>
+          </article>
+
+          <article class="era-card">
+            <div>
+              <div class="era-year mono">2024 &ndash; 2026</div>
+              <h3 class="era-metric">515,000 Mapped Assets &amp; 64-Day Digital Close</h3>
+              <p>
+                Codified the <a href="gem.html">GEM System</a> around 515,000 individually mapped
+                Lower 48 APIs and validated the bilateral 3-day / 90-day clearing protocol in a
+                100% digital/phone close verified through August 2026.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
     </section>

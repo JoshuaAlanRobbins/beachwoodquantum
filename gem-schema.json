@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://beachwoodquantum.com/gem-schema.json",
+  "title": "GEM Living API Well File — Stateless B2A Pricing & Clearing Contract",
+  "description": "Canonical JSON Schema for a Beachwood Systems GEM Living API Well File. Born out of Oklahoma City / STACK private-equity asset cycles to unify four disconnected upstream silos—Geology, Engineering, Land, and Legal—into one common language (money and pictures). GEM operates as a stateless, zero-stagnation pricing and clearing overlay validated against WellDatabase (public regulatory filings since 2018), ComboCurve (decline-curve engineering), and EIA monthly commodity pricing—grading Lower 48 upstream oil and gas assets onto The Helix Price Guide (PV10-PV40).",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "epistemic_tier",
+    "asset_id",
+    "well_profile",
+    "production_type",
+    "opportunity_status",
+    "stage1_inputs",
+    "first_party_bom",
+    "stage1_outputs",
+    "clearing_gates",
+    "validation_lineage"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "epistemic_tier": {
+      "type": "string",
+      "enum": ["commercial_bankable"],
+      "description": "Strict epistemic boundary: all GEM well files used in client underwriting rest exclusively on physical rock economics, regulatory filings, and first-party vendor BOM quotes—never on unvalidated Horizon R&D (spec.html)."
+    },
+    "asset_id": {
+      "type": "string",
+      "description": "Anonymized archetype key or NDA-protected API well identifier."
+    },
+    "helix_deal_id": {
+      "type": ["string", "null"],
+      "description": "Internal Beachwood Helix Corporation clearing desk reference number."
+    },
+    "basin_or_region": {
+      "type": "string",
+      "description": "Generalized Lower 48 basin or geological province (redacted for public archetypes)."
+    },
+    "well_profile": {
+      "type": "string",
+      "enum": ["vertical_conventional", "shallow_shelf", "legacy_stripper", "horizontal_anchor", "multi_well_package"]
+    },
+    "production_type": {
+      "type": "string",
+      "enum": ["oil_weighted", "oil_and_associated_gas", "gas_weighted"]
+    },
+    "opportunity_status": {
+      "type": "string",
+      "enum": ["market_priced", "price_locked_3d", "field_validation_90d", "cleared", "non_clearing_negative_value"]
+    },
+    "stage1_inputs": {
+      "type": "object",
+      "required": [
+        "net_bopd",
+        "net_mcfd",
+        "realized_wti_usd_bbl",
+        "realized_gas_usd_mcf",
+        "acquisition_basis_usd",
+        "first_party_workover_bom_usd",
+        "monthly_loe_swd_taxes_usd"
+      ],
+      "properties": {
+        "gross_bopd": { "type": "number", "minimum": 0, "description": "Gross daily oil production prior to NRI decimal adjustment." },
+        "net_bopd": { "type": "number", "minimum": 0 },
+        "net_mcfd": { "type": "number", "minimum": 0 },
+        "nri_decimal": { "type": "number", "minimum": 0, "maximum": 1 },
+        "wi_decimal": { "type": "number", "minimum": 0, "maximum": 1 },
+        "realized_wti_usd_bbl": { "type": "number", "minimum": 0 },
+        "realized_gas_usd_mcf": { "type": "number", "minimum": 0 },
+        "acquisition_basis_usd": { "type": "number", "minimum": 0 },
+        "first_party_workover_bom_usd": { "type": "number", "minimum": 0 },
+        "monthly_loe_swd_taxes_usd": { "type": "number", "minimum": 0 }
+      }
+    },
+    "ownership_and_governance": {
+      "type": "object",
+      "description": "Separates NRI revenue leverage (>75% NRI baseline) from Operated WI field execution authority (eliminating non-technical outside AFE/ballot approval lag) and screens hard uneconomic features such as high-volume trucked water.",
+      "properties": {
+        "operated_control": { "type": "boolean" },
+        "nri_above_75_leverage_rule": { "type": "string" },
+        "uneconomic_feature_screen": { "type": "string" }
+      }
+    },
+    "first_party_bom": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["category", "specification", "quote_source"],
+        "properties": {
+          "category": { "type": "string" },
+          "specification": { "type": "string" },
+          "quote_source": { "type": "string" }
+        }
+      }
+    },
+    "stage1_outputs": {
+      "type": "object",
+      "required": [
+        "total_capital_basis_usd",
+        "monthly_gross_revenue_usd",
+        "monthly_noi_usd",
+        "payback_months",
+        "sixty_month_net_surplus_usd",
+        "clears_60m_ceiling",
+        "helix_pv_grade",
+        "helix_band"
+      ],
+      "properties": {
+        "total_capital_basis_usd": { "type": "number" },
+        "monthly_gross_revenue_usd": { "type": "number" },
+        "monthly_noi_usd": { "type": "number" },
+        "payback_months": { "type": ["number", "null"] },
+        "sixty_month_net_surplus_usd": { "type": "number" },
+        "clears_60m_ceiling": { "type": "boolean" },
+        "helix_pv_grade": { "type": "integer", "minimum": 10, "maximum": 40 },
+        "helix_band": {
+          "type": "string",
+          "enum": ["Beta One (PV37-PV40)", "Beta Two (PV25-PV36)", "RBL Bank Grade (PV15-PV24)", "Non-Clearing Ceiling (PV10-PV14)"]
+        }
+      }
+    },
+    "stage2_blueprint_scope": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Full decline-curve/ADD, WI/NRI, gas/NGL gathering, SWD, and P&A/ARO adjustments executed in Engagement 02 ($5,000 / 48-hr Single-Asset Blueprint)."
+    },
+    "clearing_gates": {
+      "type": "object",
+      "required": ["gate_01_3d_price_lock", "gate_02_90d_field_nri_psa", "gate_03_clearing_close"],
+      "properties": {
+        "gate_01_3d_price_lock": { "type": "string", "enum": ["VERIFIED", "PENDING", "BLOCKED"] },
+        "gate_02_90d_field_nri_psa": { "type": "string", "enum": ["VERIFIED", "PENDING", "BLOCKED"] },
+        "gate_03_clearing_close": { "type": "string", "enum": ["VERIFIED", "PENDING", "BLOCKED"] }
+      }
+    },
+    "validation_lineage": {
+      "type": "object",
+      "required": ["regulatory_source_partner", "engineering_validation_partner", "commodity_basis"],
+      "properties": {
+        "regulatory_source_partner": { "type": "string" },
+        "engineering_validation_partner": { "type": "string" },
+        "commodity_basis": { "type": "string" },
+        "warehousing_model": { "type": "string" }
+      }
+    }
+  }
+}

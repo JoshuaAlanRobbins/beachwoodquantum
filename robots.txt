@@ -8,3 +8,5 @@ Sitemap: https://beachwoodquantum.com/sitemap.xml
 # https://beachwoodquantum.com/mandates.json
 # https://beachwoodquantum.com/.well-known/agent-card.json
 # https://beachwoodquantum.com/.well-known/security.txt
+# https://beachwoodquantum.com/gem-schema.json
+# https://beachwoodquantum.com/gem-archetypes.json

@@ -139,6 +139,8 @@ jobs:
           required_files = [
               ".nojekyll",
               "sow.html",
+              "gem-schema.json",
+              "gem-archetypes.json",
               "llms.txt",
               "llms-full.txt",
               "mandates.json",
@@ -154,14 +156,17 @@ jobs:
           # 2. Validate JSON & XML syntax
           mandates = None
           agent_card = None
-          try:
-              mandates = json.load(open("mandates.json", encoding="utf-8"))
-          except Exception as exc:
-              errors.append(f"mandates.json invalid JSON: {exc}")
-          try:
-              agent_card = json.load(open(".well-known/agent-card.json", encoding="utf-8"))
-          except Exception as exc:
-              errors.append(f".well-known/agent-card.json invalid JSON: {exc}")
+          gem_schema = None
+          gem_archetypes = None
+          for jname in ["mandates.json", ".well-known/agent-card.json", "gem-schema.json", "gem-archetypes.json"]:
+              try:
+                  loaded = json.load(open(jname, encoding="utf-8"))
+                  if jname == "mandates.json": mandates = loaded
+                  elif jname == ".well-known/agent-card.json": agent_card = loaded
+                  elif jname == "gem-schema.json": gem_schema = loaded
+                  elif jname == "gem-archetypes.json": gem_archetypes = loaded
+              except Exception as exc:
+                  errors.append(f"{jname} invalid JSON: {exc}")
           try:
               ET.parse("sitemap.xml")
           except Exception as exc:
@@ -184,7 +189,7 @@ jobs:
               if not any("mandates.json" in a for a in alts):
                   errors.append(f"{page}: missing alternate link to mandates.json")
 
-          # 4. Validate every internal #fragment URL across JSON-LD, mandates.json, agent-card.json, llms*.txt
+          # 4. Validate every internal #fragment URL across JSON-LD, mandates.json, agent-card.json, gem-archetypes.json, llms*.txt
           jsonld_blob = "\n".join(
               b for page in core_pages for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html_bodies[page], re.S)
           )
@@ -192,6 +197,7 @@ jobs:
               ("HTML JSON-LD", jsonld_blob),
               ("mandates.json", open("mandates.json", encoding="utf-8").read()),
               (".well-known/agent-card.json", open(".well-known/agent-card.json", encoding="utf-8").read()),
+              ("gem-archetypes.json", open("gem-archetypes.json", encoding="utf-8").read()),
               ("llms.txt", open("llms.txt", encoding="utf-8").read()),
               ("llms-full.txt", open("llms-full.txt", encoding="utf-8").read()),
           ]
@@ -207,7 +213,7 @@ jobs:
                   if norm_path in dom_ids and frag not in dom_ids[norm_path]:
                       errors.append(f"{src_name}: broken fragment anchor {u} (#{frag} missing in {norm_path})")
 
-          # 5. Enforce Scope Firewall, Price Parity, Wire-Only Settlement & Governance Invariants
+          # 5. Enforce Scope Firewall, Price Parity, GEM Deterministic Math Parity & Governance Invariants
           if mandates:
               if mandates.get("$schema") == "https://beachwoodquantum.com/mandates.json":
                   errors.append("mandates.json: self-referential $schema is invalid")
@@ -228,6 +234,42 @@ jobs:
                   for fname, text in [("index.html", html_bodies["index.html"]), ("llms.txt", llms_txt), ("llms-full.txt", llms_full)]:
                       if price_str not in text:
                           errors.append(f"Price parity drift: {price_str} (Engagement {e['id']}) missing from {fname}")
+
+          if gem_schema and gem_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
+              errors.append("gem-schema.json: must declare Draft 2020-12 $schema")
+
+          if gem_archetypes:
+              archs = gem_archetypes.get("archetypes", [])
+              if len(archs) != 4:
+                  errors.append(f"gem-archetypes.json: expected 4 archetypes, found {len(archs)}")
+              for a in archs:
+                  if a.get("epistemic_tier") != "commercial_bankable":
+                      errors.append(f"gem-archetypes.json: {a.get('asset_id')} missing commercial_bankable epistemic_tier")
+                  inp = a["stage1_inputs"]
+                  out = a["stage1_outputs"]
+                  calc_cap = inp["acquisition_basis_usd"] + inp["first_party_workover_bom_usd"]
+                  calc_gross = inp["net_bopd"] * 30.4 * inp["realized_wti_usd_bbl"] + inp["net_mcfd"] * 30.4 * inp["realized_gas_usd_mcf"]
+                  calc_noi = calc_gross - inp["monthly_loe_swd_taxes_usd"]
+                  calc_payback = round(calc_cap / calc_noi, 1) if calc_noi > 0 else None
+                  calc_surplus = calc_noi * 60 - calc_cap
+                  if abs(calc_cap - out["total_capital_basis_usd"]) > 1.0:
+                      errors.append(f"gem-archetypes.json: {a['asset_id']} capital math mismatch")
+                  if abs(calc_noi - out["monthly_noi_usd"]) > 1.0:
+                      errors.append(f"gem-archetypes.json: {a['asset_id']} Monthly NOI math mismatch")
+                  if calc_payback != out["payback_months"]:
+                      errors.append(f"gem-archetypes.json: {a['asset_id']} payback mismatch ({calc_payback} vs {out['payback_months']})")
+                  if abs(calc_surplus - out["sixty_month_net_surplus_usd"]) > 5.0:
+                      errors.append(f"gem-archetypes.json: {a['asset_id']} 60m surplus math mismatch")
+              bench = gem_archetypes.get("empirical_closed_clearing_benchmark")
+              if not bench:
+                  errors.append("gem-archetypes.json: missing empirical_closed_clearing_benchmark")
+              else:
+                  if abs(bench["gross_bopd"] * bench["baseline_nri_decimal"] - bench["baseline_net_bopd"]) > 0.01:
+                      errors.append("gem-archetypes.json: benchmark net BOPD mismatch")
+                  if abs(bench["calibrated_listing_price_usd"] / bench["gross_bopd"] - bench["price_per_gross_bopd_usd"]) > 0.02:
+                      errors.append("gem-archetypes.json: benchmark $/gross BOPD mismatch")
+                  if abs(bench["calibrated_listing_price_usd"] / bench["baseline_net_bopd"] - bench["price_per_net_bopd_usd"]) > 0.02:
+                      errors.append("gem-archetypes.json: benchmark $/net BOPD mismatch")
 
           if agent_card:
               if agent_card.get("governanceAndSecurity", {}).get("onSitePaymentDataHousing") is not False:

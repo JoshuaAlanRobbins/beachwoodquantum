@@ -242,24 +242,34 @@ jobs:
               archs = gem_archetypes.get("archetypes", [])
               if len(archs) != 4:
                   errors.append(f"gem-archetypes.json: expected 4 archetypes, found {len(archs)}")
+              allowed_top_keys = set(gem_schema.get("properties", {}).keys()) if gem_schema else set()
               for a in archs:
                   if a.get("epistemic_tier") != "commercial_bankable":
                       errors.append(f"gem-archetypes.json: {a.get('asset_id')} missing commercial_bankable epistemic_tier")
+                  if allowed_top_keys:
+                      extra_keys = set(a.keys()) - allowed_top_keys
+                      if extra_keys:
+                          errors.append(f"gem-archetypes.json: {a.get('asset_id')} has undeclared schema keys {sorted(extra_keys)}")
                   inp = a["stage1_inputs"]
                   out = a["stage1_outputs"]
                   calc_cap = inp["acquisition_basis_usd"] + inp["first_party_workover_bom_usd"]
-                  calc_gross = inp["net_bopd"] * 30.4 * inp["realized_wti_usd_bbl"] + inp["net_mcfd"] * 30.4 * inp["realized_gas_usd_mcf"]
-                  calc_noi = calc_gross - inp["monthly_loe_swd_taxes_usd"]
+                  calc_rev = inp["net_bopd"] * 30.4 * inp["realized_wti_usd_bbl"] + inp["net_mcfd"] * 30.4 * inp["realized_gas_usd_mcf"]
+                  calc_noi = calc_rev - inp["monthly_loe_swd_taxes_usd"]
                   calc_payback = round(calc_cap / calc_noi, 1) if calc_noi > 0 else None
                   calc_surplus = calc_noi * 60 - calc_cap
                   if abs(calc_cap - out["total_capital_basis_usd"]) > 1.0:
                       errors.append(f"gem-archetypes.json: {a['asset_id']} capital math mismatch")
+                  if abs(calc_rev - out["monthly_net_revenue_pre_loe_usd"]) > 1.0:
+                      errors.append(f"gem-archetypes.json: {a['asset_id']} net revenue math mismatch")
                   if abs(calc_noi - out["monthly_noi_usd"]) > 1.0:
                       errors.append(f"gem-archetypes.json: {a['asset_id']} Monthly NOI math mismatch")
                   if calc_payback != out["payback_months"]:
                       errors.append(f"gem-archetypes.json: {a['asset_id']} payback mismatch ({calc_payback} vs {out['payback_months']})")
                   if abs(calc_surplus - out["sixty_month_net_surplus_usd"]) > 5.0:
                       errors.append(f"gem-archetypes.json: {a['asset_id']} 60m surplus math mismatch")
+                  stress = a.get("unmanaged_stress_case")
+                  if not stress or stress.get("monthly_noi_usd", 0) >= 0:
+                      errors.append(f"gem-archetypes.json: {a['asset_id']} missing negative-NOI unmanaged_stress_case")
               bench = gem_archetypes.get("empirical_closed_clearing_benchmark")
               if not bench:
                   errors.append("gem-archetypes.json: missing empirical_closed_clearing_benchmark")
@@ -270,6 +280,12 @@ jobs:
                       errors.append("gem-archetypes.json: benchmark $/gross BOPD mismatch")
                   if abs(bench["calibrated_listing_price_usd"] / bench["baseline_net_bopd"] - bench["price_per_net_bopd_usd"]) > 0.02:
                       errors.append("gem-archetypes.json: benchmark $/net BOPD mismatch")
+
+          # 5b. Enforce commercial epistemic firewall on gem.html (no Kagome/isotope visual or copy bleed)
+          gem_html_low = html_bodies["gem.html"].lower()
+          for bleed in ["anadarko-kagome-pilot.jpg", "cinnabar", "s-32", "saltwater hydrogeneration"]:
+              if bleed in gem_html_low:
+                  errors.append(f"gem.html epistemic bleed detected: '{bleed}' belongs on spec.html, not commercial gem.html")
 
           if agent_card:
               if agent_card.get("governanceAndSecurity", {}).get("onSitePaymentDataHousing") is not False:

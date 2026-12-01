@@ -1419,6 +1419,15 @@
               &nbsp;&middot;&nbsp;
               <a href="#commercialization" style="white-space:nowrap;"><strong>Tech Commercialization&nbsp;&rarr;</strong></a>
             </p>
+            <p class="visual-caption" style="margin-top: 0.3rem;">
+              Weekly brief:
+              <a
+                href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="white-space:nowrap;"
+              ><strong><em>Energy For Everyone</em> (Free on LinkedIn)&nbsp;&nearr;</strong></a>
+            </p>
           </div>
 
           <!-- Clearing Math Hero Visual: The Helix Price Guide (PV10–PV40) -->
@@ -1732,7 +1741,9 @@
                 >
                   Reserve Briefing Seat
                 </a>
-                <span class="engagement-subnote">Private ACH / wire invoice upon confirmation</span>
+                <a href="sow.html" class="engagement-sublink">
+                  Inspect Zero-Tail SOW (ACH / Wire) &rarr;
+                </a>
               </div>
             </article>
 
@@ -1772,7 +1783,9 @@
                 >
                   Commission Asset Blueprint
                 </a>
-                <span class="engagement-subnote">Invoice issued upon scope confirmation</span>
+                <a href="sow.html" class="engagement-sublink">
+                  Inspect Zero-Tail SOW (ACH / Wire) &rarr;
+                </a>
               </div>
             </article>
 
@@ -1865,7 +1878,9 @@
                 >
                   Commission Commercialization Architecture
                 </a>
-                <span class="engagement-subnote">Fixed-fee SOW issued by The Beachwood Helix Corporation</span>
+                <a href="sow.html" class="engagement-sublink">
+                  Inspect Zero-Tail SOW (ACH / Wire) &rarr;
+                </a>
               </div>
             </article>
 
@@ -1902,7 +1917,9 @@
                 >
                   Scope a 90-Day Origination Mission
                 </a>
-                <span class="engagement-subnote">Structured mission scope &middot; Bench allocated per active contract</span>
+                <a href="sow.html" class="engagement-sublink">
+                  Inspect Zero-Tail SOW (Mission Scope) &rarr;
+                </a>
               </div>
             </article>
           </div>
@@ -2324,8 +2341,8 @@
               <button type="button" id="bw-copy-brief-btn" class="btn btn-secondary">
                 Copy Structured Brief
               </button>
-              <a href="agreement.html" class="btn btn-secondary">
-                Review Published Agreement
+              <a href="sow.html" id="bw-legal-btn" class="btn btn-secondary">
+                Review Zero-Tail SOW
               </a>
             </div>
 
@@ -2414,6 +2431,7 @@
       const contextBar = document.getElementById("bw-engagement-context");
       const copyBtn = document.getElementById("bw-copy-brief-btn");
       const copyEmailBtn = document.getElementById("bw-copy-email-btn");
+      const legalBtn = document.getElementById("bw-legal-btn");
 
       if (!form || !statusEl || !topicSelect) return;
 
@@ -2474,7 +2492,7 @@
             "<strong>Selected: Track 01 &middot; Engagement 01 &mdash; The Principal Deal-Math Briefing</strong> " +
             "($2,000/seat &bull; " + activeBriefing.fullLabel + " &bull; 10&ndash;12 seats max). " +
             "Covers Beachwood&rsquo;s Lower 48 benchmark deals, PV37 anchoring, and workover cash velocity. " +
-            "Confirm seat count and entity below; direct invoice and settlement instructions are issued upon seat confirmation.",
+            "Governed by our standalone Zero-Tail SOW (<a href=\"sow.html\">sow.html</a> &mdash; zero closing fee, zero tail); direct ACH/wire invoice and W-9 issue upon seat confirmation.",
           scopeLabel: "Requested Seats & Entity Type",
           scopePlaceholder: "e.g. 1 seat (Independent Operator) or 2 seats (Family Office)",
           messagePlaceholder:
@@ -2485,7 +2503,7 @@
           contextHtml:
             "<strong>Selected: Track 01 &middot; Engagement 02 &mdash; The Single-Asset Strategic Blueprint</strong> " +
             "(Engagement 01 + Your Live Deal &bull; $5,000 fixed &bull; 48-hour written underwriting &amp; execution plan + 60-min walkthrough &bull; 100% credits toward Charter Advisory within 30 days). " +
-            "Outline the asset or thesis and decision window below; flat-fee invoice is issued upon scope confirmation.",
+            "Governed by our standalone Zero-Tail SOW (<a href=\"sow.html\">sow.html</a> &mdash; zero closing fee, zero tail); ACH/wire invoice and W-9 issue upon scope confirmation.",
           scopeLabel: "Target Basin & Capital Decision Deadline",
           scopePlaceholder: "e.g. Anadarko / Permian wellbore package — bid or wire deadline Dec 18",
           messagePlaceholder:
@@ -2496,7 +2514,7 @@
           contextHtml:
             "<strong>Selected: Track 01 &middot; Engagement 03 &mdash; Charter Strategic Advisory</strong> " +
             "(Engagements 01 &amp; 02 + Ongoing Execution &bull; $9,000 initial 90-day commitment, $3,000/30-day ongoing cadence, 3.0% Closing Fee &bull; 2&ndash;3 active slots). " +
-            "You may also inspect or execute the formal nine-section contract directly on agreement.html.",
+            "You may inspect or execute the formal nine-section Charter Agreement directly on <a href=\"agreement.html\">agreement.html</a>.",
           scopeLabel: "Target Deployment Profile & Horizon",
           scopePlaceholder: "e.g. Lower 48 conventional/horizontal acquisition program, 12-month horizon",
           messagePlaceholder:
@@ -2506,7 +2524,8 @@
           optionValue: "Industrial Commercialization Architecture ($15,000 — 21-Day Fixed Scope)",
           contextHtml:
             "<strong>Selected: Track 02 &middot; Engagement 04 &mdash; Industrial Commercialization Architecture</strong> " +
-            "($15,000 fixed &bull; 21-day turnaround &bull; Written Industrial Commercialization Dossier, buyer-ready pilot pricing/ROI model, and structured architecture review &bull; 100% credits toward Engagement 05 within 45 days).",
+            "($15,000 fixed &bull; 21-day turnaround &bull; Written Industrial Commercialization Dossier, buyer-ready pilot pricing/ROI model, and structured architecture review &bull; 100% credits toward Engagement 05 within 45 days). " +
+            "Governed by our standalone Zero-Tail SOW (<a href=\"sow.html\">sow.html</a> &mdash; zero closing fee, zero tail).",
           scopeLabel: "Technology Capability & Target Industrial Segment",
           scopePlaceholder: "e.g. Quantum molecular simulation / subsurface sensing / edge compute — Q1 board target",
           messagePlaceholder:
@@ -2516,7 +2535,8 @@
           optionValue: "Principal Pilot Origination & Strike-Team Mission ($25,000 / 90 days)",
           contextHtml:
             "<strong>Selected: Track 02 &middot; Engagement 05 &mdash; Industrial Pilot Origination &amp; Strike-Team Deployment</strong> " +
-            "($25,000 / 90-day finite mission + negotiated pilot/JDA alignment). Math-anchored origination into vetted Lower 48 operators and energy-capital sponsors with mission-scoped specialists mobilized from our 20+ vetted bench.",
+            "($25,000 / 90-day finite mission + negotiated pilot/JDA alignment). Math-anchored origination into vetted Lower 48 operators and energy-capital sponsors with mission-scoped specialists mobilized from our 20+ vetted bench. " +
+            "Base 90-day mission governed by our standalone Zero-Tail SOW (<a href=\"sow.html\">sow.html</a>).",
           scopeLabel: "Target Counterparty Profile & 90-Day Objective",
           scopePlaceholder: "e.g. 1 signed Lower 48 operator JDA or capital-backed field pilot within 90 days",
           messagePlaceholder:
@@ -2568,6 +2588,17 @@
         });
       }
 
+      function syncLegalButton(key) {
+        if (!legalBtn) return;
+        if (key === "retainer") {
+          legalBtn.setAttribute("href", "agreement.html");
+          legalBtn.textContent = "Review Charter Agreement";
+        } else {
+          legalBtn.setAttribute("href", "sow.html");
+          legalBtn.textContent = "Review Zero-Tail SOW";
+        }
+      }
+
       function applyEngagementContext(key) {
         const cfg = key ? ENGAGEMENTS[key] : null;
         if (cfg) {
@@ -2578,6 +2609,7 @@
           scopeInput.placeholder = cfg.scopePlaceholder;
           messageInput.placeholder = cfg.messagePlaceholder;
           highlightCard(key);
+          syncLegalButton(key);
         } else {
           contextBar.innerHTML = "";
           contextBar.classList.remove("is-visible");
@@ -2585,6 +2617,7 @@
           scopeInput.placeholder = DEFAULT_SCOPE_PLACEHOLDER;
           messageInput.placeholder = DEFAULT_MESSAGE_PLACEHOLDER;
           highlightCard(null);
+          syncLegalButton(null);
         }
       }
 

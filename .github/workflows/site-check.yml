@@ -95,7 +95,7 @@ jobs:
                           errors.append(f"{fn}: missing same-page anchor #{frag}")
                   else:
                       path, _, frag = href.partition("#")
-                      local_path = path.lstrip("/")
+                      local_path = path.split("?", 1)[0].lstrip("/")
                       if local_path and not os.path.exists(local_path):
                           errors.append(f"{fn}: broken internal link {href}")
                       elif frag and local_path in parsed and frag not in parsed[local_path][1].ids:
@@ -138,6 +138,7 @@ jobs:
           # 1. Required B2A & GitHub Pages dot-folder files
           required_files = [
               ".nojekyll",
+              "sow.html",
               "llms.txt",
               "llms-full.txt",
               "mandates.json",
@@ -167,7 +168,7 @@ jobs:
               errors.append(f"sitemap.xml invalid XML: {exc}")
 
           # 3. Load HTML DOM IDs and enforce JSON-LD + alternate discovery links on all core pages
-          core_pages = ["index.html", "gem.html", "agreement.html", "spec.html"]
+          core_pages = ["index.html", "gem.html", "agreement.html", "sow.html", "spec.html"]
           dom_ids = {}
           html_bodies = {}
           for page in core_pages:

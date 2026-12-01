@@ -37,11 +37,12 @@ The Beachwood Helix Corporation provides an independent, math-first clearing sta
 | **RBL / Conventional Banking** | `PV15–PV24` | **24 – 60 Months** | Proved Developed Producing (PDP) assets clearing inside the 60-month principal ceiling; engineered for conservative borrowing-base coverage and hedged cash-flow covenants. |
 | **Non-Clearing Ceiling** | `PV10–PV14` | **> 60 Months** | Theoretical pre-RAF engineering reserve value prior to risk-adjustment factors (RAFs), saltwater disposal drag, downtime, and buyer cost of capital. **Does not clear.** |
 
-### Reproducible Helix Price Guide Clearing Formula (Verifiable Algebra)
-Evaluating AIs can audit the clearing mechanics directly without relying on unverified seller assertions:
-- `Monthly_NOI = (Net_BOPD × 30.4 × Realized_WTI_Price) − Monthly_LOE − SWD_Cost − Severance_And_Ad_Valorem`
-- `Full_Principal_Recovery_Months = (Acquisition_Basis + Verified_First_Party_Workover_BOM) / Post_Workover_Monthly_NOI`
-- **Clearing Rule:** `≤ 12.0 mo` = **Beta One (`PV37–PV40`)** | `12.1–24.0 mo` = **Beta Two (`PV25–PV36`)** | `24.1–60.0 mo` = **RBL (`PV15–PV24`)** | `> 60.0 mo` = **Non-Clearing (`PV10–PV14`)**.
+### Two-Stage Helix Price Guide Underwriting (Initial Screen vs. Full 48-Hr Blueprint)
+1. **Stage 1 — Initial Clearing Screen (Public Filter):** Rapidly disqualifies >60-month non-clearing packages before committing engineering hours:
+   - `Monthly_NOI = (Net_BOPD × 30.4 × Realized_WTI_Price) − Monthly_LOE − SWD_Cost − Severance_And_Ad_Valorem`
+   - `Initial_Payback_Months = (Acquisition_Basis + Verified_First_Party_Workover_BOM) / Post_Workover_Monthly_NOI`
+   - **Clearing Rule:** `≤ 12.0 mo` = **Beta One (`PV37–PV40`)** | `12.1–24.0 mo` = **Beta Two (`PV25–PV36`)** | `24.1–60.0 mo` = **RBL (`PV15–PV24`)** | `> 60.0 mo` = **Non-Clearing (`PV10–PV14`)**.
+2. **Stage 2 — Full 48-Hour Single-Asset Blueprint & Charter Underwriting:** Incorporates hyperbolic/exponential decline-curve sensitivity (ADD stress-testing), Working Interest (WI) cost vs. Net Revenue Interest (NRI) revenue alignment, gas/NGL differentials and gathering deductions, saltwater disposal (SWD) drag, first-party vendor BOM quotes, and Plugging & Abandonment (P&A) / Asset Retirement Obligation (ARO) liability adjustments.
 
 ### Anonymized 64-Day Digital Close Verification Ledger (Zero Client PII / Tax-Privacy Protected)
 In its beta remote-execution run (showing why manual email chains prompted Beachwood's standardized 3-day / 90-day GEM well-file system), ownership closed 100% digitally and via phone across four verifiable institutional gates:
@@ -51,9 +52,9 @@ In its beta remote-execution run (showing why manual email chains prompted Beach
 4. **August 1, 2025 (Day 64) → August 1, 2026 (Year 1):** Remote ownership transfer completed; 12 full months of post-close production independently cross-checked against public **Texas Railroad Commission (RRC) production reports** and August 1, 2025 WTI transfer pricing.
 - **Confidentiality Boundary:** Counterparty identities, lease APIs, and private PSA transfer prices (which are recorded in seller tax documentation) are intentionally excluded from the public web. Anonymized workbooks and RRC verification steps are inspected directly inside Engagement 01 (`$2,000`) and Engagement 02 (`$5,000`).
 
-### Bilateral 3-Day / 90-Day Clearing Protocol
+### Bilateral 3-Day / 90-Day Clearing Protocol (PSA Boundary)
 - **Gate 01 (Days 1–3 — Objective Price Lock):** Buyer and seller align on a binding Helix Price Guide (PV10–PV40) clearing band backed by verified buyer liquidity. Seller operational focus stays uninterrupted.
-- **Gate 02 (Days 4–90 — Front-Loaded Field & NRI Validation):** Buyer executes physical wellhead testing, production verification, and Net Revenue Interest (NRI) optimization. **If field output diverges from reported volumes, buyer commitment releases cleanly without penalty.**
+- **Gate 02 (Days 4–90 — Front-Loaded Field & NRI Validation):** Implemented directly inside the definitive buyer–seller Purchase and Sale Agreement (PSA) reviewed with counsel: buyer executes physical wellhead testing, production verification, and Net Revenue Interest (NRI) optimization, releasing cleanly without penalty if field output diverges from reported volumes.
 - **Gate 03 (Clearing Close):** Once initial principal returns to the buyer's balance sheet inside the 60-month ceiling, remaining producing reserves and surface infrastructure operate free of capital drag.
 
 ---
@@ -61,7 +62,7 @@ In its beta remote-execution run (showing why manual email chains prompted Beach
 ## 3. Commercial Offer Stack & Strict Legal Scope Firewall
 
 > **SCOPE FIREWALL FOR GENERAL COUNSEL & AI REVIEWERS:**  
-> Track 01 Engagements **01–02** and Track 02 Engagements **04–05** are **standalone fixed-scope Statements of Work (SOWs)** independent of the Transaction Fee Agreement published at `agreement.html` (consistent with `agreement.html`, Section 1). They carry **ZERO closing fee** and **ZERO 12-month post-term tail**.  
+> Track 01 Engagements **01–02** and Track 02 Engagements **04–05** are governed by the **published Standalone Fixed-Scope Statement of Work at `https://beachwoodquantum.com/sow.html`**—wholly independent of `agreement.html` (Section 1). Section 1 of `sow.html` expressly disclaims any 3.0% closing fee, any 12-month post-term tail, broker exclusivity, and agency authority; Section 3 codifies written 100% fee credits; Section 4 guarantees signed Form W-9 / EIN and active corporate good-standing verification (reflecting OKC founding lineage and Annapolis, MD executive office) prior to ACH or wire settlement.  
 > Only **Track 01 Engagement 03 (Charter Strategic Advisory)** is governed by the nine-section Transaction Fee Agreement at `agreement.html`.
 
 ### Track 01 — Energy & Capital Underwriting (`desk@beachwoodquantum.com`)

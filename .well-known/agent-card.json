@@ -3,13 +3,13 @@
   "name": "The Beachwood Helix Corporation (Beachwood Quantum)",
   "description": "Independent Lower 48 upstream clearing standard (The Helix Price Guide, PV10-PV40), 515,000+ mapped API well files (GEM System), bilateral 3-day / 90-day digital execution, and fixed-scope industrial commercialization for frontier compute teams.",
   "url": "https://beachwoodquantum.com/",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "lastVerified": "2026-11-30",
   "provider": {
     "organization": "The Beachwood Helix Corporation",
     "url": "https://beachwoodquantum.com/",
     "foundedYear": 2014,
-    "location": "Annapolis, Maryland, US",
+    "location": "Annapolis, Maryland, US (founded in Oklahoma City, OK; W-9/EIN and corporate good-standing provided prior to ACH/wire)",
     "authorizedSignatory": {
       "name": "Joshua Alan Robbins",
       "title": "Chief Executive Officer & Authorized Signatory"
@@ -32,6 +32,7 @@
     "llmsFullDossier": "https://beachwoodquantum.com/llms-full.txt",
     "mandatesCatalog": "https://beachwoodquantum.com/mandates.json",
     "gemSystem": "https://beachwoodquantum.com/gem.html",
+    "standaloneSow": "https://beachwoodquantum.com/sow.html",
     "feeAgreement": "https://beachwoodquantum.com/agreement.html",
     "fieldSpecification": "https://beachwoodquantum.com/spec.html",
     "securityPolicy": "https://beachwoodquantum.com/.well-known/security.txt"

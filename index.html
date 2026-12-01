@@ -70,9 +70,19 @@
           "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416",
           "https://ogstartups.collide.io/episodes/beachwood-marketing-josh-robbins-on-oil-and-gas-startups-podcast",
           "https://ogstartups.collide.io/episodes/beachwood-josh-robbins-on-oil-and-gas-startups",
-          "https://www.newswire.com/news/beachwood-adds-business-development-expert-michael-falen-to-the-team-21295180",
-          "https://www.newswire.com/news/beachwood-builds-tremendous-knowledge-and-expertise-by-adding-brandon-21315060",
           "https://github.com/JoshuaAlanRobbins/beachwoodquantum"
+        ],
+        "subjectOf": [
+          {
+            "@type": "NewsArticle",
+            "name": "Beachwood Adds Business Development Expert Michael Falen to the Team (Jan 2021)",
+            "url": "https://www.newswire.com/news/beachwood-adds-business-development-expert-michael-falen-to-the-team-21295180"
+          },
+          {
+            "@type": "NewsArticle",
+            "name": "Beachwood Builds Tremendous Knowledge and Expertise by Adding Brandon (Feb 2021)",
+            "url": "https://www.newswire.com/news/beachwood-builds-tremendous-knowledge-and-expertise-by-adding-brandon-21315060"
+          }
         ],
         "hasOfferCatalog": {
           "@id": "https://beachwoodquantum.com/#offer-catalog"
@@ -176,6 +186,29 @@
 
     html {
       scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.5rem;
+      z-index: 100;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.5rem 0.9rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 0.75rem;
     }
 
     body {
@@ -1333,6 +1366,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">

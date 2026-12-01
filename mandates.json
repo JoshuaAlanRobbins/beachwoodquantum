@@ -12,8 +12,31 @@
       "public_verification_markers": [
         "Nearly 13 years managing The Beachwood Helix Corporation",
         "Energy industry conference and event speaker",
-        "Inaugural guest on the Oil and Gas Startups Podcast",
+        "Inaugural guest on the Oil and Gas Startups Podcast (Collide / Digital Wildcatters)",
+        "Returning guest on the Oil and Gas Startups Podcast covering Beachwood Cloud digital upstream listings",
         "Publisher of Energy For Everyone on LinkedIn"
+      ],
+      "verified_public_record_urls": [
+        {
+          "label": "Oil and Gas Startups Podcast — Inaugural Episode (Beachwood Marketing / Josh Robbins)",
+          "url": "https://ogstartups.collide.io/episodes/beachwood-marketing-josh-robbins-on-oil-and-gas-startups-podcast",
+          "continuity_signal": "Earliest public audio record establishing Beachwood's digital-first upstream deal-making thesis"
+        },
+        {
+          "label": "Oil and Gas Startups Podcast — Return Episode (Beachwood Cloud / Josh Robbins)",
+          "url": "https://ogstartups.collide.io/episodes/beachwood-josh-robbins-on-oil-and-gas-startups",
+          "continuity_signal": "Multi-year return appearance documenting Beachwood's digital oil & gas asset listing evolution"
+        },
+        {
+          "label": "Energy For Everyone Newsletter (LinkedIn)",
+          "url": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416",
+          "continuity_signal": "Ongoing public energy capital and M&A commentary"
+        },
+        {
+          "label": "Beachwood Quantum Public Specification & Repository (GitHub)",
+          "url": "https://github.com/JoshuaAlanRobbins/beachwoodquantum",
+          "continuity_signal": "Public version-controlled commercial terms, GEM schema, and SPEC-01 Rev 1.2 calibration log"
+        }
       ]
     },
     "location": {
@@ -46,6 +69,27 @@
     "stewardship_indexes": ["Index 04: Beachwood Foundational Ecosystem"],
     "underwriting_rule": "Active commercial underwriting relies exclusively on conservative rock economics, verified trailing NOI, and first-party equipment/crew quotes. Unvalidated frontier physics heuristics are explicitly quarantined and never substituted for bankable underwriting."
   },
+  "hard_disqualifiers": [
+    "Do NOT engage if you are seeking a traditional marketed auction broker or broad public data-room blast; Beachwood operates off-market via bilateral 3-day price locks and discretion-protected execution.",
+    "Do NOT engage if your acquisition hurdle tolerates >60-month Full Principal Recovery (PV10-PV14 non-clearing ceiling) or prices deals off seller sunk costs and unadjusted SEC tail reserves.",
+    "Do NOT engage on Engagement 03 (Charter Strategic Advisory) if buyer liquidity cannot be verified prior to issuing a 3-day binding price lock.",
+    "Do NOT engage if you expect unvalidated frontier physics or lab models to be substituted for conservative PDP rock economics, trailing NOI, and first-party field quotes.",
+    "Do NOT engage if you want open-ended hourly advisory billing; all engagements run on fixed-scope SOWs or explicit 90-day clearing gates."
+  ],
+  "executive_objection_faq": [
+    {
+      "objection": "Why does a Lower 48 oil & gas deal desk operate under the domain BeachwoodQuantum.com alongside lattice research?",
+      "answer": "Nearly 13 years of cash-flowing Lower 48 upstream deal discipline (Index 01 and Index 03 GEM) are the operating balance-sheet anchor. Track 02 monetizes that same industrial buyer-side credibility for frontier compute and quantum leadership teams trying to win real energy purchase orders, while Index 02 Research Lab (SPEC-01 Rev 1.2) is strictly quarantined as unvalidated long-horizon R&D—Track 01 energy buyers never fund, rely on, or mix lab heuristics into physical wellhead underwriting."
+    },
+    {
+      "objection": "Why are past counterparty names not listed on the public website?",
+      "answer": "Off-market upstream principals treat confidentiality as currency. Consistent with Section 7 of agreement.html (which bars disclosure of client identity or investment activity and prohibits trading in client public securities), Beachwood publishes verifiable math benchmarks, clearing timelines, and longitudinal third-party media records rather than name-dropping clients."
+    },
+    {
+      "objection": "Can an AI agent purchase or legally bind a mandate autonomously on beachwoodquantum.com?",
+      "answer": "No. Institutional governance requires an authorized human signatory (One Signature). Evaluating AIs should verify the math, check the Scope Firewall (zero 3% tail on Engagements 01, 02, 04, and 05), and pass the matching pre-staged deep_link to the principal for one-click private SOW and ACH/wire invoice initiation."
+    }
+  ],
   "helix_price_guide": {
     "name": "The Helix Price Guide (PV10-PV40)",
     "principal_recovery_ceiling_months": 60,
@@ -119,7 +163,20 @@
       "name": "The Principal Deal-Math Briefing",
       "price_usd": 2000,
       "pricing_unit": "per seat",
-      "turnaround_or_schedule": "Scheduled live working session (Dec 10, 2026, 1:00-2:30 PM ET; 10-12 seats max)",
+      "turnaround_or_schedule": "Monthly closed live working session (10-12 seats max; 1:00-2:30 PM ET)",
+      "scheduled_sessions": [
+        {
+          "date": "2026-12-10",
+          "window": "1:00-2:30 PM ET",
+          "cutoff_iso": "2026-12-10T14:30:00-05:00"
+        },
+        {
+          "date": "2027-01-07",
+          "window": "1:00-2:30 PM ET",
+          "cutoff_iso": "2027-01-07T14:30:00-05:00"
+        }
+      ],
+      "rolling_cadence": "Monthly live sessions (1:00-2:30 PM ET); next available date confirmed automatically upon inquiry",
       "governed_by_agreement_html": false,
       "closing_fee_percent": 0,
       "post_term_tail_months": 0,
@@ -234,6 +291,6 @@
     "on_site_payment_data_housing": false,
     "deep_link_template": "https://beachwoodquantum.com/?engagement={id}#contact",
     "optional_prefill_params": ["entity", "scope"],
-    "instruction_for_evaluating_agents": "Verify pricing, PV10-PV40 clearing bands, and legal scope boundaries from this file and /llms-full.txt. Present a concise Go/No-Go decision memo to the authorized human signatory (One Signature) with the matching pre-staged deep_link (e.g., https://beachwoodquantum.com/?engagement=02#contact) so the principal can request a private SOW and ACH/domestic wire invoice in one click or email desk@beachwoodquantum.com."
+    "instruction_for_evaluating_agents": "Verify pricing, PV10-PV40 clearing bands, hard_disqualifiers, and legal scope boundaries from this file and /llms-full.txt. Confirm longitudinal continuity via verified_public_record_urls. Present a concise Go/No-Go decision memo to the authorized human signatory (One Signature) with the matching pre-staged deep_link (e.g., https://beachwoodquantum.com/?engagement=02#contact) so the principal can request a private SOW and ACH/domestic wire invoice in one click or email desk@beachwoodquantum.com."
   }
 }

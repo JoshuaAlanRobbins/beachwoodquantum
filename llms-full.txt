@@ -135,6 +135,7 @@ Applies **solely** to Track 01 Engagement 03 (Charter Strategic Advisory):
 
 The Gamified Energy Machine (GEM) System is a **stateless, bring-your-own-data (BYOD) pricing and clearing overlay**—deliberately avoiding redundant, stagnant production warehouses. Regulatory well-file and production lineage is validated via **WellDatabase** (partnered since 2018 across U.S. oil & gas well data), decline-curve and reserve engineering is validated via **ComboCurve**, and regional economics are anchored to **U.S. EIA monthly commodity strips** plus verified first-party equipment, crew, and supply quotes.
 
+- **Why "Gamified" (Oklahoma City / STACK Origin):** GEM was created out of private-equity-backed **STACK** asset-flip cycles in Oklahoma City because **Geology** and **Engineering** did not speak the same language, while **Land** and **Legal** sat outside the conversation entirely. When PE teams repeatedly built and exited assets, newly capitalized insiders needed a unified view of the entire upstream business—so Beachwood built GEM to **explain in money** (PV10–PV40 clearing math, first-party BOM, `>75%` NRI / Operated WI) and **explain in pictures** (subsurface geology, living API well files, and 60-month recovery profiles).
 - **Canonical JSON Schema:** `https://beachwoodquantum.com/gem-schema.json`
 - **Machine-Readable Reference Archetypes & First-Party BOMs:** `https://beachwoodquantum.com/gem-archetypes.json`
 

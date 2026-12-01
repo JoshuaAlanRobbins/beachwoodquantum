@@ -4,6 +4,16 @@
   "schema_version": "1.0.0",
   "last_verified": "2026-12-01",
   "architecture_note": "Anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client deals use live regulatory feeds (WellDatabase partnership since 2018), decline-curve validation (ComboCurve), EIA monthly commodity pricing, and verified first-party field BOM quotes—never duplicated stale production warehouses.",
+  "origin_and_four_silo_unification": {
+    "catalyst": "Originated in Oklahoma City across private-equity-backed STACK asset cycles where Geology and Engineering did not speak the same language, and Land and Legal sat outside the technical conversation entirely. As PE teams repeatedly built and flipped assets, newly capitalized industry insiders needed to understand the full upstream machine at once.",
+    "why_gamified": "Explain in money (PV10-PV40 clearing math, first-party BOM, >75% NRI / Operated WI velocity) and explain in pictures (subsurface strata, living API well files, 60-month recovery curves) so every stakeholder sees how disciplined capital cycles compound.",
+    "four_unified_silos": {
+      "geology": "Subsurface strata, structural traps, and reservoir boundaries rendered visually in living API files.",
+      "engineering": "ComboCurve decline curves, artificial lift, and first-party workover BOM quotes tied to daily barrels and LOE/SWD reality.",
+      "land": "Lease title, >75% NRI margin leverage, and Operated WI control that removes non-technical approval lag.",
+      "legal": "Bilateral 3-day objective price lock, 90-day field & NRI PSA verification, and standalone zero-tail SOW governance."
+    }
+  },
   "stage1_formula": {
     "monthly_gross_revenue_usd": "(net_bopd * 30.4 * realized_wti_usd_bbl) + (net_mcfd * 30.4 * realized_gas_usd_mcf)",
     "monthly_noi_usd": "monthly_gross_revenue_usd - monthly_loe_swd_taxes_usd",

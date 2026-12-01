@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://beachwoodquantum.com/gem-schema.json",
   "title": "GEM Living API Well File — Stateless B2A Pricing & Clearing Contract",
-  "description": "Canonical JSON Schema for a Beachwood Systems GEM Living API Well File. GEM operates as a stateless, zero-stagnation pricing and clearing overlay validated against WellDatabase (public regulatory filings since 2018), ComboCurve (decline-curve engineering), and EIA monthly commodity pricing—grading Lower 48 upstream oil and gas assets onto The Helix Price Guide (PV10-PV40).",
+  "description": "Canonical JSON Schema for a Beachwood Systems GEM Living API Well File. Born out of Oklahoma City / STACK private-equity asset cycles to unify four disconnected upstream silos—Geology, Engineering, Land, and Legal—into one common language (money and pictures). GEM operates as a stateless, zero-stagnation pricing and clearing overlay validated against WellDatabase (public regulatory filings since 2018), ComboCurve (decline-curve engineering), and EIA monthly commodity pricing—grading Lower 48 upstream oil and gas assets onto The Helix Price Guide (PV10-PV40).",
   "type": "object",
   "required": [
     "schema_version",

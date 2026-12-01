@@ -270,6 +270,18 @@ jobs:
                   stress = a.get("unmanaged_stress_case")
                   if not stress or stress.get("monthly_noi_usd", 0) >= 0:
                       errors.append(f"gem-archetypes.json: {a['asset_id']} missing negative-NOI unmanaged_stress_case")
+                  if "gross_bopd" in inp and "nri_decimal" in inp:
+                      if abs(inp["gross_bopd"] * inp["nri_decimal"] - inp["net_bopd"]) > 0.05:
+                          errors.append(f"gem-archetypes.json: {a['asset_id']} gross_bopd * nri_decimal != net_bopd")
+                  lo_r, hi_r = -0.5, 5.0
+                  for _ in range(70):
+                      mid_r = (lo_r + hi_r) / 2
+                      npv_v = sum(max(0.0, calc_rev * (0.90 ** ((m - 1) / 12.0)) - inp["monthly_loe_swd_taxes_usd"]) / ((1.0 + mid_r) ** (m / 12.0)) for m in range(1, 121))
+                      if npv_v > calc_cap: lo_r = mid_r
+                      else: hi_r = mid_r
+                  calc_irr_pct = round(((lo_r + hi_r) / 2) * 100.0, 1)
+                  if abs(calc_irr_pct - out.get("stage2_10yr_10pct_decline_irr_pct", -999)) > 0.15:
+                      errors.append(f"gem-archetypes.json: {a['asset_id']} uniform BOM IRR mismatch ({calc_irr_pct}% vs {out.get('stage2_10yr_10pct_decline_irr_pct')}%)")
               bench = gem_archetypes.get("empirical_closed_clearing_benchmark")
               if not bench:
                   errors.append("gem-archetypes.json: missing empirical_closed_clearing_benchmark")

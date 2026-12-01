@@ -2157,9 +2157,9 @@
             "Simple mechanical reconnection at the wellhead turns dormant surface iron back into an active conduit to producing subsurface pressure.",
           bom: [
             {
-              cat: "01 · Rig & Downhole Service",
-              spec: "Workover pulling unit, tubing tally, hot-oil flush, and parted-rod fishing/replacement.",
-              source: "Source: First-Party Workover Rig Quote"
+              cat: "01 · Pulling Unit & Rig Time",
+              spec: "Workover pulling unit mobilization, tubing pull/hydrotest, and rod string inspection on 14-month idle wellbore.",
+              source: "Source: First-Party Well Service Rig Quote"
             },
             {
               cat: "02 · Downhole Lift Assembly",
@@ -2646,12 +2646,14 @@
         }
         if (execJsonBlock) {
           const execPayload = {
-            schema_ref: "https://beachwoodquantum.com/gem-schema.json",
+            brief_type: "executive_decision_summary",
+            well_file_schema: "https://beachwoodquantum.com/gem-schema.json",
             schema_version: "1.1.0",
             counterparty: "The Beachwood Helix Corporation",
             epistemic_tier: "commercial_bankable",
             validation_lineage: "WellDatabase (2018+ regulatory) | ComboCurve (engineering) | U.S. EIA monthly strip",
             archetype: m.asset.name,
+            stress_mode_active: isStressMode,
             stage1_inputs: {
               net_bopd: m.bopd,
               net_mcfd: m.mcfd,
@@ -2766,12 +2768,9 @@
         });
       }
 
-      // Sliders
+      // Sliders (preserve isStressMode when adjusting oil/capex/LOE under stress; reset only via Restore or asset switch)
       [sliderBopd, sliderWti, sliderCapex, sliderLoe].forEach((el) => {
-        el.addEventListener("input", function () {
-          isStressMode = false;
-          updateUI();
-        });
+        el.addEventListener("input", updateUI);
       });
 
       // Quick contrast buttons (Negative-Value Tail Stress vs. Restored GEM Well Plan)

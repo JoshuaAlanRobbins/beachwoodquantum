@@ -16,6 +16,7 @@
   },
   "stage1_formula": {
     "scope_disclaimer": "Stage 1 computes an undiscounted flat-rate screening payout (30.4 days/mo, zero decline). Full Stage 2 underwriting (Engagement 02, $5,000 / 48-hr Blueprint) runs ComboCurve decline-curve DCF (Di, b, Dmin), WI cost vs. NRI revenue splits, gas/NGL shrink & gathering deducts, variable vs. fixed LOE/SWD, and P&A/ARO schedules under conservative bank price decks.",
+    "dcf_timing_convention": "Start-of-month effective annual decline q_m = (1 - 0.10)^((m - 1) / 12) with end-of-month effective annual discounting (1 + r)^(-m / 12), constant monthly LOE, 120-month horizon (uniform across all 4 archetypes and the 50 Gross BOPD closed benchmark).",
     "monthly_net_revenue_pre_loe_usd": "(net_bopd * 30.4 * realized_wti_usd_bbl) + (net_mcfd * 30.4 * realized_gas_usd_mcf)",
     "monthly_noi_usd": "monthly_net_revenue_pre_loe_usd - monthly_loe_swd_taxes_usd",
     "total_capital_basis_usd": "acquisition_basis_usd + first_party_workover_bom_usd",
@@ -39,6 +40,7 @@
       "production_type": "oil_weighted",
       "opportunity_status": "market_priced",
       "stage1_inputs": {
+        "gross_bopd": 32.5,
         "net_bopd": 26.0,
         "net_mcfd": 0.0,
         "nri_decimal": 0.80,
@@ -48,6 +50,11 @@
         "acquisition_basis_usd": 486000,
         "first_party_workover_bom_usd": 50000,
         "monthly_loe_swd_taxes_usd": 14500
+      },
+      "ownership_and_governance": {
+        "operated_control": true,
+        "nri_above_75_leverage_rule": "80.0% NRI (+5.0 pts above 75% baseline) paired with 100% Operated WI removes outside non-op AFE approval lag on surface heater installation.",
+        "uneconomic_feature_screen": "PASS — standard oil-emulsion separation; zero uneconomic high-volume trucked-water drag."
       },
       "first_party_bom": [
         {
@@ -75,8 +82,13 @@
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 38,
         "helix_band": "Beta One (PV37-PV40)",
-        "stage2_10yr_10pct_decline_irr_pct": 156.6
+        "stage2_10yr_10pct_decline_irr_pct": 158.2
       },
+      "stage2_blueprint_scope": [
+        "ComboCurve decline-curve DCF (Di, b, Dmin) & economic limit audit",
+        "24-month trailing LOS, check-stub reconciliation & WI/NRI title deck",
+        "Surface emulsion/BS&W test, fixed vs. variable LOE/SWD split & P&A/ARO schedule"
+      ],
       "unmanaged_stress_case": {
         "net_bopd": 4.5,
         "net_mcfd": 0.0,
@@ -108,6 +120,7 @@
       "production_type": "oil_and_associated_gas",
       "opportunity_status": "market_priced",
       "stage1_inputs": {
+        "gross_bopd": 19.23,
         "net_bopd": 15.0,
         "net_mcfd": 25.0,
         "nri_decimal": 0.78,
@@ -117,6 +130,11 @@
         "acquisition_basis_usd": 445000,
         "first_party_workover_bom_usd": 35000,
         "monthly_loe_swd_taxes_usd": 11500
+      },
+      "ownership_and_governance": {
+        "operated_control": true,
+        "nri_above_75_leverage_rule": "78.0% NRI (+3.0 pts above 75% baseline) paired with 100% Operated WI enables immediate pulling-unit mobilization without non-op ballot lag.",
+        "uneconomic_feature_screen": "PASS — standard rod/tubing mechanical reconnect; normal water cut without uneconomic 20,000+ BWPM trucking drag."
       },
       "first_party_bom": [
         {
@@ -144,8 +162,13 @@
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 31,
         "helix_band": "Beta Two (PV25-PV36)",
-        "stage2_10yr_10pct_decline_irr_pct": 69.4
+        "stage2_10yr_10pct_decline_irr_pct": 70.2
       },
+      "stage2_blueprint_scope": [
+        "ComboCurve decline-curve DCF & post-workover flush-production normalization",
+        "Gas/NGL shrink, BTU factor & gathering/processing deduct verification",
+        "Tubing/casing mechanical integrity test (MIT), WI/NRI audit & P&A/ARO schedule"
+      ],
       "unmanaged_stress_case": {
         "net_bopd": 2.5,
         "net_mcfd": 0.0,
@@ -177,6 +200,7 @@
       "production_type": "oil_and_associated_gas",
       "opportunity_status": "market_priced",
       "stage1_inputs": {
+        "gross_bopd": 10.0,
         "net_bopd": 8.0,
         "net_mcfd": 15.0,
         "nri_decimal": 0.80,
@@ -186,6 +210,11 @@
         "acquisition_basis_usd": 397000,
         "first_party_workover_bom_usd": 18000,
         "monthly_loe_swd_taxes_usd": 6500
+      },
+      "ownership_and_governance": {
+        "operated_control": true,
+        "nri_above_75_leverage_rule": "80.0% NRI (+5.0 pts above 75% baseline) with 100% Operated WI keeps fixed LOE ratio at 30.5% and preserves +27.9% 10-yr decline IRR.",
+        "uneconomic_feature_screen": "PASS — low-cost swab revival with $6,500/mo fixed LOE; Stage 2 verifies full cluster P&A/ARO liability."
       },
       "first_party_bom": [
         {
@@ -215,6 +244,11 @@
         "helix_band": "RBL Bank Grade (PV15-PV24)",
         "stage2_10yr_10pct_decline_irr_pct": 27.9
       },
+      "stage2_blueprint_scope": [
+        "ComboCurve terminal decline & economic-limit audit across full stripper cluster",
+        "Explicit well-by-well P&A / ARO plugging schedule & state bonding audit",
+        "Lease held-by-production (HBP) title verification & NRI revenue deck"
+      ],
       "unmanaged_stress_case": {
         "net_bopd": 1.5,
         "net_mcfd": 0.0,
@@ -246,6 +280,7 @@
       "production_type": "oil_and_associated_gas",
       "opportunity_status": "market_priced",
       "stage1_inputs": {
+        "gross_bopd": 69.33,
         "net_bopd": 52.0,
         "net_mcfd": 85.0,
         "nri_decimal": 0.75,
@@ -255,6 +290,11 @@
         "acquisition_basis_usd": 2125000,
         "first_party_workover_bom_usd": 75000,
         "monthly_loe_swd_taxes_usd": 35000
+      },
+      "ownership_and_governance": {
+        "operated_control": true,
+        "nri_above_75_leverage_rule": "75.0% NRI baseline paired with 100% Operated WI delivers immediate cash-flowing portfolio anchor scale without non-op AFE delays.",
+        "uneconomic_feature_screen": "PASS — piped/normal SWD handling; zero uneconomic trucked-water drag."
       },
       "first_party_bom": [
         {
@@ -282,8 +322,13 @@
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 27,
         "helix_band": "Beta Two (PV25-PV36)",
-        "stage2_10yr_10pct_decline_irr_pct": 48.2
+        "stage2_10yr_10pct_decline_irr_pct": 48.7
       },
+      "stage2_blueprint_scope": [
+        "ComboCurve hyperbolic/exponential decline DCF under conservative $65-$70 RBL bank strip",
+        "Gas/NGL gathering, processing, transportation (GPT) & LACT custody-transfer audit",
+        "Full JOA/PSA operatorship transfer, WI/NRI division-order audit & P&A/ARO schedule"
+      ],
       "unmanaged_stress_case": {
         "net_bopd": 10.0,
         "net_mcfd": 0.0,

@@ -12,7 +12,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content="#1d3c45" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Beachwood Quantum | Beachwood Helix Corporation" />
+  <meta property="og:site_name" content="Beachwood Quantum | The Beachwood Helix Corporation" />
   <meta property="og:url" content="https://beachwoodquantum.com/spec.html" />
   <meta property="og:title" content="Open Field Specification &amp; Calibration Log | Beachwood Quantum" />
   <meta property="og:description" content="Formal separation of unvalidated frontier physics heuristics (Track 01) from deterministic edge systems (Track 02) under Beachwood's Open Resolution standard (SPEC-01 Rev 1.2)." />
@@ -20,6 +20,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum A2A Agent Card" href="https://beachwoodquantum.com/.well-known/agent-card.json" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -67,6 +68,29 @@
 
     html {
       scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.5rem;
+      z-index: 100;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.5rem 0.9rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 0.75rem;
     }
 
     body {
@@ -711,6 +735,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="brand">
@@ -1494,6 +1519,7 @@
         <p>
           <a href="index.html">Overview</a> &bull;
           <a href="gem.html">GEM System</a> &bull;
+          <a href="sow.html">Standalone SOW</a> &bull;
           <a href="agreement.html">Commercial Terms</a> &bull;
           <a
             href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"

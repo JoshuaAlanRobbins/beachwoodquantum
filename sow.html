@@ -66,6 +66,29 @@
       scroll-behavior: smooth;
     }
 
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.5rem;
+      z-index: 100;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.5rem 0.9rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 0.75rem;
+    }
+
     body {
       margin: 0;
       background-color: var(--bg);
@@ -94,6 +117,12 @@
     .mono {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-variant-numeric: tabular-nums;
+    }
+
+    section[id],
+    article[id],
+    main[id] {
+      scroll-margin-top: 88px;
     }
 
     .site-header {
@@ -134,6 +163,20 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--muted);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.75rem;
+      cursor: pointer;
     }
 
     .nav-links {
@@ -376,6 +419,25 @@
       }
     }
 
+    @media (max-width: 760px) {
+      .nav-toggle {
+        display: inline-block;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0.7rem;
+        padding-top: 0.85rem;
+        border-top: 1px solid var(--border);
+      }
+
+      .nav-links.is-open {
+        display: flex;
+      }
+    }
+
     @media (max-width: 500px) {
       .summary-grid {
         grid-template-columns: 1fr;
@@ -409,13 +471,23 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="brand">
         <span class="brand-title">Beachwood Quantum</span>
         <span class="brand-sub">The Beachwood Helix Corporation</span>
       </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
+      <button
+        type="button"
+        class="nav-toggle"
+        id="bw-nav-toggle"
+        aria-expanded="false"
+        aria-controls="bw-primary-nav"
+      >
+        Menu
+      </button>
+      <nav class="nav-links" id="bw-primary-nav" aria-label="Primary Navigation">
         <a href="index.html">Overview</a>
         <a href="gem.html">GEM System</a>
         <a href="spec.html">Field Spec</a>
@@ -425,7 +497,7 @@
     </div>
   </header>
 
-  <main class="doc-wrap">
+  <main id="top" class="doc-wrap">
     <header class="doc-header">
       <p class="eyebrow">Index 01 &bull; The Beachwood Helix Corporation &bull; Fixed-Scope Commercial Terms</p>
       <h1>Standalone Fixed-Scope Statement of Work (Zero-Tail SOW)</h1>
@@ -460,7 +532,7 @@
     <div class="summary-grid" aria-label="Summary of Standalone SOW Terms">
       <div class="summary-card">
         <p class="summary-label">Closing Fee</p>
-        <p class="summary-val mono">0.0% ($0)</p>
+        <p class="summary-val mono">Zero (0.0%)</p>
         <p class="summary-copy">Expressly disclaims any 3.0% transaction closing fee (Section 1).</p>
       </div>
       <div class="summary-card">
@@ -668,6 +740,30 @@
             );
           } else if (statusEl) {
             statusEl.textContent = "CLIPBOARD UNAVAILABLE — INSPECT /mandates.json";
+          }
+        });
+      }
+
+      /* Mobile Sticky Header Menu Toggle */
+      const navToggle = document.getElementById("bw-nav-toggle");
+      const navLinks = document.getElementById("bw-primary-nav");
+      if (navToggle && navLinks) {
+        navToggle.addEventListener("click", function () {
+          const expanded = navToggle.getAttribute("aria-expanded") === "true";
+          navToggle.setAttribute("aria-expanded", String(!expanded));
+          navLinks.classList.toggle("is-open", !expanded);
+        });
+        navLinks.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            navToggle.setAttribute("aria-expanded", "false");
+            navLinks.classList.remove("is-open");
+          });
+        });
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && navLinks.classList.contains("is-open")) {
+            navToggle.setAttribute("aria-expanded", "false");
+            navLinks.classList.remove("is-open");
+            navToggle.focus();
           }
         });
       }

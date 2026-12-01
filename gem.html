@@ -12,7 +12,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content="#1d3c45" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="The Beachwood Helix Corporation" />
+  <meta property="og:site_name" content="Beachwood Quantum | The Beachwood Helix Corporation" />
   <meta property="og:url" content="https://beachwoodquantum.com/gem.html" />
   <meta property="og:title" content="GEM Mapped Asset System &amp; Helix Price Guide (PV10–PV40) | Beachwood Quantum" />
   <meta property="og:description" content="Interactive Lower 48 API well file prototype graded on The Helix Price Guide (PV10–PV40), first-party field job economics, and bilateral 3-day / 90-day clearing across 515,000+ addressable Lower 48 APIs." />
@@ -109,6 +109,29 @@
 
     html {
       scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.5rem;
+      z-index: 100;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.5rem 0.9rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 0.75rem;
     }
 
     body {
@@ -1473,6 +1496,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
@@ -2280,14 +2304,14 @@
         },
         ecosystem: {
           tag: "Index 04 • Foundational Ecosystem & Workforce",
-          heading: "Beachwood Foundational Ecosystem",
-          body: "Focuses on practical energy literacy, next-generation onsite field-gauger workstations, and generational craft stewardship—helping new operators reconnect surface iron to subsurface economics.",
-          repo: "Repository Anchor: spec.html#charter → Community Energy Charter & field workstation literacy.",
+          heading: "Beachwood Foundational Ecosystem & New Perspectives Energy Foundation",
+          body: "Anchored by the New Perspectives Energy Foundation and the planned Edmond, Oklahoma Energy Library—focusing on practical energy literacy, next-generation onsite field-gauger workstations, and generational craft stewardship.",
+          repo: "Repository Anchor: spec.html#charter → Community Energy Charter & foundation@beachwoodquantum.com.",
           specs: [
-            ["Generational Literacy:", "Plain-language guides helping new operators understand Geology, Engineering, Land, and Legal."],
+            ["New Perspectives Energy Foundation:", "Civic stewardship, community energy literacy, and generational craft transfer."],
+            ["Edmond, OK Energy Library:", "Planned plain-language physical & digital archive bridging field heritage and next-gen operators."],
             ["Onsite Field-Gauger Workstations:", "Visual operating consoles designed to attract next-generation field talent."],
-            ["Energy Library:", "Plain-language reference archive accessible beyond legacy industry silos."],
-            ["Workforce Continuity:", "Capturing veteran field craft before retirement drains operational know-how."]
+            ["Dedicated Contact:", "foundation@beachwoodquantum.com (separate from Mandate Desk underwriting)."]
           ]
         }
       };

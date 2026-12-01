@@ -188,6 +188,17 @@ jobs:
                   errors.append(f"{page}: missing alternate link to llms.txt")
               if not any("mandates.json" in a for a in alts):
                   errors.append(f"{page}: missing alternate link to mandates.json")
+              if not any("agent-card.json" in a for a in alts):
+                  errors.append(f"{page}: missing alternate link to .well-known/agent-card.json")
+              og_site = re.search(r'<meta\s+property="og:site_name"\s+content="([^"]+)"', body)
+              if not og_site or og_site.group(1) != "Beachwood Quantum | The Beachwood Helix Corporation":
+                  errors.append(f"{page}: og:site_name must equal 'Beachwood Quantum | The Beachwood Helix Corporation'")
+              if 'id="bw-nav-toggle"' not in body:
+                  errors.append(f"{page}: missing #bw-nav-toggle mobile navigation drawer")
+              if 'class="skip-link"' not in body:
+                  errors.append(f"{page}: missing WCAG skip-link landmark")
+              if re.search(r'\$0\b', body):
+                  errors.append(f"{page}: forbidden '$0' display token detected")
 
           # 4. Validate every internal #fragment URL across JSON-LD, mandates.json, agent-card.json, gem-archetypes.json, llms*.txt
           jsonld_blob = "\n".join(

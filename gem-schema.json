@@ -63,6 +63,7 @@
         "monthly_loe_swd_taxes_usd"
       ],
       "properties": {
+        "gross_bopd": { "type": "number", "minimum": 0, "description": "Gross daily oil production prior to NRI decimal adjustment." },
         "net_bopd": { "type": "number", "minimum": 0 },
         "net_mcfd": { "type": "number", "minimum": 0 },
         "nri_decimal": { "type": "number", "minimum": 0, "maximum": 1 },
@@ -72,6 +73,15 @@
         "acquisition_basis_usd": { "type": "number", "minimum": 0 },
         "first_party_workover_bom_usd": { "type": "number", "minimum": 0 },
         "monthly_loe_swd_taxes_usd": { "type": "number", "minimum": 0 }
+      }
+    },
+    "ownership_and_governance": {
+      "type": "object",
+      "description": "Separates NRI revenue leverage (>75% NRI baseline) from Operated WI field execution authority (eliminating non-technical outside AFE/ballot approval lag) and screens hard uneconomic features such as high-volume trucked water.",
+      "properties": {
+        "operated_control": { "type": "boolean" },
+        "nri_above_75_leverage_rule": { "type": "string" },
+        "uneconomic_feature_screen": { "type": "string" }
       }
     },
     "first_party_bom": {

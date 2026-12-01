@@ -263,6 +263,42 @@
       }
     }
   ],
+  "empirical_closed_clearing_benchmark": {
+    "benchmark_name": "50 Gross BOPD Common-Expense Closed-Transaction Clearing Benchmark",
+    "validation_standard": "Calibrated against executed purchase closings under The Beachwood Helix Corporation pricing model (counterparty-blind; zero PII).",
+    "gross_bopd": 50.0,
+    "baseline_nri_decimal": 0.75,
+    "baseline_net_bopd": 37.5,
+    "calibrated_listing_price_usd": 1935639.75,
+    "price_per_gross_bopd_usd": 38712.80,
+    "price_per_net_bopd_usd": 51617.06,
+    "common_expense_assumption": "Normal lease operating expense ($10,000/mo illustrative LOE + 7.1% severance/ad valorem taxes) with no uneconomic water-trucking feature.",
+    "stage2_decline_validation_10pct_annual": [
+      {
+        "realized_wti_usd_bbl": 70.0,
+        "stage1_monthly_noi_flat_usd": 64134.20,
+        "stage2_payback_months": 35.9,
+        "implied_10yr_pdp_pv_grade": 29.6,
+        "listing_pct_of_10yr_pv10": 63.1
+      },
+      {
+        "realized_wti_usd_bbl": 75.0,
+        "stage1_monthly_noi_flat_usd": 69429.50,
+        "stage2_payback_months": 32.6,
+        "implied_10yr_pdp_pv_grade": 34.4,
+        "listing_pct_of_10yr_pv10": 57.9
+      },
+      {
+        "realized_wti_usd_bbl": 80.0,
+        "stage1_monthly_noi_flat_usd": 74724.80,
+        "stage2_payback_months": 29.8,
+        "implied_10yr_pdp_pv_grade": 39.2,
+        "listing_pct_of_10yr_pv10": 53.5
+      }
+    ],
+    "ownership_and_governance_rule": "NRI above 75% yields ~2.0x-2.14x linear operating leverage on 60-month net surplus because 100% WI absorbs fixed LOE; pairing >75% NRI with Operated WI control (removing non-technical outside AFE/ballot approval lag) shortens reinvestment cycles (e.g., 38.6 mo at 75% NRI + 6m lag to 27.5 mo at 85% NRI + 0m lag) and unlocks exponential capital-velocity compounding (2.94x to 4.53x over 60 months).",
+    "uneconomic_feature_disqualifier": "Extreme non-productive operating drag—such as 20,000+ bbl/month trucked saltwater ($50,000-$70,000/mo at $2.50-$3.50/bbl)—erases 67%-94% of Monthly NOI and flags the asset non-clearing."
+  },
   "commercial_handoff": {
     "standalone_sow_url": "https://beachwoodquantum.com/sow.html",
     "blueprint_deep_link": "https://beachwoodquantum.com/?engagement=02#contact",

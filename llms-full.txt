@@ -144,6 +144,11 @@ The Gamified Energy Machine (GEM) System is a **stateless, bring-your-own-data (
 3. **Shut-In Turn-On Revival (`appalachia`):** `6.5 Net BOPD` + `15 MCFD`, `$310K` basis+BOM, `$8,800/mo` LOE/SWD → **`$8,771/mo` NOI**, **`35.3 mo` payback** (`PV21 · RBL Bank Grade`), **`+$216K` 60m net surplus**.
 4. **Immediate-Pay Producer (`gulf`):** `52.0 Net BOPD` + `85 MCFD`, `$2.20M` basis+BOM, `$35,000/mo` LOE/SWD → **`$102,378/mo` NOI**, **`21.5 mo` payback** (`PV27 · Beta Two`), **`+$3.94M` 60m net surplus**.
 
+### Empirical Closed-Transaction Benchmark (`gem-archetypes.json`)
+- **50 Gross BOPD Common-Expense Clearing Calibration:** Executed purchase benchmark lists at **`$1,935,639.75`** (`$38,712.80 / gross BOPD` | `$51,617.06 / net BOPD` at `75%` NRI baseline = `37.5 Net BOPD`). Under standard expenses (`$10,000/mo` LOE + `7.1%` severance/ad valorem taxes) and a `10%/yr` PDP decline, this clears cleanly in the **PV29.6–PV39.2** band (`53.5%–63.1%` of 10-yr PV10, `29.8–35.9 mo` decline-adjusted payback across `$70–$80` realized WTI).
+- **Ownership Governance & Velocity Rule (`>75% NRI` + Operated WI):** Every point of NRI above `75%` delivers `~2.0x–2.14x` operating leverage on 60-month net surplus (100% WI absorbs fixed LOE); pairing `>75%` NRI with **Operated WI control** eliminates non-technical outside AFE/ballot approval lag and compounds capital velocity exponentially across reinvestment cycles.
+- **Uneconomic Feature Screen:** High-volume trucked water (`20,000+ BWPM` at `$2.50–$3.50/bbl` = `$50,000–$70,000/mo` drag) erases `67%–94%` of Monthly NOI and is flagged non-clearing immediately.
+
 ---
 
 ## 6. Operational Lineage & Four-Index Architecture

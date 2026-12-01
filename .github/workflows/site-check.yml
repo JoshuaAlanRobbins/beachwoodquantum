@@ -260,6 +260,16 @@ jobs:
                       errors.append(f"gem-archetypes.json: {a['asset_id']} payback mismatch ({calc_payback} vs {out['payback_months']})")
                   if abs(calc_surplus - out["sixty_month_net_surplus_usd"]) > 5.0:
                       errors.append(f"gem-archetypes.json: {a['asset_id']} 60m surplus math mismatch")
+              bench = gem_archetypes.get("empirical_closed_clearing_benchmark")
+              if not bench:
+                  errors.append("gem-archetypes.json: missing empirical_closed_clearing_benchmark")
+              else:
+                  if abs(bench["gross_bopd"] * bench["baseline_nri_decimal"] - bench["baseline_net_bopd"]) > 0.01:
+                      errors.append("gem-archetypes.json: benchmark net BOPD mismatch")
+                  if abs(bench["calibrated_listing_price_usd"] / bench["gross_bopd"] - bench["price_per_gross_bopd_usd"]) > 0.02:
+                      errors.append("gem-archetypes.json: benchmark $/gross BOPD mismatch")
+                  if abs(bench["calibrated_listing_price_usd"] / bench["baseline_net_bopd"] - bench["price_per_net_bopd_usd"]) > 0.02:
+                      errors.append("gem-archetypes.json: benchmark $/net BOPD mismatch")
 
           if agent_card:
               if agent_card.get("governanceAndSecurity", {}).get("onSitePaymentDataHousing") is not False:

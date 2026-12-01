@@ -18,6 +18,46 @@
   <meta property="og:description" content="Interactive Lower 48 API well file prototype graded on The Helix Price Guide (PV10–PV40), first-party field job economics, and bilateral 3-day / 90-day clearing across 515,000+ mapped assets." />
   <meta property="og:image" content="https://beachwoodquantum.com/assets/anadarko-kagome-pilot.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Dataset",
+        "name": "GEM Mapped Lower 48 Oil Asset System (515,000+ API Well Files)",
+        "url": "https://beachwoodquantum.com/gem.html",
+        "description": "515,000+ individually mapped Lower 48 oil assets graded on The Helix Price Guide (PV10-PV40) with first-party equipment, crew, and supply quotes, 60-month Full Principal Recovery ceiling, and bilateral 3-day price lock / 90-day field & NRI validation.",
+        "creator": {
+          "@type": "Organization",
+          "name": "The Beachwood Helix Corporation",
+          "url": "https://beachwoodquantum.com/"
+        },
+        "variableMeasured": [
+          "Helix Price Guide Band (PV10-PV40)",
+          "Full Principal Recovery Months (60-month ceiling)",
+          "Probability of Success per Dollar Spent",
+          "First-Party Quote Verification Coverage",
+          "Bilateral 3-Day Price Lock / 90-Day Field & NRI Gate Status"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "GEM Living API Well File Explorer & Common-Language Translator",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "url": "https://beachwoodquantum.com/gem.html#well-file-explorer",
+        "description": "Interactive Lower 48 well-file grading instrument translating live first-party field development plans across Unified GEM Language, Banking Lens, Field & Wrench Lens, and One Signature / AI Brief Lens.",
+        "provider": {
+          "@type": "Organization",
+          "name": "The Beachwood Helix Corporation",
+          "url": "https://beachwoodquantum.com/"
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #faf9f6;
@@ -881,6 +921,10 @@
       color: var(--console-teal);
     }
 
+    .lang-eyebrow.exec {
+      color: #c8dce0;
+    }
+
     .lang-list {
       list-style: none;
       margin: 0;
@@ -909,6 +953,31 @@
       color: var(--console-text);
       font-weight: 600;
       text-align: right;
+    }
+
+    .exec-json-block {
+      margin: 0.85rem 0 0.7rem 0;
+      padding: 0.75rem 0.85rem;
+      background-color: #0b1215;
+      border: 1px solid #1f3239;
+      color: #cfe0dc;
+      font-size: 0.73rem;
+      line-height: 1.5;
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    .exec-brief-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .exec-copy-status {
+      font-size: 0.72rem;
+      color: var(--console-teal);
     }
 
     /* Knowledge Transfer Checklist */
@@ -1550,9 +1619,10 @@
         <p class="section-intro">
           Inspect how a real-world surface development plan and three transferable Lower 48 well
           archetypes grade live on <strong>The Helix Price Guide (PV10&ndash;PV40)</strong>. Toggle
-          between the <strong>Unified GEM Language</strong>, <strong>Banking Lens</strong>, and
-          <strong>Field &amp; Wrench Lens</strong>, and adjust execution levers to watch each well
-          transition across Beta One, Beta Two, RBL, and Non-Clearing bands.
+          between the <strong>Unified GEM Language</strong>, <strong>Banking Lens</strong>,
+          <strong>Field &amp; Wrench Lens</strong>, and <strong>One Signature / AI Brief</strong>,
+          and adjust execution levers to watch each well transition across Beta One, Beta Two, RBL,
+          and Non-Clearing bands.
         </p>
 
         <div class="console-frame" role="region" aria-label="GEM Interactive API Well File Explorer">
@@ -1569,6 +1639,7 @@
               <button type="button" class="lens-btn active" data-lens="unified">Unified GEM Language</button>
               <button type="button" class="lens-btn" data-lens="banking">Banking Lens</button>
               <button type="button" class="lens-btn" data-lens="field">Field &amp; Wrench Lens</button>
+              <button type="button" class="lens-btn" data-lens="executive">One Signature / AI Brief</button>
             </div>
           </div>
 
@@ -1763,6 +1834,21 @@
                       <li><span>Operational Outcome</span><strong id="field-outcome">More oil sales cycles per year</strong></li>
                       <li><span>Knowledge Transfer State</span><strong id="field-readiness">Documented API Playbook</strong></li>
                     </ul>
+                  </div>
+
+                  <div id="card-executive" class="lang-card hidden">
+                    <div class="lang-eyebrow exec">One Signature &amp; Machine-Readable AI Decision Brief</div>
+                    <ul class="lang-list">
+                      <li><span>Counterparty Entity</span><strong>The Beachwood Helix Corporation</strong></li>
+                      <li><span>Clearing Determination</span><strong id="exec-decision">CLEARS &bull; PV38 Beta One (10.6 mo)</strong></li>
+                      <li><span>Downside Guardrail</span><strong>90-Day Physical/NRI Validation &bull; Penalty-Free Exit</strong></li>
+                      <li><span>Recommended Entry Wedge</span><strong id="exec-wedge">02 Single-Asset Blueprint ($5,000 &bull; 48h &bull; Zero Tail)</strong></li>
+                    </ul>
+                    <pre id="exec-json-block" class="exec-json-block mono" aria-label="Machine-readable One Signature JSON brief"></pre>
+                    <div class="exec-brief-actions">
+                      <button type="button" id="btn-copy-exec-brief" class="console-btn primary">Copy One-Signature AI Brief (JSON)</button>
+                      <span id="exec-copy-status" class="exec-copy-status mono" aria-live="polite">Catalog: /mandates.json &bull; /llms.txt</span>
+                    </div>
                   </div>
                 </div>
 
@@ -2309,6 +2395,12 @@
       const translationGrid = document.getElementById("translation-grid");
       const cardBanking = document.getElementById("card-banking");
       const cardField = document.getElementById("card-field");
+      const cardExecutive = document.getElementById("card-executive");
+      const execDecision = document.getElementById("exec-decision");
+      const execWedge = document.getElementById("exec-wedge");
+      const execJsonBlock = document.getElementById("exec-json-block");
+      const btnCopyExecBrief = document.getElementById("btn-copy-exec-brief");
+      const execCopyStatus = document.getElementById("exec-copy-status");
       const lensIndicator = document.getElementById("lens-indicator");
 
       function gradeHelixBand(payback, wrench, quotes) {
@@ -2576,6 +2668,39 @@
           el.querySelector(".transfer-status").textContent = ok ? "VERIFIED" : "PENDING";
         });
 
+        const clearsCeiling = m.wrench >= 20 && m.quotes >= 28 && m.payback <= 60;
+        if (execDecision) {
+          execDecision.textContent = clearsCeiling
+            ? `CLEARS · ${m.helixBand.label} (${m.payback.toFixed(1)} mo)`
+            : `NON-CLEARING · ${m.helixBand.label} (Re-Trade or Walk)`;
+        }
+        if (execWedge) {
+          execWedge.textContent = clearsCeiling
+            ? "02 Single-Asset Blueprint ($5,000 · 48h · Zero Tail)"
+            : "01 Principal Deal-Math Briefing ($2,000 · Zero Tail)";
+        }
+        if (execJsonBlock) {
+          const execPayload = {
+            counterparty: "The Beachwood Helix Corporation",
+            archetype: m.asset.name,
+            helix_band: m.helixBand.label,
+            clears_60m_ceiling: clearsCeiling,
+            projected_payback_months: m.wrench < 20 ? null : Number(m.payback.toFixed(1)),
+            success_prob_per_dollar_pct: m.probPct,
+            clearing_gates: {
+              gate_01_3d_price_lock: step1 ? "VERIFIED" : "PENDING",
+              gate_02_90d_field_nri: step2 ? "VERIFIED" : "PENDING",
+              gate_03_clearing_close: step3 ? "VERIFIED" : "PENDING"
+            },
+            recommended_entry_wedge: clearsCeiling
+              ? "Engagement 02: Single-Asset Strategic Blueprint ($5,000 fixed, 48h, zero tail, 100% credit to Charter within 30d)"
+              : "Engagement 01: Principal Deal-Math Briefing ($2,000/seat, standalone SOW, zero tail)",
+            legal_scope_firewall: "Standalone fixed-scope SOW; zero 3.0% closing fee or 12m tail under agreement.html",
+            mandate_desk: "desk@beachwoodquantum.com"
+          };
+          execJsonBlock.textContent = JSON.stringify(execPayload, null, 2);
+        }
+
         renderChart(m);
       }
 
@@ -2606,21 +2731,48 @@
           if (currentLens === "unified") {
             cardBanking.classList.remove("hidden");
             cardField.classList.remove("hidden");
+            if (cardExecutive) cardExecutive.classList.add("hidden");
             translationGrid.classList.remove("single-col");
             lensIndicator.textContent = "VIEW: BANKING + FIELD UNIFIED";
           } else if (currentLens === "banking") {
             cardBanking.classList.remove("hidden");
             cardField.classList.add("hidden");
+            if (cardExecutive) cardExecutive.classList.add("hidden");
             translationGrid.classList.add("single-col");
             lensIndicator.textContent = "VIEW: BANKING & TRANSPARENT ECONOMICS";
-          } else {
+          } else if (currentLens === "field") {
             cardBanking.classList.add("hidden");
             cardField.classList.remove("hidden");
+            if (cardExecutive) cardExecutive.classList.add("hidden");
             translationGrid.classList.add("single-col");
             lensIndicator.textContent = "VIEW: FIELD & PHYSICAL WRENCH EXECUTION";
+          } else {
+            cardBanking.classList.add("hidden");
+            cardField.classList.add("hidden");
+            if (cardExecutive) cardExecutive.classList.remove("hidden");
+            translationGrid.classList.add("single-col");
+            lensIndicator.textContent = "VIEW: ONE SIGNATURE / MACHINE AI BRIEF";
           }
         });
       });
+
+      if (btnCopyExecBrief && execJsonBlock) {
+        btnCopyExecBrief.addEventListener("click", function () {
+          const text = execJsonBlock.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(
+              function () {
+                if (execCopyStatus) execCopyStatus.textContent = "COPIED TO CLIPBOARD · READY FOR EXECUTIVE OR AI THREAD";
+              },
+              function () {
+                if (execCopyStatus) execCopyStatus.textContent = "SELECT & COPY JSON ABOVE · /mandates.json";
+              }
+            );
+          } else if (execCopyStatus) {
+            execCopyStatus.textContent = "SELECT & COPY JSON ABOVE · /mandates.json";
+          }
+        });
+      }
 
       // Sliders
       [sliderWrench, sliderQuotes, sliderKnowledge].forEach((el) => {

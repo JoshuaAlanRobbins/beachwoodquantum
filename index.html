@@ -21,26 +21,122 @@
   <meta name="twitter:title" content="Beachwood Quantum | The Helix Price Guide (PV10–PV40) &amp; Capital Velocity" />
   <meta name="twitter:description" content="Objective PV10–PV40 clearing math, ≤12-month Beta One / ≤24-month Beta Two recovery benchmarks, and 515,000 mapped Lower 48 APIs." />
   <meta name="twitter:image" content="https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg" />
+  <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
+  <link rel="alternate" type="text/plain" title="Beachwood Quantum Full Executive & Legal Dossier" href="https://beachwoodquantum.com/llms-full.txt" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Beachwood Quantum",
-    "legalName": "The Beachwood Helix Corporation",
-    "url": "https://beachwoodquantum.com/",
-    "logo": "https://beachwoodquantum.com/favicon.svg",
-    "image": "https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg",
-    "description": "The Helix Price Guide (PV10–PV40) clearing standard, 515,000 mapped Lower 48 API well files, bilateral 3-day / 90-day upstream execution, and industrial commercialization for frontier compute teams.",
-    "email": "mailto:desk@beachwoodquantum.com",
-    "telephone": "+1-667-493-5648",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Annapolis",
-      "addressRegion": "MD",
-      "addressCountry": "US"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://beachwoodquantum.com/#organization",
+        "name": "Beachwood Quantum",
+        "legalName": "The Beachwood Helix Corporation",
+        "url": "https://beachwoodquantum.com/",
+        "logo": "https://beachwoodquantum.com/favicon.svg",
+        "image": "https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg",
+        "description": "The Helix Price Guide (PV10–PV40) clearing standard, 515,000 mapped Lower 48 API well files, bilateral 3-day / 90-day upstream execution, and fixed-scope industrial commercialization for frontier compute teams.",
+        "email": "mailto:desk@beachwoodquantum.com",
+        "telephone": "+1-667-493-5648",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Annapolis",
+          "addressRegion": "MD",
+          "addressCountry": "US"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "Mandate Desk & Commercial Execution",
+            "email": "desk@beachwoodquantum.com",
+            "telephone": "+1-667-493-5648"
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "Beachwood Research Lab",
+            "email": "qhr@beachwoodquantum.com"
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "Foundational Ecosystem",
+            "email": "foundation@beachwoodquantum.com"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+        ],
+        "hasOfferCatalog": {
+          "@id": "https://beachwoodquantum.com/#offer-catalog"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://beachwoodquantum.com/#signatory",
+        "name": "Joshua Alan Robbins",
+        "jobTitle": "Authorized Signatory",
+        "worksFor": {
+          "@id": "https://beachwoodquantum.com/#organization"
+        }
+      },
+      {
+        "@type": "OfferCatalog",
+        "@id": "https://beachwoodquantum.com/#offer-catalog",
+        "name": "The Beachwood Helix Corporation Commercial Mandates (Track 01 & Track 02)",
+        "description": "Engagements 01, 02, 04, and 05 are standalone fixed-scope Statements of Work independent of the 3.0% closing fee and 12-month tail in agreement.html. Only Engagement 03 (Charter Strategic Advisory) is governed by agreement.html.",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "identifier": "01",
+            "name": "The Principal Deal-Math Briefing",
+            "description": "Closed live working session (10-12 seats max) plus written PV10-PV40 benchmark deal dossier. Standalone fixed-scope confirmation; zero closing fee tail.",
+            "price": "2000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/#terms",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          },
+          {
+            "@type": "Offer",
+            "identifier": "02",
+            "name": "The Single-Asset Strategic Blueprint",
+            "description": "48-hour bespoke PV10-PV40 clearing plan, ADD stress-test, 90-day validation checklist, and 60-minute principal walkthrough on one live asset. Standalone SOW; zero tail; 100% fee credits toward Charter Advisory within 30 days.",
+            "price": "5000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/#terms",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          },
+          {
+            "@type": "Offer",
+            "identifier": "03",
+            "name": "Charter Strategic Advisory",
+            "description": "$9,000 initial 90-day commitment ($3,000 / 30d recurring thereafter, cancelable anytime after 90 days) plus 3.0% cash Closing Fee strictly contingent on Closing. Governed by published 9-section Fee Agreement at agreement.html.",
+            "price": "9000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/agreement.html",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          },
+          {
+            "@type": "Offer",
+            "identifier": "04",
+            "name": "Industrial Commercialization Architecture",
+            "description": "21-day fixed deliverable translating one quantum, AI, sensing, or compute capability into an energy-buyer-ready industrial specification and pilot invoice structure. Standalone SOW; 100% fee credits toward Engagement 05 within 45 days.",
+            "price": "15000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/#terms",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          },
+          {
+            "@type": "Offer",
+            "identifier": "05",
+            "name": "Industrial Pilot Origination & Strike-Team Deployment",
+            "description": "90-day finite origination mission into vetted Lower 48 energy operators and capital sponsors to close a funded pilot or JDA, mobilizing vetted specialists from a 20+ mission bench strictly for contract duration. Standalone SOW.",
+            "price": "25000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/#terms",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          }
+        ]
+      }
     ]
   }
   </script>

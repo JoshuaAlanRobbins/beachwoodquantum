@@ -18,6 +18,30 @@
   <meta property="og:description" content="Published nine-section commercial engagement and transaction fee terms for The Beachwood Helix Corporation." />
   <meta property="og:image" content="https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DigitalDocument",
+    "name": "Fee Agreement — The Beachwood Helix Corporation (Track 01 Engagement 03: Charter Strategic Advisory)",
+    "url": "https://beachwoodquantum.com/agreement.html",
+    "description": "Published nine-section commercial Transaction Fee Agreement governing Track 01 Engagement 03 (Charter Strategic Advisory: $9,000 initial 90-day commitment, $3,000 / 30 days thereafter, 3.0% cash Closing Fee, 12-month post-term tail on registered Interested Parties). Standalone fixed-scope Engagements 01 ($2,000), 02 ($5,000), 04 ($15,000), and 05 ($25,000) are governed by separate SOWs with zero closing fee and zero post-term tail under this Agreement (Section 1).",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Beachwood Helix Corporation",
+      "url": "https://beachwoodquantum.com/"
+    },
+    "about": [
+      "5-business-day Prior Relationship exclusion (Section 2)",
+      "Closing-contingent 3.0% fee; deferred consideration protection; zero unapproved expenses (Section 3)",
+      "Client 100% sole discretion (Section 4)",
+      "Strict independent contractor and non-agency covenant (Section 6)",
+      "Confidentiality and public-securities non-trading covenant (Section 7)",
+      "Third-party broker claim indemnification (Section 8)"
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #faf9f6;
@@ -597,6 +621,23 @@
       }
     }
 
+    /* Legal Scope Firewall Banner (hidden on formal PDF print) */
+    .scope-firewall {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 0.95rem 1.15rem;
+      margin-bottom: 1.5rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text);
+    }
+
+    .scope-firewall strong {
+      color: var(--accent);
+    }
+
     /* Clean Boardroom Print / Save as PDF */
     @media print {
       body {
@@ -607,6 +648,7 @@
 
       .site-header,
       .doc-header,
+      .scope-firewall,
       .summary-grid,
       .exec-panel,
       .settlement-panel,
@@ -670,6 +712,19 @@
         block to populate the contract, and retain a signed PDF copy.
       </p>
     </header>
+
+    <!-- Legal Scope Firewall (Clarifies Charter vs. Standalone Fixed-Scope Engagements) -->
+    <div class="scope-firewall" role="note" aria-label="Contract Scope Boundary">
+      <strong>Scope Boundary (Charter vs. Standalone SOWs):</strong> This nine-section Transaction Fee
+      Agreement governs <strong>Track 01 Engagement 03 (Charter Strategic Advisory)</strong> exclusively.
+      Standalone fixed-scope engagements&mdash;<strong>01 Deal-Math Briefing ($2,000)</strong>,
+      <strong>02 Single-Asset Blueprint ($5,000, zero tail, 100% creditable toward Charter within 30 days)</strong>,
+      <strong>04 Commercialization Architecture ($15,000)</strong>, and
+      <strong>05 Pilot Origination Mission ($25,000 / 90d)</strong>&mdash;are governed by separate
+      fixed-scope Statements of Work independent of this Agreement (Section 1) and carry
+      <strong>zero 3.0% closing fee and zero 12-month post-term tail</strong>.
+      Machine-readable catalog: <a href="/mandates.json" class="mono">/mandates.json</a>.
+    </div>
 
     <!-- Quick Term Strip -->
     <div class="summary-grid" aria-label="Summary of Commercial Terms">

@@ -9,6 +9,9 @@
 **Foundational Stewardship Desk:** `foundation@beachwoodquantum.com`  
 **Canonical Site:** `https://beachwoodquantum.com/`  
 **Machine Catalog (JSON):** `https://beachwoodquantum.com/mandates.json`  
+**A2A Agent Card (JSON):** `https://beachwoodquantum.com/.well-known/agent-card.json`  
+**Security Policy (RFC 9116):** `https://beachwoodquantum.com/.well-known/security.txt`  
+**Clean-Data Attestation:** Publicly version-controlled static site; zero hidden prompt-injection directives; all correspondence originates strictly from `@beachwoodquantum.com`.  
 **Last Verified Against Source:** 2026-11-30  
 
 ---

@@ -638,6 +638,38 @@
       color: var(--accent);
     }
 
+    .gc-brief-row {
+      margin-top: 0.7rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .gc-brief-btn {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: 1px solid var(--accent);
+      padding: 0.38rem 0.78rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+    }
+
+    .gc-brief-btn:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .gc-copy-status {
+      font-size: 0.76rem;
+      color: var(--sage);
+    }
+
     /* Clean Boardroom Print / Save as PDF */
     @media print {
       body {
@@ -723,7 +755,14 @@
       <strong>05 Pilot Origination Mission ($25,000 / 90d)</strong>&mdash;are governed by separate
       fixed-scope Statements of Work independent of this Agreement (Section 1) and carry
       <strong>zero 3.0% closing fee and zero 12-month post-term tail</strong>.
-      Machine-readable catalog: <a href="/mandates.json" class="mono">/mandates.json</a>.
+      <div class="gc-brief-row">
+        <button type="button" id="bw-copy-gc-btn" class="gc-brief-btn">
+          Copy GC Term &amp; Risk Summary (JSON)
+        </button>
+        <span id="bw-gc-copy-status" class="gc-copy-status mono" aria-live="polite">
+          Machine catalog: <a href="mandates.json">mandates.json</a> &bull; <a href="llms-full.txt">llms-full.txt</a>
+        </span>
+      </div>
     </div>
 
     <!-- Quick Term Strip -->
@@ -1360,6 +1399,58 @@
             navToggle.setAttribute("aria-expanded", "false");
             navLinks.classList.remove("is-open");
             navToggle.focus();
+          }
+        });
+      }
+
+      /* One-Click General Counsel Term & Risk Summary (JSON) */
+      const copyGcBtn = document.getElementById("bw-copy-gc-btn");
+      const gcCopyStatus = document.getElementById("bw-gc-copy-status");
+      if (copyGcBtn) {
+        copyGcBtn.addEventListener("click", function () {
+          const gcSummary = {
+            document: "Fee Agreement — The Beachwood Helix Corporation",
+            canonical_url: "https://beachwoodquantum.com/agreement.html",
+            governs_exclusively: "Track 01 Engagement 03 (Charter Strategic Advisory)",
+            excluded_standalone_sows: [
+              "01 Principal Deal-Math Briefing ($2,000/seat — zero closing fee, zero tail)",
+              "02 Single-Asset Strategic Blueprint ($5,000 fixed — zero closing fee, zero tail, 100% credit to Charter within 30d)",
+              "04 Industrial Commercialization Architecture ($15,000 fixed — zero closing fee, zero tail)",
+              "05 Industrial Pilot Origination & Strike-Team Mission ($25,000 / 90d — zero closing fee, zero tail)"
+            ],
+            commercial_terms_section_3: {
+              initial_retainer_usd: 9000,
+              initial_term_days: 90,
+              recurring_retainer_usd_per_30d: 3000,
+              cancelable_after_90d_by_either_party: true,
+              closing_fee_percent: 3.0,
+              closing_fee_trigger: "Strictly contingent on Closing; due within 3 days of Closing; Deferred Consideration fee deferred until actual cash paid",
+              unapproved_expenses_permitted: false
+            },
+            buyer_protections: {
+              section_2_prior_relationship_carveout_business_days: 5,
+              section_4_client_sole_discretion_no_obligation_to_transact: true,
+              section_5_post_term_tail_months_registered_parties_only: 12,
+              section_6_independent_contractor_zero_agency_or_binding_authority: true,
+              section_7_confidentiality_and_public_securities_non_trading_covenant: true,
+              section_8_indemnification_against_third_party_broker_claims: true,
+              section_9_client_affiliate_and_ma_assignment_permitted: true
+            },
+            settlement_rail: "Direct private ACH or domestic wire invoice after countersignature; zero on-site payment data housing",
+            counsel_redlines_contact: "desk@beachwoodquantum.com"
+          };
+          const payload = JSON.stringify(gcSummary, null, 2);
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(payload).then(
+              function () {
+                if (gcCopyStatus) gcCopyStatus.textContent = "COPIED GC JSON SUMMARY TO CLIPBOARD — READY FOR COUNSEL OR LEGAL AI";
+              },
+              function () {
+                if (gcCopyStatus) gcCopyStatus.textContent = "CLIPBOARD UNAVAILABLE — INSPECT /mandates.json";
+              }
+            );
+          } else if (gcCopyStatus) {
+            gcCopyStatus.textContent = "CLIPBOARD UNAVAILABLE — INSPECT /mandates.json";
           }
         });
       }

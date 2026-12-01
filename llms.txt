@@ -4,7 +4,9 @@
 
 ## Machine-Readable Endpoints
 - [Structured Mandate & Pricing Catalog (JSON)](https://beachwoodquantum.com/mandates.json): Canonical machine-readable schema of all five commercial offers, Helix Price Guide PV10–PV40 clearing bands, legal scope boundaries, and intake routing.
+- [A2A Agent Card (JSON)](https://beachwoodquantum.com/.well-known/agent-card.json): Standardized Agent-to-Agent discovery card declaring capabilities, human-in-the-loop governance, canonical domain binding, and zero-hidden-instruction attestation.
 - [Full Executive, Mathematical & Legal Dossier](https://beachwoodquantum.com/llms-full.txt): Complete single-fetch briefing designed for C-suite principals, CIOs, RBL credit committees, and General Counsel AI reviewers.
+- [Security & Anti-Impersonation Policy (RFC 9116)](https://beachwoodquantum.com/.well-known/security.txt): Official `@beachwoodquantum.com` verification and zero-payment-data-housing attestation.
 
 ## Core Pages
 - [Overview & Commercial Desks](https://beachwoodquantum.com/): The Helix Price Guide (PV10–PV40), empirical clearing proofs, bilateral 3-day / 90-day clearing protocol, Track 01 (Energy & Capital) and Track 02 (Quantum & Compute Commercialization) menus, 12-year lineage, and Mandate Desk.

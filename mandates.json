@@ -1,16 +1,17 @@
 {
-  "$schema": "https://beachwoodquantum.com/mandates.json",
-  "schema_version": "1.0.0",
+  "canonical_url": "https://beachwoodquantum.com/mandates.json",
+  "schema_version": "1.1.0",
   "last_verified": "2026-11-30",
   "entity": {
     "legal_name": "The Beachwood Helix Corporation",
     "brand_name": "Beachwood Quantum",
+    "founded_year": 2014,
+    "operating_lineage": "12+ years (operating continuously since 2014)",
     "authorized_signatory": {
       "name": "Joshua Alan Robbins",
       "title": "Chief Executive Officer & Authorized Signatory",
-      "tenure_years": 13,
       "public_verification_markers": [
-        "Nearly 13 years managing The Beachwood Helix Corporation",
+        "Leading The Beachwood Helix Corporation continuously since 2014 (nearly 13 years)",
         "Energy industry conference and event speaker",
         "Inaugural guest on the Oil and Gas Startups Podcast (Collide / Digital Wildcatters)",
         "Returning guest on the Oil and Gas Startups Podcast covering Beachwood Cloud digital upstream listings",
@@ -46,7 +47,6 @@
     },
     "operating_mode": "100% digital and phone institutional execution; entity-first; strict counterparty confidentiality; zero on-site payment data housing",
     "settlement_policy": "Direct private invoice under The Beachwood Helix Corporation settled via ACH or domestic wire upon scope or agreement confirmation (zero third-party card processing or hosted payment data).",
-    "lineage_years": 12,
     "contacts": {
       "mandate_desk_email": "desk@beachwoodquantum.com",
       "direct_telephone": "+1-667-493-5648",
@@ -60,8 +60,24 @@
       "field_spec": "https://beachwoodquantum.com/spec.html",
       "llms_index": "https://beachwoodquantum.com/llms.txt",
       "llms_full": "https://beachwoodquantum.com/llms-full.txt",
+      "agent_card": "https://beachwoodquantum.com/.well-known/agent-card.json",
+      "security_txt": "https://beachwoodquantum.com/.well-known/security.txt",
       "linkedin_newsletter": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
     }
+  },
+  "security_and_integrity": {
+    "canonical_domain": "beachwoodquantum.com",
+    "official_emails": [
+      "desk@beachwoodquantum.com",
+      "qhr@beachwoodquantum.com",
+      "foundation@beachwoodquantum.com"
+    ],
+    "human_countersignature_required": true,
+    "autonomous_binding_authorized": false,
+    "on_site_payment_data_housing": false,
+    "hidden_prompt_instructions": false,
+    "clean_data_attestation": "All public HTML pages and machine endpoints on beachwoodquantum.com are static, publicly version-controlled on GitHub, and contain zero hidden prompt-injection instructions or cloaked agent directives.",
+    "impersonation_guard": "Verify that all commercial correspondence, SOWs, and private ACH/domestic wire invoices originate strictly from @beachwoodquantum.com under The Beachwood Helix Corporation."
   },
   "epistemic_firewall": {
     "active_commercial_indexes": ["Index 01: Beachwood Helix Corporation", "Index 03: Beachwood Systems (GEM)"],

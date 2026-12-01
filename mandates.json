@@ -135,10 +135,46 @@
         "audited_benchmark": "Theoretical engineering value prior to RAFs, saltwater disposal drag, downtime, and buyer cost of capital"
       }
     ],
+    "clearing_formula": {
+      "monthly_net_operating_income": "(Net_BOPD * 30.4 * Realized_WTI_Price) - Monthly_LOE - SWD_Cost - Severance_And_Ad_Valorem",
+      "full_principal_recovery_months": "(Acquisition_Basis + Verified_First_Party_Workover_BOM) / Trailing_Or_Post_Workover_Monthly_NOI",
+      "beta_one_threshold": "Full Principal Recovery <= 12.0 months (PV37-PV40)",
+      "beta_two_threshold": "Full Principal Recovery 12.1 to 24.0 months (PV25-PV36)",
+      "rbl_threshold": "Full Principal Recovery 24.1 to 60.0 months (PV15-PV24)",
+      "non_clearing_rule": "Full Principal Recovery > 60.0 months (PV10-PV14) does not clear"
+    },
     "audited_execution_proof": {
       "digital_close_days": 64,
       "close_window": "2025-05-29 to 2025-08-01",
-      "post_close_verification": "12 full post-close months of realized production and cash-flow ROI verified through August 2026"
+      "post_close_verification": "12 full post-close months (August 1, 2025 to August 1, 2026) tracked against independent public Texas Railroad Commission (RRC) production reports and August 1, 2025 WTI transfer pricing",
+      "anonymized_milestone_ledger": [
+        {
+          "window": "Pre-Lock (Mid to Late May 2025)",
+          "milestone": "PSA Drafting & Counsel Walkthrough",
+          "detail": "Purchase and Sale Agreement reviewed line-by-line with legal counsel prior to price lock"
+        },
+        {
+          "window": "Day 1–2 (May 29–30, 2025)",
+          "milestone": "Multi-Tab Underwriting Workbook & Seller Disclosure Alignment",
+          "detail": "4-tab asset valuation workbook reconciled against full seller operational disclosure"
+        },
+        {
+          "window": "Day 22 (June 20, 2025)",
+          "milestone": "Independent Regulatory & Well-File Verification",
+          "detail": "Complete historical well-file documents and Texas Railroad Commission (RRC) W-1 filings pulled and audited digitally"
+        },
+        {
+          "window": "Day 64 (August 1, 2025)",
+          "milestone": "100% Digital / Phone Ownership Transfer",
+          "detail": "Closed remotely without physical site presence; baseline WTI transfer pricing timestamped"
+        },
+        {
+          "window": "Year 1 (August 1, 2025 – August 1, 2026)",
+          "milestone": "12-Month Realized Production Audit",
+          "detail": "Daily/monthly realized production verified against public Texas Railroad Commission (RRC) production filings"
+        }
+      ],
+      "privacy_and_verification_policy": "Counterparty identities, specific lease APIs, and private PSA transfer values (recorded in seller tax documentation) are strictly withheld from the public web to protect client confidentiality. Anonymized underwriting workbooks and RRC production verification methodology are reviewed directly inside Engagement 01 (Principal Deal-Math Briefing) and Engagement 02 (Single-Asset Strategic Blueprint)."
     }
   },
   "legal_scope_firewall": {

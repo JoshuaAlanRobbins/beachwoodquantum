@@ -1,0 +1,272 @@
+{
+  "canonical_url": "https://beachwoodquantum.com/gem-archetypes.json",
+  "schema_ref": "https://beachwoodquantum.com/gem-schema.json",
+  "schema_version": "1.0.0",
+  "last_verified": "2026-12-01",
+  "architecture_note": "Anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client deals use live regulatory feeds (WellDatabase partnership since 2018), decline-curve validation (ComboCurve), EIA monthly commodity pricing, and verified first-party field BOM quotes—never duplicated stale production warehouses.",
+  "stage1_formula": {
+    "monthly_gross_revenue_usd": "(net_bopd * 30.4 * realized_wti_usd_bbl) + (net_mcfd * 30.4 * realized_gas_usd_mcf)",
+    "monthly_noi_usd": "monthly_gross_revenue_usd - monthly_loe_swd_taxes_usd",
+    "total_capital_basis_usd": "acquisition_basis_usd + first_party_workover_bom_usd",
+    "payback_months": "total_capital_basis_usd / monthly_noi_usd (null if monthly_noi_usd <= 0)",
+    "sixty_month_net_surplus_usd": "(monthly_noi_usd * 60) - total_capital_basis_usd"
+  },
+  "validation_lineage": {
+    "regulatory_source_partner": "WellDatabase (partnered since 2018 for public U.S. regulatory well and production lineage; corroborated via 2021 Newswire.com releases)",
+    "engineering_validation_partner": "ComboCurve (reserve and decline-curve engineering validation)",
+    "commodity_basis": "U.S. EIA monthly commodity strip and regional differentials",
+    "warehousing_model": "Stateless bring-your-own-data (BYOD) pricing overlay — zero stale database duplication"
+  },
+  "archetypes": [
+    {
+      "schema_version": "1.0.0",
+      "epistemic_tier": "commercial_bankable",
+      "asset_id": "heater",
+      "name": "Surface Heater-Treater Development Plan",
+      "basin_or_region": "Lower 48 Conventional (Anonymized Reference)",
+      "well_profile": "vertical_conventional",
+      "production_type": "oil_weighted",
+      "opportunity_status": "market_priced",
+      "stage1_inputs": {
+        "net_bopd": 26.0,
+        "net_mcfd": 0.0,
+        "nri_decimal": 0.80,
+        "wi_decimal": 1.00,
+        "realized_wti_usd_bbl": 82.0,
+        "realized_gas_usd_mcf": 3.0,
+        "acquisition_basis_usd": 486000,
+        "first_party_workover_bom_usd": 50000,
+        "monthly_loe_swd_taxes_usd": 14500
+      },
+      "first_party_bom": [
+        {
+          "category": "01 · Primary Separation Vessel",
+          "specification": "Reconditioned 4'x20' upright 3-phase heater-treater, sandblasted and painted with new burner and fire tube, 2\" gas/oil/water dumps, back-pressure valve, and pop-off safety.",
+          "quote_source": "First-Party Equipment Vendor Quote"
+        },
+        {
+          "category": "02 · Civil Pad, Crane & Setting",
+          "specification": "Site prep, 15'x20' poured concrete pad, flatbed haulage, crane lift, vessel set, and certified welder hookup to existing tank battery.",
+          "quote_source": "First-Party Field Crew & Crane Quote"
+        },
+        {
+          "category": "03 · Surface Iron & Valve Package",
+          "specification": "2\" seamless line pipe, 700 lb ball valves, 2\" check valves, 125 BP valve, unions, swages, and pressure relief fittings.",
+          "quote_source": "First-Party Oilfield Supply House Quote"
+        }
+      ],
+      "stage1_outputs": {
+        "total_capital_basis_usd": 536000,
+        "monthly_gross_revenue_usd": 64812.8,
+        "monthly_noi_usd": 50312.8,
+        "payback_months": 10.7,
+        "sixty_month_net_surplus_usd": 2482768.0,
+        "clears_60m_ceiling": true,
+        "helix_pv_grade": 38,
+        "helix_band": "Beta One (PV37-PV40)"
+      },
+      "unmanaged_stress_case": {
+        "net_bopd": 4.5,
+        "monthly_loe_swd_taxes_usd": 13500,
+        "monthly_noi_usd": -2282.4,
+        "sixty_month_net_surplus_usd": -672944.0,
+        "opportunity_status": "non_clearing_negative_value",
+        "note": "Demonstrates how deferred surface separation and fixed monthly LOE drive an unmanaged well into negative net value—mirroring real multi-county Power BI liability tails."
+      },
+      "clearing_gates": {
+        "gate_01_3d_price_lock": "VERIFIED",
+        "gate_02_90d_field_nri_psa": "VERIFIED",
+        "gate_03_clearing_close": "VERIFIED"
+      },
+      "validation_lineage": {
+        "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
+        "engineering_validation_partner": "ComboCurve",
+        "commodity_basis": "EIA monthly WTI",
+        "warehousing_model": "Stateless pricing overlay"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "epistemic_tier": "commercial_bankable",
+      "asset_id": "permian",
+      "name": "Shallow Shelf Rod & Tubing Reconnect",
+      "basin_or_region": "Lower 48 Shallow Shelf (Anonymized Reference)",
+      "well_profile": "shallow_shelf",
+      "production_type": "oil_and_associated_gas",
+      "opportunity_status": "market_priced",
+      "stage1_inputs": {
+        "net_bopd": 15.0,
+        "net_mcfd": 25.0,
+        "nri_decimal": 0.78,
+        "wi_decimal": 1.00,
+        "realized_wti_usd_bbl": 82.0,
+        "realized_gas_usd_mcf": 3.0,
+        "acquisition_basis_usd": 445000,
+        "first_party_workover_bom_usd": 35000,
+        "monthly_loe_swd_taxes_usd": 11500
+      },
+      "first_party_bom": [
+        {
+          "category": "01 · Pulling Unit & Rig Time",
+          "specification": "Workover pulling unit mobilization, tubing pull/hydrotest, and rod string inspection on 14-month idle wellbore.",
+          "quote_source": "First-Party Well Service Rig Quote"
+        },
+        {
+          "category": "02 · Downhole Pump & Rod Package",
+          "specification": "Reconditioned insert pump, polished rod assembly, and fresh stuffing-box packing.",
+          "quote_source": "First-Party Pump Shop Quote"
+        },
+        {
+          "category": "03 · Surface Flowline Check",
+          "specification": "Wellhead gauge tree, 2\" check valve verification, and tank battery pressure test.",
+          "quote_source": "First-Party Supply House Quote"
+        }
+      ],
+      "stage1_outputs": {
+        "total_capital_basis_usd": 480000,
+        "monthly_gross_revenue_usd": 39672.0,
+        "monthly_noi_usd": 28172.0,
+        "payback_months": 17.0,
+        "sixty_month_net_surplus_usd": 1210320.0,
+        "clears_60m_ceiling": true,
+        "helix_pv_grade": 31,
+        "helix_band": "Beta Two (PV25-PV36)"
+      },
+      "clearing_gates": {
+        "gate_01_3d_price_lock": "VERIFIED",
+        "gate_02_90d_field_nri_psa": "VERIFIED",
+        "gate_03_clearing_close": "VERIFIED"
+      },
+      "validation_lineage": {
+        "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
+        "engineering_validation_partner": "ComboCurve",
+        "commodity_basis": "EIA monthly WTI / Henry Hub",
+        "warehousing_model": "Stateless pricing overlay"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "epistemic_tier": "commercial_bankable",
+      "asset_id": "appalachia",
+      "name": "Legacy Stripper Turn-On Revival",
+      "basin_or_region": "Lower 48 Legacy Stripper Cluster (Anonymized Reference)",
+      "well_profile": "legacy_stripper",
+      "production_type": "oil_and_associated_gas",
+      "opportunity_status": "market_priced",
+      "stage1_inputs": {
+        "net_bopd": 6.5,
+        "net_mcfd": 15.0,
+        "nri_decimal": 0.80,
+        "wi_decimal": 1.00,
+        "realized_wti_usd_bbl": 82.0,
+        "realized_gas_usd_mcf": 3.0,
+        "acquisition_basis_usd": 292000,
+        "first_party_workover_bom_usd": 18000,
+        "monthly_loe_swd_taxes_usd": 8800
+      },
+      "first_party_bom": [
+        {
+          "category": "01 · Wellhead Safety & Inspection",
+          "specification": "Casing/tubing pressure test, master valve servicing, and calibrated pressure gauges.",
+          "quote_source": "First-Party Field Tech Scope"
+        },
+        {
+          "category": "02 · Fluid Unloading & Swabbing",
+          "specification": "Swabbing unit mobilization to unload fluid column and restore natural reservoir draw.",
+          "quote_source": "First-Party Swab Rig Quote"
+        },
+        {
+          "category": "03 · Living Turn-On Playbook",
+          "specification": "Step-by-step valve sequence, daily gauge log, and decline baseline added to API file.",
+          "quote_source": "Verified Field Transfer Log"
+        }
+      ],
+      "stage1_outputs": {
+        "total_capital_basis_usd": 310000,
+        "monthly_gross_revenue_usd": 17571.2,
+        "monthly_noi_usd": 8771.2,
+        "payback_months": 35.3,
+        "sixty_month_net_surplus_usd": 216272.0,
+        "clears_60m_ceiling": true,
+        "helix_pv_grade": 21,
+        "helix_band": "RBL Bank Grade (PV15-PV24)"
+      },
+      "clearing_gates": {
+        "gate_01_3d_price_lock": "VERIFIED",
+        "gate_02_90d_field_nri_psa": "VERIFIED",
+        "gate_03_clearing_close": "VERIFIED"
+      },
+      "validation_lineage": {
+        "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
+        "engineering_validation_partner": "ComboCurve",
+        "commodity_basis": "EIA monthly WTI / Henry Hub",
+        "warehousing_model": "Stateless pricing overlay"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "epistemic_tier": "commercial_bankable",
+      "asset_id": "gulf",
+      "name": "Immediate-Pay Portfolio Anchor",
+      "basin_or_region": "Lower 48 Multi-Well Anchor (Anonymized Reference)",
+      "well_profile": "horizontal_anchor",
+      "production_type": "oil_and_associated_gas",
+      "opportunity_status": "market_priced",
+      "stage1_inputs": {
+        "net_bopd": 52.0,
+        "net_mcfd": 85.0,
+        "nri_decimal": 0.75,
+        "wi_decimal": 1.00,
+        "realized_wti_usd_bbl": 82.0,
+        "realized_gas_usd_mcf": 3.0,
+        "acquisition_basis_usd": 2125000,
+        "first_party_workover_bom_usd": 75000,
+        "monthly_loe_swd_taxes_usd": 35000
+      },
+      "first_party_bom": [
+        {
+          "category": "01 · Production & Choke Optimization",
+          "specification": "Positive choke calibration, bottom-hole pressure review, and sand/water cut tracking.",
+          "quote_source": "First-Party Engineering Review"
+        },
+        {
+          "category": "02 · Surface Separation & Metering",
+          "specification": "3-phase separator tuning, custody-transfer LACT / tank strapping verification.",
+          "quote_source": "First-Party Measurement Quote"
+        },
+        {
+          "category": "03 · Portfolio Capital Staging",
+          "specification": "Helix Price Guide (PV10-PV40) underwriting model linking immediate cash flow to reserve upside.",
+          "quote_source": "The Beachwood Helix Corporation"
+        }
+      ],
+      "stage1_outputs": {
+        "total_capital_basis_usd": 2200000,
+        "monthly_gross_revenue_usd": 137377.6,
+        "monthly_noi_usd": 102377.6,
+        "payback_months": 21.5,
+        "sixty_month_net_surplus_usd": 3942656.0,
+        "clears_60m_ceiling": true,
+        "helix_pv_grade": 27,
+        "helix_band": "Beta Two (PV25-PV36)"
+      },
+      "clearing_gates": {
+        "gate_01_3d_price_lock": "VERIFIED",
+        "gate_02_90d_field_nri_psa": "VERIFIED",
+        "gate_03_clearing_close": "VERIFIED"
+      },
+      "validation_lineage": {
+        "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
+        "engineering_validation_partner": "ComboCurve",
+        "commodity_basis": "EIA monthly WTI / Henry Hub",
+        "warehousing_model": "Stateless pricing overlay"
+      }
+    }
+  ],
+  "commercial_handoff": {
+    "standalone_sow_url": "https://beachwoodquantum.com/sow.html",
+    "blueprint_deep_link": "https://beachwoodquantum.com/?engagement=02#contact",
+    "briefing_deep_link": "https://beachwoodquantum.com/?engagement=01#contact",
+    "mandate_desk": "desk@beachwoodquantum.com"
+  }
+}

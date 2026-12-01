@@ -20,35 +20,52 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum A2A Agent Card" href="https://beachwoodquantum.com/.well-known/agent-card.json" />
+  <link rel="alternate" type="application/schema+json" title="GEM Living API Well File JSON Schema" href="https://beachwoodquantum.com/gem-schema.json" />
+  <link rel="alternate" type="application/json" title="GEM Anonymized Reference Well Archetypes" href="https://beachwoodquantum.com/gem-archetypes.json" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Dataset",
-        "name": "GEM Mapped Lower 48 Oil Asset System (515,000+ API Well Files)",
+        "name": "GEM Stateless Lower 48 Pricing & Clearing Architecture (515,000+ Mapped API Scope)",
         "url": "https://beachwoodquantum.com/gem.html",
-        "description": "515,000+ individually mapped Lower 48 oil assets graded on The Helix Price Guide (PV10-PV40) with first-party equipment, crew, and supply quotes, 60-month Full Principal Recovery ceiling, and bilateral 3-day price lock / 90-day field & NRI validation.",
+        "description": "Stateless bring-your-own-data (BYOD) upstream pricing and clearing overlay grading Lower 48 oil assets onto The Helix Price Guide (PV10-PV40) without duplicating stale production warehouses. Regulatory well-file lineage validated via WellDatabase (partnered since 2018), decline-curve engineering validated via ComboCurve, and commodity pricing anchored to U.S. EIA monthly strips plus verified first-party BOM quotes.",
         "creator": {
           "@type": "Organization",
           "name": "The Beachwood Helix Corporation",
           "url": "https://beachwoodquantum.com/"
         },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "name": "GEM Living API Well File Schema (JSON Schema Draft 2020-12)",
+            "encodingFormat": "application/schema+json",
+            "contentUrl": "https://beachwoodquantum.com/gem-schema.json"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "GEM Anonymized Reference Well Archetypes & First-Party BOMs (JSON)",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://beachwoodquantum.com/gem-archetypes.json"
+          }
+        ],
         "variableMeasured": [
           "Helix Price Guide Band (PV10-PV40)",
+          "Monthly Net Operating Income (NOI USD)",
           "Full Principal Recovery Months (60-month ceiling)",
-          "Probability of Success per Dollar Spent",
-          "First-Party Quote Verification Coverage",
-          "Bilateral 3-Day Price Lock / 90-Day Field & NRI Gate Status"
+          "60-Month Net Surplus or Negative Liability Value (USD)",
+          "First-Party Bill of Materials (BOM) Verification"
         ]
       },
       {
         "@type": "SoftwareApplication",
-        "name": "GEM Living API Well File Explorer & Common-Language Translator",
+        "name": "GEM Deterministic Clearing Calculator & Common-Language Translator",
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "Web",
         "url": "https://beachwoodquantum.com/gem.html#well-file-explorer",
-        "description": "Interactive Lower 48 well-file grading instrument translating live first-party field development plans across Unified GEM Language, Banking Lens, Field & Wrench Lens, and One Signature / AI Brief Lens.",
+        "description": "Deterministic Stage 1 Lower 48 clearing engine computing Monthly NOI, Full Principal Recovery Months, 60-Month Net Surplus/Liability, and PV10-PV40 grading from real Net BOPD, EIA WTI strip, Capital/BOM Basis, and Monthly LOE/SWD inputs across Unified GEM, Banking, Field & Wrench, and One Signature / AI Brief lenses.",
         "provider": {
           "@type": "Organization",
           "name": "The Beachwood Helix Corporation",
@@ -1617,12 +1634,13 @@
         <p class="eyebrow">Interactive Prototype &bull; Living API Well File Explorer</p>
         <h2>Helix Price Guide (PV10&ndash;PV40), First-Party Scope &amp; Common-Language Translator</h2>
         <p class="section-intro">
-          Inspect how a real-world surface development plan and three transferable Lower 48 well
-          archetypes grade live on <strong>The Helix Price Guide (PV10&ndash;PV40)</strong>. Toggle
-          between the <strong>Unified GEM Language</strong>, <strong>Banking Lens</strong>,
-          <strong>Field &amp; Wrench Lens</strong>, and <strong>One Signature / AI Brief</strong>,
-          and adjust execution levers to watch each well transition across Beta One, Beta Two, RBL,
-          and Non-Clearing bands.
+          GEM operates as a <strong>stateless pricing and clearing overlay</strong>&mdash;never
+          duplicating stale production warehouses. Regulatory well-file lineage is validated via
+          <strong>WellDatabase</strong> (partnered since 2018), decline-curve engineering via
+          <strong>ComboCurve</strong>, and commodity basis via <strong>U.S. EIA monthly strips</strong>.
+          Adjust real Stage 1 economic levers below (matching <a href="mandates.json" class="mono">/mandates.json</a>
+          and <a href="gem-schema.json" class="mono">/gem-schema.json</a>) to watch each reference
+          well transition across Beta One, Beta Two, RBL, and negative-value Non-Clearing states.
         </p>
 
         <div class="console-frame" role="region" aria-label="GEM Interactive API Well File Explorer">
@@ -1631,8 +1649,8 @@
             <div class="console-id">
               <span class="status-indicator" aria-hidden="true"></span>
               <div>
-                <div class="console-title">GEM API WELL FILE // THE HELIX PRICE GUIDE (PV10&ndash;PV40)</div>
-                <div class="console-sub mono">THE HELIX PRICE GUIDE (PV10&ndash;PV40) &bull; 515,000 LOWER 48 APIs &bull; 3D / 90D CLEARING</div>
+                <div class="console-title">GEM DETERMINISTIC CLEARING ENGINE // HELIX PRICE GUIDE (PV10&ndash;PV40)</div>
+                <div class="console-sub mono">STATELESS OVERLAY &bull; WELLDATABASE (2018+) &bull; COMBOCURVE &bull; EIA STRIP</div>
               </div>
             </div>
             <div class="lens-bar" role="group" aria-label="Perspective Lens">
@@ -1651,7 +1669,7 @@
                 <span class="asset-grade-pill mono" id="pill-heater">PV38 &middot; B1</span>
               </div>
               <div class="asset-name">Surface Heater-Treater Plan</div>
-              <div class="asset-meta">4&times;20 upright 3-phase &bull; Sales velocity</div>
+              <div class="asset-meta">4&times;20 upright 3-phase &bull; $536K Basis</div>
             </button>
 
             <button type="button" class="asset-card-btn" data-asset="permian">
@@ -1660,25 +1678,25 @@
                 <span class="asset-grade-pill mono" id="pill-permian">PV31 &middot; B2</span>
               </div>
               <div class="asset-name">Rod &amp; Tubing Reconnect</div>
-              <div class="asset-meta">Idle 14 mo &bull; Mechanical workover</div>
+              <div class="asset-meta">Idle 14 mo &bull; $480K Basis</div>
             </button>
 
             <button type="button" class="asset-card-btn" data-asset="appalachia">
               <div class="asset-card-top">
                 <span class="asset-basin mono">LEGACY STRIPPER</span>
-                <span class="asset-grade-pill mono" id="pill-appalachia">PV23 &middot; RBL</span>
+                <span class="asset-grade-pill mono" id="pill-appalachia">PV21 &middot; RBL</span>
               </div>
               <div class="asset-name">Shut-In Turn-On Revival</div>
-              <div class="asset-meta">Mismanaged &bull; Next-gen turn-on guide</div>
+              <div class="asset-meta">Stripper cluster &bull; $310K Basis</div>
             </button>
 
             <button type="button" class="asset-card-btn" data-asset="gulf">
               <div class="asset-card-top">
                 <span class="asset-basin mono">PORTFOLIO ANCHOR</span>
-                <span class="asset-grade-pill mono" id="pill-gulf">PV29 &middot; B2</span>
+                <span class="asset-grade-pill mono" id="pill-gulf">PV27 &middot; B2</span>
               </div>
               <div class="asset-name">Immediate-Pay Producer</div>
-              <div class="asset-meta">Cash-flowing base &bull; Scales next phase</div>
+              <div class="asset-meta">Multi-well base &bull; $2.2M Basis</div>
             </button>
           </div>
 
@@ -1690,51 +1708,60 @@
               <div id="kpi-grade-note" class="kpi-note">Beta One (PV37&ndash;PV40) &middot; &le;12m Recovery</div>
             </div>
             <div class="kpi-cell">
-              <div class="kpi-label">Success Prob. / Dollar</div>
-              <div id="kpi-prob" class="kpi-value teal mono">88% High</div>
-              <div id="kpi-prob-note" class="kpi-note">Low-cost job validates larger capex</div>
+              <div class="kpi-label">Monthly Net Operating Income</div>
+              <div id="kpi-prob" class="kpi-value teal mono">$50,313 / mo</div>
+              <div id="kpi-prob-note" class="kpi-note">Stage 1 NOI net of LOE, SWD &amp; taxes</div>
             </div>
             <div class="kpi-cell">
-              <div class="kpi-label">Projected Principal Recovery</div>
-              <div id="kpi-payback" class="kpi-value teal mono">10.6 mo</div>
-              <div id="kpi-payback-note" class="kpi-note">49.4 mo ahead of 60m ceiling</div>
+              <div class="kpi-label">Full Principal Recovery</div>
+              <div id="kpi-payback" class="kpi-value teal mono">10.7 mo</div>
+              <div id="kpi-payback-note" class="kpi-note">49.3 mo ahead of 60m ceiling</div>
             </div>
             <div class="kpi-cell">
-              <div class="kpi-label">Asset Readiness State</div>
-              <div id="kpi-status" class="kpi-value teal">SALE-READY</div>
-              <div id="kpi-status-note" class="kpi-note">Surface reconnected to subsurface</div>
+              <div class="kpi-label">60-Mo Net Surplus / State</div>
+              <div id="kpi-status" class="kpi-value teal mono">+$2.48M</div>
+              <div id="kpi-status-note" class="kpi-note">BETA ONE CLEAR &bull; Post-payback cash flow</div>
             </div>
           </div>
 
           <!-- Main Console Workspace -->
           <div class="console-body">
-            <!-- Left Controls -->
+            <!-- Left Controls (Real Stage 1 Deterministic Oilfield Levers) -->
             <div class="console-controls">
               <div class="control-group">
-                <label for="slider-wrench">
-                  <span>Physical Execution (&ldquo;The Wrench&rdquo;)</span>
-                  <span id="val-wrench" class="control-val mono">86%</span>
+                <label for="slider-bopd">
+                  <span>Net Oil Production (Net BOPD)</span>
+                  <span id="val-bopd" class="control-val mono">26.0 BOPD</span>
                 </label>
-                <input id="slider-wrench" class="gem-slider" type="range" min="0" max="100" value="86" />
-                <div class="control-help">Disciplined surface hookup, valve installation, and mechanical reconnection.</div>
+                <input id="slider-bopd" class="gem-slider" type="range" min="0" max="60" step="0.5" value="26" />
+                <div class="control-help">Post-workover net daily oil barrels (NRI-adjusted) feeding Stage 1 Monthly NOI.</div>
               </div>
 
               <div class="control-group">
-                <label for="slider-quotes">
-                  <span>First-Party Quote &amp; Cost Verification</span>
-                  <span id="val-quotes" class="control-val mono">90%</span>
+                <label for="slider-wti">
+                  <span>Realized EIA WTI Price ($/bbl)</span>
+                  <span id="val-wti" class="control-val mono">$82 / bbl</span>
                 </label>
-                <input id="slider-quotes" class="gem-slider" type="range" min="15" max="100" value="90" />
-                <div class="control-help">Known expenses sourced directly from verified equipment, crew, and supply quotes.</div>
+                <input id="slider-wti" class="gem-slider" type="range" min="45" max="110" step="1" value="82" />
+                <div class="control-help">Regional realized WTI benchmark (EIA monthly strip net of basis differential).</div>
               </div>
 
               <div class="control-group">
-                <label for="slider-knowledge">
-                  <span>Generational Playbook Transfer</span>
-                  <span id="val-knowledge" class="control-val mono">80%</span>
+                <label for="slider-capex">
+                  <span>Acquisition Basis + 1st-Party BOM ($K)</span>
+                  <span id="val-capex" class="control-val mono">$536K</span>
                 </label>
-                <input id="slider-knowledge" class="gem-slider" type="range" min="10" max="100" value="80" />
-                <div class="control-help">Documented turn-on steps and operational brilliance preserved inside the API well file.</div>
+                <input id="slider-capex" class="gem-slider" type="range" min="50" max="2500" step="1" value="536" />
+                <div class="control-help">Total upfront capital: acquisition basis plus verified first-party hardware &amp; workover quotes.</div>
+              </div>
+
+              <div class="control-group">
+                <label for="slider-loe">
+                  <span>Monthly LOE, SWD &amp; Taxes ($/mo)</span>
+                  <span id="val-loe" class="control-val mono">$14,500 / mo</span>
+                </label>
+                <input id="slider-loe" class="gem-slider" type="range" min="1500" max="45000" step="100" value="14500" />
+                <div class="control-help">Fixed lease operating expense, saltwater disposal drag, and severance/ad valorem taxes.</div>
               </div>
 
               <div class="wrench-box">
@@ -1745,8 +1772,8 @@
               </div>
 
               <div class="console-actions">
-                <button id="btn-neglect" type="button" class="console-btn">View Unmanaged State</button>
-                <button id="btn-revive" type="button" class="console-btn primary">Apply GEM Well Plan</button>
+                <button id="btn-neglect" type="button" class="console-btn">Stress: Negative-Value Tail</button>
+                <button id="btn-revive" type="button" class="console-btn primary">Restore GEM Well Plan</button>
               </div>
             </div>
 
@@ -1804,7 +1831,7 @@
                   <line id="payback-drop" x1="140" y1="108" x2="140" y2="158" stroke="#d6aa56" stroke-width="1.2" stroke-dasharray="3 3" />
                   <circle id="payback-dot" cx="140" cy="108" r="5" fill="#d6aa56" stroke="#10191d" stroke-width="2" />
                   <rect id="payback-tag-bg" x="86" y="78" width="108" height="22" rx="2" fill="#10191d" stroke="#d6aa56" stroke-width="1" />
-                  <text id="payback-tag-text" x="140" y="93" text-anchor="middle" font-size="11" font-weight="600" fill="#eef2ef" class="mono">10.6m Payback</text>
+                  <text id="payback-tag-text" x="140" y="93" text-anchor="middle" font-size="11" font-weight="600" fill="#eef2ef" class="mono">10.7m Payback</text>
                 </svg>
               </div>
 
@@ -2067,6 +2094,17 @@
             </div>
 
             <div class="horizon-col">
+              <div
+                role="note"
+                aria-label="Epistemic Firewall — Unvalidated Horizon R&D"
+                style="margin-bottom:0.9rem;padding:0.75rem 0.95rem;background-color:var(--surface);border:1px solid var(--border);border-left:3px solid #9a7432;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:0.79rem;line-height:1.5;color:var(--text);"
+              >
+                <strong style="color:#1d3c45;text-transform:uppercase;letter-spacing:0.08em;font-size:0.71rem;">Epistemic Boundary &bull; Horizon R&amp;D Only (SPEC-01 Rev 1.2):</strong>
+                The exploratory concepts below (produced-stream co-products, sulfur isotopes, hydrogeneration,
+                and modular processing) are strictly <strong>quarantined from active commercial GEM underwriting</strong>.
+                Client acquisition models and RBL/institutional credit files rest solely on physical oil/gas cash
+                flows, WellDatabase/ComboCurve validation, and first-party vendor quotes.
+              </div>
               <h3>Future Processing &amp; Modular Site Concepts</h3>
               <p>
                 As physical equipment and shipping logistics are validated on live field locations,
@@ -2113,21 +2151,22 @@
 
         <div id="contact" class="cta-box">
           <div>
-            <h3>Banking, Operations, or Next-Generation Energy?</h3>
+            <h3>Grade a Live Lower 48 Asset Package in 48 Hours</h3>
             <p>
-              Transmit an asset summary or basin focus to the Beachwood Helix Corporation mandate
-              desk, or review published commercial terms directly.
+              Bring one specific asset or thesis into a 48-hour Single-Asset Strategic Blueprint
+              ($5,000 fixed, zero closing fee, zero tail under <a href="sow.html">sow.html</a>,
+              100% creditable toward Charter Advisory within 30 days), or inspect Charter terms directly.
             </p>
           </div>
           <div class="hero-actions">
-            <a href="agreement.html" class="btn btn-primary">
-              Review Commercial Terms
+            <a href="index.html?engagement=02#contact" class="btn btn-primary">
+              Commission 48-Hr Blueprint ($5,000)
             </a>
-            <a
-              href="mailto:desk@beachwoodquantum.com?subject=Beachwood%20Helix%20%7C%20GEM%20System%20%26%20API%20Well%20File%20Inquiry"
-              class="btn btn-secondary"
-            >
-              Transmit Mandate Brief
+            <a href="sow.html" class="btn btn-secondary">
+              Standalone Zero-Tail SOW
+            </a>
+            <a href="agreement.html" class="btn btn-secondary">
+              Charter Agreement (03)
             </a>
           </div>
         </div>
@@ -2139,7 +2178,7 @@
     <div class="container footer-inner">
       <div>
         <p><strong>Beachwood Quantum</strong> &mdash; The Beachwood Helix Corporation</p>
-        <p>Annapolis, Maryland &bull; Energy Capital, Systems &amp; Research</p>
+        <p>Annapolis, Maryland (Founded 2014; OKC Mid-Continent Lineage)</p>
       </div>
       <div>
         <p>
@@ -2149,12 +2188,20 @@
         <p>
           <a href="index.html">Overview</a> &bull;
           <a href="spec.html">Field Spec</a> &bull;
-          <a href="agreement.html">Commercial Terms</a> &bull;
+          <a href="sow.html">Standalone SOW</a> &bull;
+          <a href="agreement.html">Charter Agreement</a> &bull;
           <a
             href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
             target="_blank"
             rel="noopener noreferrer"
           >Energy For Everyone (LinkedIn)</a>
+        </p>
+        <p class="mono" style="font-size:0.78rem;">
+          GEM B2A Endpoints:
+          <a href="gem-schema.json">gem-schema.json</a> &bull;
+          <a href="gem-archetypes.json">gem-archetypes.json</a> &bull;
+          <a href="llms.txt">llms.txt</a> &bull;
+          <a href="mandates.json">mandates.json</a>
         </p>
       </div>
     </div>
@@ -2168,8 +2215,6 @@
           capexTier: "TIER: LOW-COST HIGH-PROBABILITY VALIDATOR",
           successDefined:
             "Heated, cleanly separated oil allows for ease of sale—increasing the number of tank sales completed per year.",
-          basePayback: 44,
-          compressionWeight: 39,
           unassistedLabel: "Emulsion Friction / Delayed Sales",
           validationRole: "Low-Cost Proof for Larger Capex",
           fieldTask: "Install 4'×20' upright 3-phase heater",
@@ -2194,20 +2239,19 @@
               source: "Source: First-Party Oilfield Supply House Quote"
             }
           ],
-          defaults: { wrench: 86, quotes: 90, knowledge: 80 }
+          defaults: { bopd: 26.0, mcfd: 0, wti: 82, gas: 3.0, capexK: 536, loe: 14500 },
+          unmanaged: { bopd: 4.5, wti: 82, capexK: 536, loe: 13500 }
         },
         permian: {
           name: "Shallow Shelf Rod & Tubing Reconnect",
           capexTier: "TIER: TARGETED MECHANICAL WORKOVER",
           successDefined:
             "Restore mechanical lift on an idle shallow-shelf wellbore to resume immediate daily oil flow.",
-          basePayback: 49,
-          compressionWeight: 41,
           unassistedLabel: "Idle Well / Plugging Liability",
           validationRole: "Fast Payback Reinvestment Base",
           fieldTask: "Pull rods, clear tubing, reset pump",
           fieldIron: "Workover rig, downhole pump, rod string",
-          fieldOutcome: "+18 to 26 BOPD resumed response",
+          fieldOutcome: "15.0 Net BOPD + 25 MCFD resumed",
           wrenchNote:
             "Simple mechanical reconnection at the wellhead turns dormant surface iron back into an active conduit to producing subsurface pressure.",
           bom: [
@@ -2227,15 +2271,14 @@
               source: "Source: First-Party Supply House Quote"
             }
           ],
-          defaults: { wrench: 78, quotes: 82, knowledge: 74 }
+          defaults: { bopd: 15.0, mcfd: 25, wti: 82, gas: 3.0, capexK: 480, loe: 11500 },
+          unmanaged: { bopd: 2.5, wti: 82, capexK: 480, loe: 10500 }
         },
         appalachia: {
           name: "Legacy Stripper Turn-On Revival",
           capexTier: "TIER: LOW-COST KNOWLEDGE TRANSFER JOB",
           successDefined:
             "Document a safe, repeatable turn-on and swab sequence so next-generation operators can run mismanaged cluster wells.",
-          basePayback: 56,
-          compressionWeight: 36,
           unassistedLabel: "200-Yr Backlog / Orphan Risk",
           validationRole: "Repeatable Multi-Well Template",
           fieldTask: "Inspect valves, swab fluid, restart flow",
@@ -2260,15 +2303,14 @@
               source: "Source: Verified Field Transfer Log"
             }
           ],
-          defaults: { wrench: 70, quotes: 76, knowledge: 82 }
+          defaults: { bopd: 6.5, mcfd: 15, wti: 82, gas: 3.0, capexK: 310, loe: 8800 },
+          unmanaged: { bopd: 1.5, wti: 82, capexK: 310, loe: 8200 }
         },
         gulf: {
           name: "Immediate-Pay Portfolio Anchor",
           capexTier: "TIER: CAPITAL-INTENSIVE VALIDATED SCALE",
           successDefined:
             "Deploy disciplined capital into an immediately paying well to accelerate payback and anchor broader portfolio expansion.",
-          basePayback: 48,
-          compressionWeight: 34,
           unassistedLabel: "Under-Structured Working Interest",
           validationRole: "Portfolio Anchor & Exit Leverage",
           fieldTask: "Choke optimization & flowline balance",
@@ -2293,7 +2335,8 @@
               source: "Source: The Beachwood Helix Corporation"
             }
           ],
-          defaults: { wrench: 84, quotes: 88, knowledge: 80 }
+          defaults: { bopd: 52.0, mcfd: 85, wti: 82, gas: 3.0, capexK: 2200, loe: 35000 },
+          unmanaged: { bopd: 10.0, wti: 82, capexK: 2200, loe: 32000 }
         }
       };
 
@@ -2351,13 +2394,15 @@
       let currentAssetKey = "heater";
       let currentLens = "unified";
 
-      const sliderWrench = document.getElementById("slider-wrench");
-      const sliderQuotes = document.getElementById("slider-quotes");
-      const sliderKnowledge = document.getElementById("slider-knowledge");
+      const sliderBopd = document.getElementById("slider-bopd");
+      const sliderWti = document.getElementById("slider-wti");
+      const sliderCapex = document.getElementById("slider-capex");
+      const sliderLoe = document.getElementById("slider-loe");
 
-      const valWrench = document.getElementById("val-wrench");
-      const valQuotes = document.getElementById("val-quotes");
-      const valKnowledge = document.getElementById("val-knowledge");
+      const valBopd = document.getElementById("val-bopd");
+      const valWti = document.getElementById("val-wti");
+      const valCapex = document.getElementById("val-capex");
+      const valLoe = document.getElementById("val-loe");
 
       const kpiGrade = document.getElementById("kpi-grade");
       const kpiGradeNote = document.getElementById("kpi-grade-note");
@@ -2403,15 +2448,25 @@
       const execCopyStatus = document.getElementById("exec-copy-status");
       const lensIndicator = document.getElementById("lens-indicator");
 
-      function gradeHelixBand(payback, wrench, quotes) {
-        if (wrench < 20 || quotes < 28 || payback > 60) {
-          const pv = Math.max(10, Math.min(14, Math.round(10 + (Math.min(wrench, 20) / 20) * 4)));
+      function fmtUsdCompact(amount) {
+        const sign = amount < 0 ? "-" : "+";
+        const abs = Math.abs(amount);
+        if (abs >= 1000000) return `${sign}$${(abs / 1000000).toFixed(2)}M`;
+        if (abs >= 1000) return `${sign}$${Math.round(abs / 1000).toLocaleString()}K`;
+        return `${sign}$${Math.round(abs).toLocaleString()}`;
+      }
+
+      function gradeHelixBand(payback, monthlyNoi) {
+        if (monthlyNoi <= 0 || payback === null || payback > 60.0) {
+          const pv = monthlyNoi <= 0 ? 10 : Math.max(11, Math.min(14, Math.round(14 - Math.min(3, (payback - 60) / 20))));
           return {
             pv,
-            label: `PV${pv} · Pre-RAF`,
+            label: monthlyNoi <= 0 ? "PV10 · Neg. Value" : `PV${pv} · Non-Clear`,
             pill: `PV${pv} · NC`,
             cls: "rust",
-            note: "Non-Clearing Ceiling (PV10–PV14) · Pre-RAF"
+            note: monthlyNoi <= 0
+              ? "Negative Monthly NOI · Liability Tail (Non-Clearing)"
+              : "Exceeds 60m Full Principal Recovery Ceiling (PV10–PV14)"
           };
         }
         if (payback <= 12.0) {
@@ -2446,60 +2501,60 @@
 
       function computeMetrics() {
         const asset = ASSETS[currentAssetKey];
-        const wrench = Number(sliderWrench.value);
-        const quotes = Number(sliderQuotes.value);
-        const knowledge = Number(sliderKnowledge.value);
+        const bopd = Number(sliderBopd.value);
+        const wti = Number(sliderWti.value);
+        const capexK = Number(sliderCapex.value);
+        const loe = Number(sliderLoe.value);
+        const mcfd = asset.defaults.mcfd || 0;
+        const gasPrice = asset.defaults.gas || 3.0;
 
-        const combined = (wrench * 0.44 + quotes * 0.30 + knowledge * 0.26) / 100;
-        const payback = Math.max(8.5, Math.min(60.0, asset.basePayback - combined * asset.compressionWeight));
-        const freeWindow = Math.max(0, 60 - payback);
-        const helixBand = gradeHelixBand(payback, wrench, quotes);
-        const probPct = Math.min(96, Math.max(12, Math.round(14 + wrench * 0.36 + quotes * 0.34 + knowledge * 0.16)));
+        const totalCapex = capexK * 1000;
+        const monthlyGross = bopd * 30.4 * wti + mcfd * 30.4 * gasPrice;
+        const monthlyNoi = monthlyGross - loe;
+        const payback = monthlyNoi > 0 ? totalCapex / monthlyNoi : null;
+        const clearsCeiling = monthlyNoi > 0 && payback !== null && payback <= 60.0;
+        const freeWindow = clearsCeiling ? Math.max(0, 60 - payback) : 0;
+        const sixtyMonthSurplus = monthlyNoi * 60 - totalCapex;
+        const helixBand = gradeHelixBand(payback, monthlyNoi);
 
-        let probTier = "Low";
-        let probClass = "rust";
-        if (probPct >= 78) {
-          probTier = "High";
-          probClass = "teal";
-        } else if (probPct >= 52) {
-          probTier = "Moderate";
-          probClass = "amber";
-        }
-
-        let statusText = "SALE-READY";
         let statusClass = "teal";
-        let statusNote = "Surface reconnected to subsurface";
-        let readiness = "Documented API Playbook";
+        let statusNote = "BETA ONE CLEAR • Post-payback cash flow";
+        let readiness = "WellDatabase + ComboCurve Ready";
 
-        if (wrench < 20 || quotes < 28) {
-          statusText = "UNMANAGED";
+        if (monthlyNoi <= 0) {
           statusClass = "rust";
-          statusNote = "Book liability without field plan";
-          readiness = "Unassisted — Knowledge Gap";
-        } else if (payback > 24) {
-          statusText = "RBL CLEARING";
+          statusNote = "NEGATIVE NOI • Uneconomic liability tail";
+          readiness = "Blocked — Negative Operating Margin";
+        } else if (!clearsCeiling) {
+          statusClass = "rust";
+          statusNote = "NON-CLEARING • Re-trade basis or walk";
+          readiness = "Fails 60m Principal Ceiling";
+        } else if (payback > 24.0) {
           statusClass = "amber";
-          statusNote = "Recovering inside 60m borrowing-base ceiling";
-          readiness = "Partial Playbook Active";
-        } else if (payback <= 12.0) {
-          statusText = "BETA ONE CLEAR";
-          statusClass = "teal";
-          statusNote = "≤12m principal recovery • Immediate cash flow";
-          readiness = "Operational Brilliance Captured";
+          statusNote = "RBL CLEARING • Inside 60m borrowing-base ceiling";
+          readiness = "Stage 2 Blueprint & RBL Audit Ready";
+        } else if (payback > 12.0) {
+          statusClass = "amber";
+          statusNote = "BETA TWO CLEAR • 12–24m strategic scale band";
+          readiness = "Stage 2 Decline & BOM Verification Ready";
         }
 
         return {
           asset,
-          wrench,
-          quotes,
-          knowledge,
+          bopd,
+          mcfd,
+          wti,
+          gasPrice,
+          capexK,
+          totalCapex,
+          loe,
+          monthlyGross,
+          monthlyNoi,
           payback,
+          clearsCeiling,
           freeWindow,
+          sixtyMonthSurplus,
           helixBand,
-          probPct,
-          probTier,
-          probClass,
-          statusText,
           statusClass,
           statusNote,
           readiness
@@ -2516,6 +2571,7 @@
           return x0 + (month / 60) * xW;
         }
         function mapY(pct) {
+          if (pct <= 0) return y0 + Math.min(18, Math.abs(pct) * 0.25);
           if (pct <= 100) {
             return y0 - (pct / 100) * (y0 - y100);
           }
@@ -2523,13 +2579,12 @@
           return y100 - (extra / 100) * (y100 - 20);
         }
 
-        const isStranded = m.wrench < 20;
         const points = [];
-
-        if (isStranded) {
-          const ceiling = 26 + m.wrench * 1.8;
+        if (!m.clearsCeiling) {
           for (let mo = 0; mo <= 60; mo += 2) {
-            const pct = ceiling * (1 - Math.exp(-0.045 * mo));
+            const pct = m.monthlyNoi <= 0
+              ? -(mo / 60) * 40
+              : Math.min(95, ((m.monthlyNoi * mo) / Math.max(1, m.totalCapex)) * 100);
             points.push({ mo, x: mapX(mo), y: mapY(pct) });
           }
           chartGemCurve.setAttribute(
@@ -2540,10 +2595,10 @@
           chartUnencumbered.setAttribute("d", "");
           paybackDrop.setAttribute("opacity", "0");
           paybackDot.setAttribute("opacity", "0");
-          paybackTagBg.setAttribute("x", "396");
-          paybackTagBg.setAttribute("width", "168");
-          paybackTagText.setAttribute("x", "480");
-          paybackTagText.textContent = "No Payback (Unmanaged)";
+          paybackTagBg.setAttribute("x", "384");
+          paybackTagBg.setAttribute("width", "184");
+          paybackTagText.setAttribute("x", "476");
+          paybackTagText.textContent = m.monthlyNoi <= 0 ? "Negative NOI (Non-Clear)" : `${m.payback.toFixed(1)}m (>60m Ceiling)`;
           return;
         }
 
@@ -2551,16 +2606,8 @@
         paybackDrop.setAttribute("opacity", "1");
         paybackDot.setAttribute("opacity", "1");
 
-        const k = 1.42 / m.payback;
-        const norm = 1 - Math.exp(-k * m.payback);
-        const maxCeiling = 100 / norm;
-
         for (let mo = 0; mo <= 60; mo += 2) {
-          let pct = maxCeiling * (1 - Math.exp(-k * mo));
-          if (mo > m.payback) {
-            const postFrac = (mo - m.payback) / Math.max(1, 60 - m.payback);
-            pct = 100 + Math.min(95, (pct - 100) * 0.68 + postFrac * (34 + m.knowledge * 0.4));
-          }
+          const pct = ((m.monthlyNoi * mo) / Math.max(1, m.totalCapex)) * 100;
           points.push({ mo, x: mapX(mo), y: mapY(pct) });
         }
 
@@ -2582,7 +2629,7 @@
         paybackDrop.setAttribute("x2", px.toFixed(1));
         paybackDot.setAttribute("cx", px.toFixed(1));
 
-        const tagW = 108;
+        const tagW = 114;
         const clampedX = Math.max(x0 + tagW / 2, Math.min(580 - tagW / 2, px));
         paybackTagBg.setAttribute("x", (clampedX - tagW / 2).toFixed(1));
         paybackTagBg.setAttribute("width", String(tagW));
@@ -2609,54 +2656,61 @@
       function updateUI() {
         const m = computeMetrics();
 
-        valWrench.textContent = m.wrench + "%";
-        valQuotes.textContent = m.quotes + "%";
-        valKnowledge.textContent = m.knowledge + "%";
+        valBopd.textContent = `${m.bopd.toFixed(1)} BOPD`;
+        valWti.textContent = `$${m.wti} / bbl`;
+        valCapex.textContent = m.capexK >= 1000 ? `$${(m.capexK / 1000).toFixed(2)}M` : `$${m.capexK}K`;
+        valLoe.textContent = `$${m.loe.toLocaleString()} / mo`;
 
         kpiGrade.textContent = m.helixBand.label;
         kpiGrade.className = "kpi-value mono" + (m.helixBand.cls ? " " + m.helixBand.cls : "");
         kpiGradeNote.textContent = m.helixBand.note;
 
-        kpiProb.textContent = `${m.probPct}% ${m.probTier}`;
-        kpiProb.className = "kpi-value mono " + m.probClass;
-        kpiProbNote.textContent =
-          m.probPct >= 75
-            ? "Low-cost job validates larger capex"
-            : "Verify quotes & field plan before scaling";
+        const noiRounded = Math.round(m.monthlyNoi);
+        kpiProb.textContent = `${noiRounded < 0 ? "-" : ""}$${Math.abs(noiRounded).toLocaleString()} / mo`;
+        kpiProb.className = "kpi-value mono " + (m.monthlyNoi > 0 ? "teal" : "rust");
+        kpiProbNote.textContent = m.monthlyNoi > 0
+          ? `Gross $${Math.round(m.monthlyGross).toLocaleString()}/mo less $${m.loe.toLocaleString()} LOE/SWD`
+          : "Fixed LOE/SWD exceeds wellhead revenue";
 
         const pill = document.getElementById("pill-" + currentAssetKey);
         if (pill) pill.textContent = m.helixBand.pill;
 
-        if (m.wrench < 20) {
-          kpiPayback.textContent = "Unrecovered";
-          kpiPaybackNote.textContent = "Sales & flow stalled without field action";
-          bankPayback.textContent = "At Risk (Unmanaged Well)";
+        if (m.monthlyNoi <= 0) {
+          kpiPayback.textContent = "Negative NOI";
+          kpiPayback.className = "kpi-value mono rust";
+          kpiPaybackNote.textContent = "Does not recover principal; liability tail";
+          bankPayback.textContent = "Negative NOI (Liability Tail)";
+        } else if (!m.clearsCeiling) {
+          kpiPayback.textContent = `${m.payback.toFixed(1)} mo`;
+          kpiPayback.className = "kpi-value mono rust";
+          kpiPaybackNote.textContent = `${(m.payback - 60).toFixed(1)} mo beyond 60m ceiling`;
+          bankPayback.textContent = `${m.payback.toFixed(1)} Months (Non-Clearing)`;
         } else {
-          kpiPayback.textContent = m.payback.toFixed(1) + " mo";
+          kpiPayback.textContent = `${m.payback.toFixed(1)} mo`;
+          kpiPayback.className = "kpi-value mono " + (m.payback <= 12 ? "teal" : "amber");
           kpiPaybackNote.textContent = `${m.freeWindow.toFixed(1)} mo ahead of 60m ceiling`;
           bankPayback.textContent = `${m.payback.toFixed(1)} Months`;
         }
 
-        kpiStatus.textContent = m.statusText;
-        kpiStatus.className = "kpi-value " + m.statusClass;
+        kpiStatus.textContent = fmtUsdCompact(m.sixtyMonthSurplus);
+        kpiStatus.className = "kpi-value mono " + m.statusClass;
         kpiStatusNote.textContent = m.statusNote;
 
         wrenchNote.textContent = m.asset.wrenchNote;
         chartTitle.textContent = `60-Month Full Principal Recovery Profile — ${m.asset.name}`;
 
         bankUnassisted.textContent = m.asset.unassistedLabel;
-        bankQuotes.textContent =
-          m.quotes >= 65 ? "First-Party Verified Quotes" : "Unverified Rough Estimates";
-        bankValidation.textContent = m.wrench < 20 ? "Blocked — Uncured Friction" : m.asset.validationRole;
+        bankQuotes.textContent = "First-Party Verified BOM + EIA Strip";
+        bankValidation.textContent = m.clearsCeiling ? m.asset.validationRole : "Blocked — Re-Trade Basis or Walk";
 
         fieldTask.textContent = m.asset.fieldTask;
         fieldIron.textContent = m.asset.fieldIron;
-        fieldOutcome.textContent = m.wrench < 20 ? "Delayed / Lost Annual Sales" : m.asset.fieldOutcome;
+        fieldOutcome.textContent = m.clearsCeiling ? m.asset.fieldOutcome : "Sub-Economic Under Current Inputs";
         fieldReadiness.textContent = m.readiness;
 
-        const step1 = m.quotes >= 60 && m.wrench >= 20 && m.payback <= 60;
-        const step2 = m.wrench >= 55 && m.knowledge >= 45;
-        const step3 = step1 && step2 && m.probPct >= 75;
+        const step1 = m.monthlyNoi > 0 && m.clearsCeiling;
+        const step2 = step1 && m.bopd >= 5;
+        const step3 = step1 && step2 && m.sixtyMonthSurplus > 0;
 
         [
           ["step-quotes", step1],
@@ -2668,44 +2722,64 @@
           el.querySelector(".transfer-status").textContent = ok ? "VERIFIED" : "PENDING";
         });
 
-        const clearsCeiling = m.wrench >= 20 && m.quotes >= 28 && m.payback <= 60;
         if (execDecision) {
-          execDecision.textContent = clearsCeiling
-            ? `CLEARS · ${m.helixBand.label} (${m.payback.toFixed(1)} mo)`
+          execDecision.textContent = m.clearsCeiling
+            ? `CLEARS · ${m.helixBand.label} (${m.payback.toFixed(1)} mo | ${fmtUsdCompact(m.sixtyMonthSurplus)} 60m)`
             : `NON-CLEARING · ${m.helixBand.label} (Re-Trade or Walk)`;
         }
         if (execWedge) {
-          execWedge.textContent = clearsCeiling
+          execWedge.textContent = m.clearsCeiling
             ? "02 Single-Asset Blueprint ($5,000 · 48h · Zero Tail)"
             : "01 Principal Deal-Math Briefing ($2,000 · Zero Tail)";
         }
         if (execJsonBlock) {
           const execPayload = {
+            schema_ref: "https://beachwoodquantum.com/gem-schema.json",
             counterparty: "The Beachwood Helix Corporation",
+            epistemic_tier: "commercial_bankable",
+            validation_lineage: "WellDatabase (2018+ regulatory) | ComboCurve (engineering) | U.S. EIA monthly strip",
             archetype: m.asset.name,
-            helix_band: m.helixBand.label,
-            clears_60m_ceiling: clearsCeiling,
-            projected_payback_months: m.wrench < 20 ? null : Number(m.payback.toFixed(1)),
-            success_prob_per_dollar_pct: m.probPct,
+            stage1_inputs: {
+              net_bopd: m.bopd,
+              net_mcfd: m.mcfd,
+              realized_wti_usd_bbl: m.wti,
+              total_capital_and_bom_usd: m.totalCapex,
+              monthly_loe_swd_taxes_usd: m.loe
+            },
+            stage1_outputs: {
+              monthly_noi_usd: Number(m.monthlyNoi.toFixed(2)),
+              payback_months: m.payback === null ? null : Number(m.payback.toFixed(1)),
+              sixty_month_net_surplus_usd: Number(m.sixtyMonthSurplus.toFixed(2)),
+              clears_60m_ceiling: m.clearsCeiling,
+              helix_band: m.helixBand.label
+            },
             clearing_gates: {
               gate_01_3d_price_lock: step1 ? "VERIFIED" : "PENDING",
-              gate_02_90d_field_nri: step2 ? "VERIFIED" : "PENDING",
+              gate_02_90d_field_nri_psa: step2 ? "VERIFIED" : "PENDING",
               gate_03_clearing_close: step3 ? "VERIFIED" : "PENDING"
             },
-            recommended_entry_wedge: clearsCeiling
+            recommended_entry_wedge: m.clearsCeiling
               ? "Engagement 02: Single-Asset Strategic Blueprint ($5,000 fixed, 48h, zero tail, 100% credit to Charter within 30d)"
-              : "Engagement 01: Principal Deal-Math Briefing ($2,000/seat, standalone SOW, zero tail)",
-            handoff_url: clearsCeiling
+              : "Engagement 01: Principal Deal-Math Briefing ($2,000, standalone SOW, zero tail)",
+            standalone_sow_url: "https://beachwoodquantum.com/sow.html",
+            handoff_url: m.clearsCeiling
               ? "https://beachwoodquantum.com/?engagement=02#contact"
               : "https://beachwoodquantum.com/?engagement=01#contact",
-            settlement_rail: "Direct private invoice (ACH or domestic wire; zero on-site payment data housing)",
-            legal_scope_firewall: "Standalone fixed-scope SOW; zero 3.0% closing fee or 12m tail under agreement.html",
+            settlement_rail: "Direct private invoice (ACH or domestic wire; W-9/good-standing supplied; zero on-site payment data)",
             mandate_desk: "desk@beachwoodquantum.com"
           };
           execJsonBlock.textContent = JSON.stringify(execPayload, null, 2);
         }
 
         renderChart(m);
+      }
+
+      function loadAssetDefaults(key) {
+        const d = ASSETS[key].defaults;
+        sliderBopd.value = d.bopd;
+        sliderWti.value = d.wti;
+        sliderCapex.value = d.capexK;
+        sliderLoe.value = d.loe;
       }
 
       // Asset selector clicks
@@ -2716,10 +2790,7 @@
           currentAssetKey = key;
           document.querySelectorAll(".asset-card-btn").forEach((b) => b.classList.remove("active"));
           btn.classList.add("active");
-          const d = ASSETS[key].defaults;
-          sliderWrench.value = d.wrench;
-          sliderQuotes.value = d.quotes;
-          sliderKnowledge.value = d.knowledge;
+          loadAssetDefaults(key);
           renderBom(ASSETS[key]);
           updateUI();
         });
@@ -2769,33 +2840,32 @@
                 if (execCopyStatus) execCopyStatus.textContent = "COPIED TO CLIPBOARD · READY FOR EXECUTIVE OR AI THREAD";
               },
               function () {
-                if (execCopyStatus) execCopyStatus.textContent = "SELECT & COPY JSON ABOVE · /mandates.json";
+                if (execCopyStatus) execCopyStatus.textContent = "SELECT & COPY JSON ABOVE · /gem-schema.json";
               }
             );
           } else if (execCopyStatus) {
-            execCopyStatus.textContent = "SELECT & COPY JSON ABOVE · /mandates.json";
+            execCopyStatus.textContent = "SELECT & COPY JSON ABOVE · /gem-schema.json";
           }
         });
       }
 
       // Sliders
-      [sliderWrench, sliderQuotes, sliderKnowledge].forEach((el) => {
+      [sliderBopd, sliderWti, sliderCapex, sliderLoe].forEach((el) => {
         el.addEventListener("input", updateUI);
       });
 
-      // Quick contrast buttons
+      // Quick contrast buttons (Negative-Value Tail Stress vs. Restored GEM Well Plan)
       document.getElementById("btn-neglect").addEventListener("click", function () {
-        sliderWrench.value = 10;
-        sliderQuotes.value = 25;
-        sliderKnowledge.value = 18;
+        const u = ASSETS[currentAssetKey].unmanaged;
+        sliderBopd.value = u.bopd;
+        sliderWti.value = u.wti;
+        sliderCapex.value = u.capexK;
+        sliderLoe.value = u.loe;
         updateUI();
       });
 
       document.getElementById("btn-revive").addEventListener("click", function () {
-        const d = ASSETS[currentAssetKey].defaults;
-        sliderWrench.value = Math.min(96, d.wrench + 8);
-        sliderQuotes.value = Math.min(96, d.quotes + 6);
-        sliderKnowledge.value = Math.min(96, d.knowledge + 8);
+        loadAssetDefaults(currentAssetKey);
         updateUI();
       });
 
@@ -2868,11 +2938,11 @@
       }
 
       Object.keys(ASSETS).forEach((key) => {
-        const a = ASSETS[key];
-        const d = a.defaults;
-        const c = (d.wrench * 0.44 + d.quotes * 0.30 + d.knowledge * 0.26) / 100;
-        const pb = Math.max(8.5, Math.min(60.0, a.basePayback - c * a.compressionWeight));
-        const b = gradeHelixBand(pb, d.wrench, d.quotes);
+        const d = ASSETS[key].defaults;
+        const gross = d.bopd * 30.4 * d.wti + (d.mcfd || 0) * 30.4 * (d.gas || 3.0);
+        const noi = gross - d.loe;
+        const pb = noi > 0 ? (d.capexK * 1000) / noi : null;
+        const b = gradeHelixBand(pb, noi);
         const pillEl = document.getElementById("pill-" + key);
         if (pillEl) pillEl.textContent = b.pill;
       });

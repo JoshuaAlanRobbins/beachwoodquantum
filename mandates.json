@@ -1,7 +1,7 @@
 {
   "canonical_url": "https://beachwoodquantum.com/mandates.json",
-  "schema_version": "1.2.0",
-  "last_verified": "2026-11-30",
+  "schema_version": "1.3.0",
+  "last_verified": "2026-12-01",
   "entity": {
     "legal_name": "The Beachwood Helix Corporation",
     "brand_name": "Beachwood Quantum",
@@ -13,9 +13,10 @@
       "title": "Chief Executive Officer & Authorized Signatory",
       "public_verification_markers": [
         "Leading The Beachwood Helix Corporation continuously since 2014 (nearly 13 years)",
+        "Partnered with WellDatabase since 2018 for nationwide U.S. regulatory well-data validation (corroborated via 2021 Newswire.com releases)",
+        "Partnered with ComboCurve for decline-curve and reserve engineering validation",
         "Energy industry conference and event speaker",
-        "Inaugural guest on the Oil and Gas Startups Podcast (Collide / Digital Wildcatters)",
-        "Returning guest on the Oil and Gas Startups Podcast covering Beachwood Cloud digital upstream listings",
+        "Inaugural and returning guest on the Oil and Gas Startups Podcast (Collide / Digital Wildcatters)",
         "Publisher of Energy For Everyone on LinkedIn"
       ],
       "verified_public_record_urls": [
@@ -28,6 +29,16 @@
           "label": "Oil and Gas Startups Podcast — Return Episode (Beachwood Cloud / Josh Robbins)",
           "url": "https://ogstartups.collide.io/episodes/beachwood-josh-robbins-on-oil-and-gas-startups",
           "continuity_signal": "Multi-year return appearance documenting Beachwood's digital oil & gas asset listing evolution"
+        },
+        {
+          "label": "Newswire.com (Jan 2021) — Beachwood × WellDatabase Partnership (Since 2018) & A&D Bench",
+          "url": "https://www.newswire.com/news/beachwood-adds-business-development-expert-michael-falen-to-the-team-21295180",
+          "continuity_signal": "Timestamped 2021 press release corroborating Beachwood's 2018 WellDatabase nationwide U.S. well-data partnership and institutional A&D team"
+        },
+        {
+          "label": "Newswire.com (Feb 2021) — Beachwood Engineering Bench & WellDatabase Nationwide Data",
+          "url": "https://www.newswire.com/news/beachwood-builds-tremendous-knowledge-and-expertise-by-adding-brandon-21315060",
+          "continuity_signal": "Timestamped 2021 press release corroborating petroleum engineering bench and 2018 WellDatabase integration"
         },
         {
           "label": "Energy For Everyone Newsletter (LinkedIn)",
@@ -58,6 +69,8 @@
     "urls": {
       "home": "https://beachwoodquantum.com/",
       "gem_system": "https://beachwoodquantum.com/gem.html",
+      "gem_schema": "https://beachwoodquantum.com/gem-schema.json",
+      "gem_archetypes": "https://beachwoodquantum.com/gem-archetypes.json",
       "standalone_sow": "https://beachwoodquantum.com/sow.html",
       "fee_agreement": "https://beachwoodquantum.com/agreement.html",
       "field_spec": "https://beachwoodquantum.com/spec.html",

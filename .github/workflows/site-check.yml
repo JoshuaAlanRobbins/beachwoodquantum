@@ -127,3 +127,130 @@ jobs:
 
           print(f"SITE INTEGRITY CHECK PASSED ({len(html_files)} pages verified)")
           EOF
+
+      - name: Audit B2A Machine Endpoints, JSON-LD Fragments, Parity & Privacy
+        run: |
+          python3 - <<'EOF'
+          import json, os, pathlib, re, xml.etree.ElementTree as ET
+
+          errors = []
+
+          # 1. Required B2A & GitHub Pages dot-folder files
+          required_files = [
+              ".nojekyll",
+              "llms.txt",
+              "llms-full.txt",
+              "mandates.json",
+              ".well-known/agent-card.json",
+              ".well-known/security.txt",
+              "robots.txt",
+              "sitemap.xml",
+          ]
+          for rf in required_files:
+              if not os.path.exists(rf):
+                  errors.append(f"Missing required B2A file: {rf}")
+
+          # 2. Validate JSON & XML syntax
+          mandates = None
+          agent_card = None
+          try:
+              mandates = json.load(open("mandates.json", encoding="utf-8"))
+          except Exception as exc:
+              errors.append(f"mandates.json invalid JSON: {exc}")
+          try:
+              agent_card = json.load(open(".well-known/agent-card.json", encoding="utf-8"))
+          except Exception as exc:
+              errors.append(f".well-known/agent-card.json invalid JSON: {exc}")
+          try:
+              ET.parse("sitemap.xml")
+          except Exception as exc:
+              errors.append(f"sitemap.xml invalid XML: {exc}")
+
+          # 3. Load HTML DOM IDs and enforce JSON-LD + alternate discovery links on all core pages
+          core_pages = ["index.html", "gem.html", "agreement.html", "spec.html"]
+          dom_ids = {}
+          html_bodies = {}
+          for page in core_pages:
+              body = open(page, encoding="utf-8").read()
+              html_bodies[page] = body
+              dom_ids["/" if page == "index.html" else "/" + page] = set(re.findall(r'\bid="([^"]+)"', body))
+              lds = re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S)
+              if not lds:
+                  errors.append(f"{page}: missing application/ld+json block")
+              alts = re.findall(r'rel="alternate"[^>]+href="([^"]+)"', body)
+              if not any("llms.txt" in a for a in alts):
+                  errors.append(f"{page}: missing alternate link to llms.txt")
+              if not any("mandates.json" in a for a in alts):
+                  errors.append(f"{page}: missing alternate link to mandates.json")
+
+          # 4. Validate every internal #fragment URL across JSON-LD, mandates.json, agent-card.json, llms*.txt
+          jsonld_blob = "\n".join(
+              b for page in core_pages for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html_bodies[page], re.S)
+          )
+          url_sources = [
+              ("HTML JSON-LD", jsonld_blob),
+              ("mandates.json", open("mandates.json", encoding="utf-8").read()),
+              (".well-known/agent-card.json", open(".well-known/agent-card.json", encoding="utf-8").read()),
+              ("llms.txt", open("llms.txt", encoding="utf-8").read()),
+              ("llms-full.txt", open("llms-full.txt", encoding="utf-8").read()),
+          ]
+          iri_allowlist = {"organization", "signatory", "offer-catalog"}
+          for src_name, blob in url_sources:
+              for u in sorted(set(re.findall(r'https://beachwoodquantum\.com[^\s"\'\)\]>`,]+', blob))):
+                  if "#" not in u:
+                      continue
+                  path_part, frag = u.split("#", 1)
+                  if frag in iri_allowlist:
+                      continue
+                  norm_path = path_part.replace("https://beachwoodquantum.com", "").split("?")[0] or "/"
+                  if norm_path in dom_ids and frag not in dom_ids[norm_path]:
+                      errors.append(f"{src_name}: broken fragment anchor {u} (#{frag} missing in {norm_path})")
+
+          # 5. Enforce Scope Firewall, Price Parity, Wire-Only Settlement & Governance Invariants
+          if mandates:
+              if mandates.get("$schema") == "https://beachwoodquantum.com/mandates.json":
+                  errors.append("mandates.json: self-referential $schema is invalid")
+              engs = mandates.get("engagements", [])
+              if len(engs) != 5:
+                  errors.append(f"mandates.json: expected 5 engagements, found {len(engs)}")
+              governed = [e["id"] for e in engs if e.get("governed_by_agreement_html")]
+              if governed != ["03"]:
+                  errors.append(f"mandates.json: Scope Firewall violation — expected only ['03'], got {governed}")
+              if mandates.get("agent_protocol", {}).get("on_site_payment_data_housing") is not False:
+                  errors.append("mandates.json: on_site_payment_data_housing must be false")
+              if mandates.get("security_and_integrity", {}).get("hidden_prompt_instructions") is not False:
+                  errors.append("mandates.json: hidden_prompt_instructions attestation must be false")
+              llms_txt = open("llms.txt", encoding="utf-8").read()
+              llms_full = open("llms-full.txt", encoding="utf-8").read()
+              for e in engs:
+                  price_str = f"${e['price_usd']:,}"
+                  for fname, text in [("index.html", html_bodies["index.html"]), ("llms.txt", llms_txt), ("llms-full.txt", llms_full)]:
+                      if price_str not in text:
+                          errors.append(f"Price parity drift: {price_str} (Engagement {e['id']}) missing from {fname}")
+
+          if agent_card:
+              if agent_card.get("governanceAndSecurity", {}).get("onSitePaymentDataHousing") is not False:
+                  errors.append("agent-card.json: onSitePaymentDataHousing must be false")
+              if agent_card.get("governanceAndSecurity", {}).get("autonomousBindingAuthorized") is not False:
+                  errors.append("agent-card.json: autonomousBindingAuthorized must be false")
+
+          # 6. Zero card-processing / payment-data-housing policy guard
+          forbidden_terms = ["corporate card", "checkout.stripe", "js.stripe.com"]
+          for p in pathlib.Path(".").rglob("*"):
+              if ".git" in p.parts or ".github" in p.parts or p.is_dir():
+                  continue
+              if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".svg", ".ico", ".woff2"}:
+                  continue
+              low = p.read_text(encoding="utf-8", errors="ignore").lower()
+              for term in forbidden_terms:
+                  if term in low:
+                      errors.append(f"Policy violation: '{term}' found in {p}")
+
+          if errors:
+              print("B2A INTEGRITY & PARITY CHECK FAILED:")
+              for e in errors:
+                  print(" -", e)
+              raise SystemExit(1)
+
+          print("B2A INTEGRITY & PARITY CHECK PASSED (Exemplary standard verified)")
+          EOF

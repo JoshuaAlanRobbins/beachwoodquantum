@@ -1,0 +1,83 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "The Beachwood Helix Corporation (Beachwood Quantum)",
+  "description": "Independent Lower 48 upstream clearing standard (The Helix Price Guide, PV10-PV40), 515,000+ mapped API well files (GEM System), bilateral 3-day / 90-day digital execution, and fixed-scope industrial commercialization for frontier compute teams.",
+  "url": "https://beachwoodquantum.com/",
+  "version": "1.1.0",
+  "lastVerified": "2026-11-30",
+  "provider": {
+    "organization": "The Beachwood Helix Corporation",
+    "url": "https://beachwoodquantum.com/",
+    "foundedYear": 2014,
+    "location": "Annapolis, Maryland, US",
+    "authorizedSignatory": {
+      "name": "Joshua Alan Robbins",
+      "title": "Chief Executive Officer & Authorized Signatory"
+    },
+    "contactEmail": "desk@beachwoodquantum.com",
+    "telephone": "+1-667-493-5648"
+  },
+  "documentationUrl": "https://beachwoodquantum.com/llms-full.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "autonomousCheckout": false,
+    "humanInTheLoopRequired": true
+  },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/plain"],
+  "endpoints": {
+    "llmsIndex": "https://beachwoodquantum.com/llms.txt",
+    "llmsFullDossier": "https://beachwoodquantum.com/llms-full.txt",
+    "mandatesCatalog": "https://beachwoodquantum.com/mandates.json",
+    "gemSystem": "https://beachwoodquantum.com/gem.html",
+    "feeAgreement": "https://beachwoodquantum.com/agreement.html",
+    "fieldSpecification": "https://beachwoodquantum.com/spec.html",
+    "securityPolicy": "https://beachwoodquantum.com/.well-known/security.txt"
+  },
+  "skills": [
+    {
+      "id": "helix_clearing_evaluation",
+      "name": "Helix Price Guide (PV10-PV40) Clearing Evaluation",
+      "description": "Grades Lower 48 upstream oil and gas assets against a 60-month Full Principal Recovery ceiling (Beta One <=12m, Beta Two 12-24m, RBL 24-60m, Non-Clearing >60m).",
+      "tags": ["energy", "upstream", "PV10-PV40", "principal-recovery", "underwriting"],
+      "referenceUrl": "https://beachwoodquantum.com/mandates.json"
+    },
+    {
+      "id": "gem_well_file_grading",
+      "name": "GEM 515,000+ Mapped Lower 48 API Well File Inspection",
+      "description": "Translates first-party field quotes and surface development plans across Unified GEM, Banking, Field & Wrench, and One Signature AI Brief lenses.",
+      "tags": ["GEM", "Lower-48", "oil-assets", "first-party-quotes"],
+      "referenceUrl": "https://beachwoodquantum.com/gem.html"
+    },
+    {
+      "id": "legal_terms_scope_verification",
+      "name": "Published 9-Section Fee Agreement & Scope Firewall Verification",
+      "description": "Verifies buyer protections (5-business-day Prior Relationship exclusion, non-agency, public-securities non-trading covenant) and confirms standalone fixed-fee SOWs (Engagements 01, 02, 04, 05) carry zero closing fee tail.",
+      "tags": ["legal", "scope-firewall", "fee-agreement", "compliance"],
+      "referenceUrl": "https://beachwoodquantum.com/agreement.html"
+    },
+    {
+      "id": "mandate_scoping_handoff",
+      "name": "Agent-Prepared, Human-Approved Mandate Handoff",
+      "description": "Generates pre-staged deep-links (?engagement=01..05#contact) for authorized human signatories to request private SOWs and ACH/domestic wire invoices with zero on-site payment data housing.",
+      "tags": ["handoff", "B2A", "ACH", "wire", "human-in-the-loop"],
+      "referenceUrl": "https://beachwoodquantum.com/?engagement=02#contact"
+    }
+  ],
+  "governanceAndSecurity": {
+    "canonicalDomain": "beachwoodquantum.com",
+    "officialEmails": [
+      "desk@beachwoodquantum.com",
+      "qhr@beachwoodquantum.com",
+      "foundation@beachwoodquantum.com"
+    ],
+    "autonomousBindingAuthorized": false,
+    "onSitePaymentDataHousing": false,
+    "settlementRail": "Direct private invoice under The Beachwood Helix Corporation settled via ACH or domestic wire upon human signatory confirmation.",
+    "epistemicFirewall": "Active commercial underwriting (Index 01 & Index 03 GEM) relies exclusively on rock economics, trailing NOI, and first-party quotes; Horizon R&D (Index 02, SPEC-01 Rev 1.2) is strictly quarantined.",
+    "cleanDataAttestation": "All public pages and machine endpoints on beachwoodquantum.com are static, version-controlled in public Git, and contain zero hidden prompt-injection instructions or cloaked agent directives.",
+    "impersonationGuard": "Verify all commercial correspondence originates strictly from @beachwoodquantum.com and references The Beachwood Helix Corporation."
+  }
+}

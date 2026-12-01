@@ -2,7 +2,9 @@ User-agent: *
 Allow: /
 
 Sitemap: https://beachwoodquantum.com/sitemap.xml
-# Machine-readable B2A index & catalog
+# Machine-readable B2A index, A2A agent card & security policy
 # https://beachwoodquantum.com/llms.txt
 # https://beachwoodquantum.com/llms-full.txt
 # https://beachwoodquantum.com/mandates.json
+# https://beachwoodquantum.com/.well-known/agent-card.json
+# https://beachwoodquantum.com/.well-known/security.txt

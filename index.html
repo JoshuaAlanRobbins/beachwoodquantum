@@ -74,7 +74,8 @@
         "@type": "Person",
         "@id": "https://beachwoodquantum.com/#signatory",
         "name": "Joshua Alan Robbins",
-        "jobTitle": "Authorized Signatory",
+        "jobTitle": "Chief Executive Officer & Authorized Signatory",
+        "description": "Chief Executive Officer and Authorized Signatory of The Beachwood Helix Corporation (nearly 13 years of multi-basin operating and institutional execution; energy industry speaker; inaugural guest on the Oil and Gas Startups Podcast).",
         "worksFor": {
           "@id": "https://beachwoodquantum.com/#organization"
         }
@@ -1673,7 +1674,7 @@
                 <ul class="lane-list">
                   <li><strong>Deliverables:</strong> Closed live principal session + written PV10&ndash;PV40 benchmark deal dossier</li>
                   <li><strong>Built For:</strong> Independent operators, family offices &amp; RBL/capital allocators evaluating Lower 48 acquisitions</li>
-                  <li><strong>Settlement:</strong> Corporate card, ACH, or wire invoice issued upon seat confirmation</li>
+                  <li><strong>Settlement:</strong> Direct private invoice (ACH or domestic wire) issued upon seat confirmation</li>
                 </ul>
               </div>
               <div class="engagement-actions">
@@ -1684,7 +1685,7 @@
                 >
                   Reserve Briefing Seat
                 </a>
-                <span class="engagement-subnote">Invoice issued upon seat confirmation</span>
+                <span class="engagement-subnote">Private ACH / wire invoice upon confirmation</span>
               </div>
             </article>
 
@@ -1709,7 +1710,7 @@
                 <ul class="lane-list">
                   <li><strong>Includes 01:</strong> Full Deal-Math Briefing access &amp; written benchmark dossier</li>
                   <li><strong>Deliverables:</strong> 48-hour PV10&ndash;PV40 clearing plan + 90-day field validation checklist + 60-minute principal walkthrough</li>
-                  <li><strong>Settlement:</strong> Flat-fee invoice (corporate card, ACH, or wire) issued upon scope confirmation</li>
+                  <li><strong>Settlement:</strong> Direct flat-fee private invoice (ACH or domestic wire) issued upon scope confirmation</li>
                 </ul>
                 <p class="engagement-credit">
                   <strong>100% Fee Credit:</strong> Full $5,000 fee credits toward Charter Strategic
@@ -1885,8 +1886,9 @@
             independent of the Transaction Fee Agreement (<a href="agreement.html">agreement.html</a>,
             Section 1); the $5,000 Single-Asset Strategic Blueprint fee credits 100% toward the
             initial 90-day Charter Strategic Advisory commitment when executed within 30 days of
-            delivery. Direct invoice, corporate card, ACH, or domestic wire instructions are issued
-            privately upon confirmation under <strong>The Beachwood Helix Corporation</strong>.
+            delivery. Direct private invoice and ACH or domestic wire instructions are issued
+            privately upon confirmation under <strong>The Beachwood Helix Corporation</strong>
+            (zero third-party card processing or payment data housed on-site).
           </p>
         </div>
       </div>
@@ -2458,6 +2460,29 @@
         "pilot-origination": "pilot-mission"
       };
 
+      /* Agent-Prepared, Human-Approved deep-link parameters (?engagement=01..05#contact) */
+      const ENGAGEMENT_PARAM_MAP = {
+        "01": "briefing",
+        "1": "briefing",
+        briefing: "briefing",
+        "02": "blueprint",
+        "2": "blueprint",
+        blueprint: "blueprint",
+        audit: "blueprint",
+        "03": "retainer",
+        "3": "retainer",
+        charter: "retainer",
+        retainer: "retainer",
+        "04": "comm-arch",
+        "4": "comm-arch",
+        "comm-arch": "comm-arch",
+        commercialization: "comm-arch",
+        "05": "pilot-mission",
+        "5": "pilot-mission",
+        "pilot-mission": "pilot-mission",
+        "pilot-origination": "pilot-mission"
+      };
+
       const DEFAULT_SCOPE_LABEL = "Basin, Technology Domain, or Decision Window (Optional)";
       const DEFAULT_SCOPE_PLACEHOLDER = "e.g. Permian non-op, molecular simulation pilot, Q1 deadline";
       const DEFAULT_MESSAGE_PLACEHOLDER =
@@ -2505,6 +2530,31 @@
         }
       }
 
+      function syncFromQuery() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const rawEng = (params.get("engagement") || "").trim().toLowerCase();
+          const resolvedKey = ENGAGEMENT_PARAM_MAP[rawEng];
+          if (resolvedKey && ENGAGEMENTS[resolvedKey]) {
+            applyEngagementContext(resolvedKey);
+            const entityParam = (params.get("entity") || "").trim();
+            const scopeParam = (params.get("scope") || "").trim();
+            if (entityParam && nameInput && !nameInput.value) {
+              nameInput.value = entityParam.slice(0, 140);
+            }
+            if (scopeParam && scopeInput && !scopeInput.value) {
+              scopeInput.value = scopeParam.slice(0, 180);
+            }
+            if (window.location.hash.toLowerCase() === "#contact") {
+              const contactSection = document.getElementById("contact");
+              if (contactSection) {
+                contactSection.scrollIntoView({ behavior: "smooth" });
+              }
+            }
+          }
+        } catch (e) {}
+      }
+
       document.querySelectorAll("[data-select-engagement]").forEach((trigger) => {
         trigger.addEventListener("click", function (event) {
           event.preventDefault();
@@ -2534,6 +2584,7 @@
 
       window.addEventListener("hashchange", syncFromHash);
       syncFromHash();
+      syncFromQuery();
 
       function buildPayload() {
         const name = nameInput.value.trim();

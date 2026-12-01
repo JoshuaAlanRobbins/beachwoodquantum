@@ -1,8 +1,9 @@
 # Beachwood Quantum — Full Executive, Mathematical & Legal Dossier (`llms-full.txt`)
 
 **Counterparty Legal Entity:** The Beachwood Helix Corporation (operating brand: Beachwood Quantum)  
-**Authorized Signatory:** Joshua Alan Robbins  
+**Chief Executive Officer & Authorized Signatory:** Joshua Alan Robbins (nearly 13 years leading the corporation; energy industry speaker; inaugural guest on the *Oil and Gas Startups Podcast*)  
 **Jurisdiction / Base:** Annapolis, Maryland, United States  
+**Settlement Rail:** Direct private invoice → ACH or domestic wire (zero third-party card processing or on-site payment data housing)  
 **Primary Commercial Desk:** `desk@beachwoodquantum.com` | Direct Telephone: `+1-667-493-5648`  
 **Research Lab Desk:** `qhr@beachwoodquantum.com`  
 **Foundational Stewardship Desk:** `foundation@beachwoodquantum.com`  
@@ -54,7 +55,8 @@ The Beachwood Helix Corporation provides an independent, math-first clearing sta
    - **Deliverables:** Live working session unpacking PV10–PV40 clearing math, Beta One/Two benchmarks, and the 64-day digital close + written dossier.
    - **Target Principal:** Independent E&P CEOs, family office CIOs, RBL lenders, and capital allocators evaluating Lower 48 acquisitions.
    - **Governing Contract:** Standalone fixed-scope confirmation; **no 3.0% closing fee; no post-term tail**.
-   - **Settlement:** Corporate card, ACH, or wire invoice issued privately upon seat confirmation under The Beachwood Helix Corporation.
+   - **Settlement:** Direct private invoice (ACH or domestic wire) issued by The Beachwood Helix Corporation upon seat confirmation; zero card data housed on-site.
+   - **Pre-Staged Executive Handoff Link:** `https://beachwoodquantum.com/?engagement=01#contact`
 
 2. **Engagement 02 — The Single-Asset Strategic Blueprint**
    - **Fee:** `$5,000` fixed.
@@ -62,7 +64,8 @@ The Beachwood Helix Corporation provides an independent, math-first clearing sta
    - **Commitment:** Zero tail; **100% ($5,000) fee credit** toward the initial 90-day Charter Strategic Advisory commitment if retained within 30 days of delivery.
    - **Deliverables:** Everything in Engagement 01 + bespoke 48-hour PV10–PV40 grading and 3-day price-lock clearing plan on one live asset/wellbore package/thesis + ADD stress-testing + 90-day field validation checklist + 60-minute principal walkthrough so the signatory knows whether to lock price, re-trade, or walk clean.
    - **Governing Contract:** Standalone fixed-scope SOW; **no 3.0% closing fee; no post-term tail**.
-   - **Settlement:** Flat-fee invoice (corporate card, ACH, or wire) issued upon scope confirmation.
+   - **Settlement:** Direct flat-fee private invoice (ACH or domestic wire) issued by The Beachwood Helix Corporation upon scope confirmation; zero card data housed on-site.
+   - **Pre-Staged Executive Handoff Link:** `https://beachwoodquantum.com/?engagement=02#contact`
 
 3. **Engagement 03 — Charter Strategic Advisory**
    - **Fee:** `$9,000` initial 90-day commitment (`$3,000` per 30 days recurring thereafter; cancelable by either party anytime after the initial 90 days) + **3.0% Cash Closing Fee** on cash Consideration at Closing.
@@ -70,6 +73,7 @@ The Beachwood Helix Corporation provides an independent, math-first clearing sta
    - **Deliverables:** Full bilateral 3-day price lock and 90-day field/NRI validation execution across an active Lower 48 acquisition program, including Engagements 01 and 02 across live targets.
    - **Governing Contract:** Published nine-section Fee Agreement (`https://beachwoodquantum.com/agreement.html`).
    - **Settlement:** Direct ACH / domestic wire settlement instructions or recurring invoice issued upon countersignature by The Beachwood Helix Corporation.
+   - **Pre-Staged Executive Handoff Link:** `https://beachwoodquantum.com/?engagement=03#contact`
 
 ### Track 02 — Enterprise Technology, Quantum & Compute Commercialization (`desk@beachwoodquantum.com`)
 
@@ -79,12 +83,14 @@ The Beachwood Helix Corporation provides an independent, math-first clearing sta
    - **Fee Credit:** **100% ($15,000) credits in full** toward Engagement 05 when initiated within 45 days of dossier delivery.
    - **Deliverables:** Written Industrial Commercialization Dossier translating one quantum, molecular-modeling, sensing, or compute capability into an energy-buyer-ready commercial specification + buyer-ready pilot pricing & ROI model vs. conventional tools + P&L budget-owner map + contractable pilot invoice structure + structured architecture review.
    - **Target Principal:** Quantum/AI CEOs, CTOs, commercialization leads, and venture boards preparing for energy or industrial balance-sheet entry.
-   - **Governing Contract:** Standalone fixed-fee SOW issued by The Beachwood Helix Corporation; invoice structured for executive budget, board, or commercialization-grant line items.
+   - **Governing Contract:** Standalone fixed-fee SOW issued by The Beachwood Helix Corporation; private ACH/domestic wire invoice structured for executive budget, board, or commercialization-grant line items.
+   - **Pre-Staged Executive Handoff Link:** `https://beachwoodquantum.com/?engagement=04#contact`
 
 5. **Engagement 05 — Industrial Pilot Origination & Strike-Team Deployment**
    - **Fee:** `$25,000` per 90-day finite mission (+ optional negotiated milestone / JDA closing alignment).
    - **Deliverables:** Math-anchored origination into vetted Lower 48 energy operators and capital sponsors to structure and close a funded industrial pilot or Joint Development Agreement (JDA). Mobilizes vetted subsurface, commercial, and systems specialists from Beachwood's 20+ mission bench strictly for the life of the 90-day contract—zero permanent payroll burden and clean wind-down upon finish.
-   - **Governing Contract:** Standalone finite-mission SOW issued by The Beachwood Helix Corporation.
+   - **Governing Contract:** Standalone finite-mission SOW issued by The Beachwood Helix Corporation; private ACH / domestic wire settlement.
+   - **Pre-Staged Executive Handoff Link:** `https://beachwoodquantum.com/?engagement=05#contact`
 
 ---
 

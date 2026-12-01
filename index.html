@@ -21,26 +21,123 @@
   <meta name="twitter:title" content="Beachwood Quantum | The Helix Price Guide (PV10–PV40) &amp; Capital Velocity" />
   <meta name="twitter:description" content="Objective PV10–PV40 clearing math, ≤12-month Beta One / ≤24-month Beta Two recovery benchmarks, and 515,000 mapped Lower 48 APIs." />
   <meta name="twitter:image" content="https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg" />
+  <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
+  <link rel="alternate" type="text/plain" title="Beachwood Quantum Full Executive & Legal Dossier" href="https://beachwoodquantum.com/llms-full.txt" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Beachwood Quantum",
-    "legalName": "The Beachwood Helix Corporation",
-    "url": "https://beachwoodquantum.com/",
-    "logo": "https://beachwoodquantum.com/favicon.svg",
-    "image": "https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg",
-    "description": "The Helix Price Guide (PV10–PV40) clearing standard, 515,000 mapped Lower 48 API well files, bilateral 3-day / 90-day upstream execution, and industrial commercialization for frontier compute teams.",
-    "email": "mailto:desk@beachwoodquantum.com",
-    "telephone": "+1-667-493-5648",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Annapolis",
-      "addressRegion": "MD",
-      "addressCountry": "US"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://beachwoodquantum.com/#organization",
+        "name": "Beachwood Quantum",
+        "legalName": "The Beachwood Helix Corporation",
+        "url": "https://beachwoodquantum.com/",
+        "logo": "https://beachwoodquantum.com/favicon.svg",
+        "image": "https://beachwoodquantum.com/assets/subsurface-lattice-bridge.jpg",
+        "description": "The Helix Price Guide (PV10–PV40) clearing standard, 515,000 mapped Lower 48 API well files, bilateral 3-day / 90-day upstream execution, and fixed-scope industrial commercialization for frontier compute teams.",
+        "email": "mailto:desk@beachwoodquantum.com",
+        "telephone": "+1-667-493-5648",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Annapolis",
+          "addressRegion": "MD",
+          "addressCountry": "US"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "Mandate Desk & Commercial Execution",
+            "email": "desk@beachwoodquantum.com",
+            "telephone": "+1-667-493-5648"
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "Beachwood Research Lab",
+            "email": "qhr@beachwoodquantum.com"
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "Foundational Ecosystem",
+            "email": "foundation@beachwoodquantum.com"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+        ],
+        "hasOfferCatalog": {
+          "@id": "https://beachwoodquantum.com/#offer-catalog"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://beachwoodquantum.com/#signatory",
+        "name": "Joshua Alan Robbins",
+        "jobTitle": "Chief Executive Officer & Authorized Signatory",
+        "description": "Chief Executive Officer and Authorized Signatory of The Beachwood Helix Corporation (nearly 13 years of multi-basin operating and institutional execution; energy industry speaker; inaugural guest on the Oil and Gas Startups Podcast).",
+        "worksFor": {
+          "@id": "https://beachwoodquantum.com/#organization"
+        }
+      },
+      {
+        "@type": "OfferCatalog",
+        "@id": "https://beachwoodquantum.com/#offer-catalog",
+        "name": "The Beachwood Helix Corporation Commercial Mandates (Track 01 & Track 02)",
+        "description": "Engagements 01, 02, 04, and 05 are standalone fixed-scope Statements of Work independent of the 3.0% closing fee and 12-month tail in agreement.html. Only Engagement 03 (Charter Strategic Advisory) is governed by agreement.html.",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "identifier": "01",
+            "name": "The Principal Deal-Math Briefing",
+            "description": "Closed live working session (10-12 seats max) plus written PV10-PV40 benchmark deal dossier. Standalone fixed-scope confirmation; zero closing fee tail.",
+            "price": "2000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/#terms",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          },
+          {
+            "@type": "Offer",
+            "identifier": "02",
+            "name": "The Single-Asset Strategic Blueprint",
+            "description": "48-hour bespoke PV10-PV40 clearing plan, ADD stress-test, 90-day validation checklist, and 60-minute principal walkthrough on one live asset. Standalone SOW; zero tail; 100% fee credits toward Charter Advisory within 30 days.",
+            "price": "5000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/#terms",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          },
+          {
+            "@type": "Offer",
+            "identifier": "03",
+            "name": "Charter Strategic Advisory",
+            "description": "$9,000 initial 90-day commitment ($3,000 / 30d recurring thereafter, cancelable anytime after 90 days) plus 3.0% cash Closing Fee strictly contingent on Closing. Governed by published 9-section Fee Agreement at agreement.html.",
+            "price": "9000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/agreement.html",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          },
+          {
+            "@type": "Offer",
+            "identifier": "04",
+            "name": "Industrial Commercialization Architecture",
+            "description": "21-day fixed deliverable translating one quantum, AI, sensing, or compute capability into an energy-buyer-ready industrial specification and pilot invoice structure. Standalone SOW; 100% fee credits toward Engagement 05 within 45 days.",
+            "price": "15000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/#terms",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          },
+          {
+            "@type": "Offer",
+            "identifier": "05",
+            "name": "Industrial Pilot Origination & Strike-Team Deployment",
+            "description": "90-day finite origination mission into vetted Lower 48 energy operators and capital sponsors to close a funded pilot or JDA, mobilizing vetted specialists from a 20+ mission bench strictly for contract duration. Standalone SOW.",
+            "price": "25000.00",
+            "priceCurrency": "USD",
+            "url": "https://beachwoodquantum.com/#terms",
+            "offeredBy": { "@id": "https://beachwoodquantum.com/#organization" }
+          }
+        ]
+      }
     ]
   }
   </script>
@@ -1577,7 +1674,7 @@
                 <ul class="lane-list">
                   <li><strong>Deliverables:</strong> Closed live principal session + written PV10&ndash;PV40 benchmark deal dossier</li>
                   <li><strong>Built For:</strong> Independent operators, family offices &amp; RBL/capital allocators evaluating Lower 48 acquisitions</li>
-                  <li><strong>Settlement:</strong> Corporate card, ACH, or wire invoice issued upon seat confirmation</li>
+                  <li><strong>Settlement:</strong> Direct private invoice (ACH or domestic wire) issued upon seat confirmation</li>
                 </ul>
               </div>
               <div class="engagement-actions">
@@ -1588,7 +1685,7 @@
                 >
                   Reserve Briefing Seat
                 </a>
-                <span class="engagement-subnote">Invoice issued upon seat confirmation</span>
+                <span class="engagement-subnote">Private ACH / wire invoice upon confirmation</span>
               </div>
             </article>
 
@@ -1613,7 +1710,7 @@
                 <ul class="lane-list">
                   <li><strong>Includes 01:</strong> Full Deal-Math Briefing access &amp; written benchmark dossier</li>
                   <li><strong>Deliverables:</strong> 48-hour PV10&ndash;PV40 clearing plan + 90-day field validation checklist + 60-minute principal walkthrough</li>
-                  <li><strong>Settlement:</strong> Flat-fee invoice (corporate card, ACH, or wire) issued upon scope confirmation</li>
+                  <li><strong>Settlement:</strong> Direct flat-fee private invoice (ACH or domestic wire) issued upon scope confirmation</li>
                 </ul>
                 <p class="engagement-credit">
                   <strong>100% Fee Credit:</strong> Full $5,000 fee credits toward Charter Strategic
@@ -1789,8 +1886,9 @@
             independent of the Transaction Fee Agreement (<a href="agreement.html">agreement.html</a>,
             Section 1); the $5,000 Single-Asset Strategic Blueprint fee credits 100% toward the
             initial 90-day Charter Strategic Advisory commitment when executed within 30 days of
-            delivery. Direct invoice, corporate card, ACH, or domestic wire instructions are issued
-            privately upon confirmation under <strong>The Beachwood Helix Corporation</strong>.
+            delivery. Direct private invoice and ACH or domestic wire instructions are issued
+            privately upon confirmation under <strong>The Beachwood Helix Corporation</strong>
+            (zero third-party card processing or payment data housed on-site).
           </p>
         </div>
       </div>
@@ -2362,6 +2460,29 @@
         "pilot-origination": "pilot-mission"
       };
 
+      /* Agent-Prepared, Human-Approved deep-link parameters (?engagement=01..05#contact) */
+      const ENGAGEMENT_PARAM_MAP = {
+        "01": "briefing",
+        "1": "briefing",
+        briefing: "briefing",
+        "02": "blueprint",
+        "2": "blueprint",
+        blueprint: "blueprint",
+        audit: "blueprint",
+        "03": "retainer",
+        "3": "retainer",
+        charter: "retainer",
+        retainer: "retainer",
+        "04": "comm-arch",
+        "4": "comm-arch",
+        "comm-arch": "comm-arch",
+        commercialization: "comm-arch",
+        "05": "pilot-mission",
+        "5": "pilot-mission",
+        "pilot-mission": "pilot-mission",
+        "pilot-origination": "pilot-mission"
+      };
+
       const DEFAULT_SCOPE_LABEL = "Basin, Technology Domain, or Decision Window (Optional)";
       const DEFAULT_SCOPE_PLACEHOLDER = "e.g. Permian non-op, molecular simulation pilot, Q1 deadline";
       const DEFAULT_MESSAGE_PLACEHOLDER =
@@ -2409,6 +2530,31 @@
         }
       }
 
+      function syncFromQuery() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const rawEng = (params.get("engagement") || "").trim().toLowerCase();
+          const resolvedKey = ENGAGEMENT_PARAM_MAP[rawEng];
+          if (resolvedKey && ENGAGEMENTS[resolvedKey]) {
+            applyEngagementContext(resolvedKey);
+            const entityParam = (params.get("entity") || "").trim();
+            const scopeParam = (params.get("scope") || "").trim();
+            if (entityParam && nameInput && !nameInput.value) {
+              nameInput.value = entityParam.slice(0, 140);
+            }
+            if (scopeParam && scopeInput && !scopeInput.value) {
+              scopeInput.value = scopeParam.slice(0, 180);
+            }
+            if (window.location.hash.toLowerCase() === "#contact") {
+              const contactSection = document.getElementById("contact");
+              if (contactSection) {
+                contactSection.scrollIntoView({ behavior: "smooth" });
+              }
+            }
+          }
+        } catch (e) {}
+      }
+
       document.querySelectorAll("[data-select-engagement]").forEach((trigger) => {
         trigger.addEventListener("click", function (event) {
           event.preventDefault();
@@ -2438,6 +2584,7 @@
 
       window.addEventListener("hashchange", syncFromHash);
       syncFromHash();
+      syncFromQuery();
 
       function buildPayload() {
         const name = nameInput.value.trim();

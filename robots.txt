@@ -2,3 +2,7 @@ User-agent: *
 Allow: /
 
 Sitemap: https://beachwoodquantum.com/sitemap.xml
+# Machine-readable B2A index & catalog
+# https://beachwoodquantum.com/llms.txt
+# https://beachwoodquantum.com/llms-full.txt
+# https://beachwoodquantum.com/mandates.json

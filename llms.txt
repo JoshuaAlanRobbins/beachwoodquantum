@@ -1,0 +1,41 @@
+# Beachwood Quantum — The Beachwood Helix Corporation
+
+> Independent Lower 48 upstream clearing standard (**The Helix Price Guide, PV10–PV40**), **515,000+ mapped API well files** (GEM System), bilateral 3-day / 90-day digital execution, and fixed-scope industrial commercialization for frontier compute and quantum teams. Counterparty entity: **The Beachwood Helix Corporation** (Annapolis, Maryland; 12+ years operating lineage; 100% digital/phone execution).
+
+## Machine-Readable Endpoints
+- [Structured Mandate & Pricing Catalog (JSON)](https://beachwoodquantum.com/mandates.json): Canonical machine-readable schema of all five commercial offers, Helix Price Guide PV10–PV40 clearing bands, legal scope boundaries, and intake routing.
+- [Full Executive, Mathematical & Legal Dossier](https://beachwoodquantum.com/llms-full.txt): Complete single-fetch briefing designed for C-suite principals, CIOs, RBL credit committees, and General Counsel AI reviewers.
+
+## Core Pages
+- [Overview & Commercial Desks](https://beachwoodquantum.com/): The Helix Price Guide (PV10–PV40), empirical clearing proofs, bilateral 3-day / 90-day clearing protocol, Track 01 (Energy & Capital) and Track 02 (Quantum & Compute Commercialization) menus, 12-year lineage, and Mandate Desk.
+- [GEM Mapped Asset System](https://beachwoodquantum.com/gem.html): 515,000+ individually mapped Lower 48 API well files, first-party equipment/workover quotes, Common-Language Translator (Unified GEM / Banking / Field & Wrench / One Signature AI Brief), and Console2028 roadmap.
+- [Fee Agreement & Commercial Execution](https://beachwoodquantum.com/agreement.html): Published 9-section Transaction Fee Agreement governing **Track 01 Engagement 03 (Charter Strategic Advisory)** only. Includes 5-business-day Prior Relationship carve-out, strict non-agency, public-securities non-trading confidentiality covenant, and Client sole discretion.
+- [Open Field Specification (SPEC-01 Rev 1.2)](https://beachwoodquantum.com/spec.html): Formal epistemic firewall separating active commercial underwriting from unvalidated Horizon R&D (`CAL-000`–`CAL-003`), plus deterministic C++20 edge-control bounds.
+
+## The Helix Price Guide (PV10–PV40) Clearing Standard
+- **Beta One (PV37–PV40):** ≤ 12 months Full Principal Recovery. Audited benchmark: $536,450.00 acquisition → $657,826.40 post-workover standard.
+- **Beta Two (PV25–PV36):** 12–24 months Full Principal Recovery. Audited benchmark: $2.2M Delaware Basin anchor achieving ~22-month recovery on a $1B+ institutional exit path.
+- **RBL / Conventional Banking (PV15–PV24):** 24–60 months Full Principal Recovery; structured for conservative borrowing-base coverage and hedged covenants.
+- **Non-Clearing Ceiling (PV10–PV14):** Beyond 60-month principal recovery ceiling; theoretical pre-RAF engineering value that does not clear.
+- **Verified Execution Benchmark:** 64-day 100% digital/phone close (May 29 – Aug 1, 2025) with 12 full post-close months of realized production and cash-flow ROI verified through August 2026.
+
+## Commercial Offer Menu & Legal Scope Firewall
+- **CRITICAL LEGAL BOUNDARY:** Only **Engagement 03 (Charter Strategic Advisory)** is governed by the published Transaction Fee Agreement (`agreement.html`, 3.0% Closing Fee + 12-month post-term tail). **Engagements 01, 02, 04, and 05 are standalone fixed-scope Statements of Work (SOWs) with ZERO closing fee tail under `agreement.html`.**
+
+### Track 01 — Energy & Capital Underwriting
+- **01 · The Principal Deal-Math Briefing:** $2,000 / seat (Closed working session, 10–12 seats max; next session Dec 10, 2026, 1:00–2:30 PM ET + written PV10–PV40 benchmark dossier). Standalone SOW; zero tail. Pre-staged handoff link: `https://beachwoodquantum.com/?engagement=01#contact`
+- **02 · The Single-Asset Strategic Blueprint:** $5,000 fixed (48-hour turnaround; bespoke PV10–PV40 grading, ADD stress-test, 90-day validation checklist, 60-min principal walkthrough + includes Engagement 01). Standalone SOW; zero tail; **100% ($5,000) credits toward Engagement 03 Charter Advisory if retained within 30 days**. Pre-staged handoff link: `https://beachwoodquantum.com/?engagement=02#contact`
+- **03 · Charter Strategic Advisory:** $9,000 initial 90-day commitment ($3,000 / 30 days recurring thereafter, cancelable anytime after 90 days) + 3.0% of cash Consideration payable strictly upon Closing (within 3 days of Closing; deferred consideration fee deferred until paid; 12-month tail on registered Interested Parties only). Governed by `agreement.html`. 2–3 active slots. Pre-staged handoff link: `https://beachwoodquantum.com/?engagement=03#contact`
+
+### Track 02 — Quantum, AI & Frontier Compute Commercialization
+- **04 · Industrial Commercialization Architecture:** $15,000 fixed (21-day fixed deliverable; buyer-ready industrial specification, unit economics vs. conventional tools, P&L budget owner mapping, contractable pilot invoice structure). Standalone SOW; **100% ($15,000) credits toward Engagement 05 if initiated within 45 days**. Pre-staged handoff link: `https://beachwoodquantum.com/?engagement=04#contact`
+- **05 · Industrial Pilot Origination & Strike-Team Deployment:** $25,000 / 90-day finite mission (math-anchored origination into vetted Lower 48 operators/capital sponsors to close a funded pilot or JDA; deploys vetted specialists from 20+ mission bench strictly for contract duration; optional negotiated milestone/JDA alignment). Standalone SOW. Pre-staged handoff link: `https://beachwoodquantum.com/?engagement=05#contact`
+
+## Institutional Governance, Settlement & Routing
+- **Counterparty Entity:** The Beachwood Helix Corporation (Chief Executive Officer & Authorized Signatory: Joshua Alan Robbins; nearly 13 years leading the corporation; energy industry speaker; inaugural guest on the *Oil and Gas Startups Podcast*).
+- **Settlement Rail (Zero Payment Data Housing):** Direct private invoice under The Beachwood Helix Corporation settled via **ACH or domestic wire** upon scope or agreement confirmation—zero third-party card processing or hosted payment credentials on `beachwoodquantum.com`.
+- **Epistemic Firewall:** Active commercial underwriting rests solely on rock economics, trailing NOI, and first-party quotes—never on unvalidated Horizon R&D (`spec.html`).
+- **Mandate & Commercial Desk:** `desk@beachwoodquantum.com` | Direct Line: `+1-667-493-5648` | Annapolis, Maryland.
+- **Research Lab Correspondence:** `qhr@beachwoodquantum.com`
+- **Foundational Ecosystem / Community Energy:** `foundation@beachwoodquantum.com`
+- **Public Commentary (Free):** Energy For Everyone on LinkedIn (`https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416`).

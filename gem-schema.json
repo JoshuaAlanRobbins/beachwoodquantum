@@ -2,12 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://beachwoodquantum.com/gem-schema.json",
   "title": "GEM Living API Well File — Stateless B2A Pricing & Clearing Contract",
-  "description": "Canonical JSON Schema for a Beachwood Systems GEM Living API Well File. Born out of Oklahoma City / STACK private-equity asset cycles to unify four disconnected upstream silos—Geology, Engineering, Land, and Legal—into one common language (money and pictures). GEM operates as a stateless, zero-stagnation pricing and clearing overlay validated against WellDatabase (public regulatory filings since 2018), ComboCurve (decline-curve engineering), and EIA monthly commodity pricing—grading Lower 48 upstream oil and gas assets onto The Helix Price Guide (PV10-PV40).",
+  "description": "Canonical JSON Schema for a Beachwood Systems GEM Living API Well File. Born out of Oklahoma City / STACK private-equity asset cycles to unify four disconnected upstream silos—Geology, Engineering, Land, and Legal—into one common language (money and pictures). GEM operates as a stateless, zero-stagnation pricing and clearing overlay across 515,000+ addressable Lower 48 APIs validated against WellDatabase (public regulatory filings since 2018), ComboCurve (decline-curve engineering), and EIA monthly commodity pricing—grading assets onto The Helix Price Guide (PV10-PV40).",
   "type": "object",
+  "additionalProperties": false,
   "required": [
     "schema_version",
     "epistemic_tier",
     "asset_id",
+    "name",
     "well_profile",
     "production_type",
     "opportunity_status",
@@ -20,7 +22,7 @@
   "properties": {
     "schema_version": {
       "type": "string",
-      "const": "1.0.0"
+      "const": "1.1.0"
     },
     "epistemic_tier": {
       "type": "string",
@@ -30,6 +32,10 @@
     "asset_id": {
       "type": "string",
       "description": "Anonymized archetype key or NDA-protected API well identifier."
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable name of the operational development plan or well package."
     },
     "helix_deal_id": {
       "type": ["string", "null"],
@@ -53,6 +59,7 @@
     },
     "stage1_inputs": {
       "type": "object",
+      "additionalProperties": false,
       "required": [
         "net_bopd",
         "net_mcfd",
@@ -63,11 +70,11 @@
         "monthly_loe_swd_taxes_usd"
       ],
       "properties": {
-        "gross_bopd": { "type": "number", "minimum": 0, "description": "Gross daily oil production prior to NRI decimal adjustment." },
-        "net_bopd": { "type": "number", "minimum": 0 },
-        "net_mcfd": { "type": "number", "minimum": 0 },
-        "nri_decimal": { "type": "number", "minimum": 0, "maximum": 1 },
-        "wi_decimal": { "type": "number", "minimum": 0, "maximum": 1 },
+        "gross_bopd": { "type": "number", "minimum": 0, "description": "Gross 8/8ths daily oil production prior to NRI decimal adjustment." },
+        "net_bopd": { "type": "number", "minimum": 0, "description": "NRI-adjusted net daily oil production." },
+        "net_mcfd": { "type": "number", "minimum": 0, "description": "NRI-adjusted net daily gas production." },
+        "nri_decimal": { "type": "number", "minimum": 0, "maximum": 1, "description": "Net Revenue Interest decimal (used in Stage 2 WI/NRI split)." },
+        "wi_decimal": { "type": "number", "minimum": 0, "maximum": 1, "description": "Working Interest decimal governing cost share and JOA operating authority." },
         "realized_wti_usd_bbl": { "type": "number", "minimum": 0 },
         "realized_gas_usd_mcf": { "type": "number", "minimum": 0 },
         "acquisition_basis_usd": { "type": "number", "minimum": 0 },
@@ -77,6 +84,7 @@
     },
     "ownership_and_governance": {
       "type": "object",
+      "additionalProperties": false,
       "description": "Separates NRI revenue leverage (>75% NRI baseline) from Operated WI field execution authority (eliminating non-technical outside AFE/ballot approval lag) and screens hard uneconomic features such as high-volume trucked water.",
       "properties": {
         "operated_control": { "type": "boolean" },
@@ -89,6 +97,7 @@
       "minItems": 1,
       "items": {
         "type": "object",
+        "additionalProperties": false,
         "required": ["category", "specification", "quote_source"],
         "properties": {
           "category": { "type": "string" },
@@ -99,28 +108,46 @@
     },
     "stage1_outputs": {
       "type": "object",
+      "additionalProperties": false,
+      "description": "Stage 1 flat-rate indicative payout screen (30.4 days/mo, zero decline). Stage 2 (Engagement 02, 48-hr Blueprint) executes full ComboCurve decline-curve DCF, WI/NRI split, gas/NGL shrink, and P&A/ARO to certify true SPE-PRMS PVxx IRR.",
       "required": [
         "total_capital_basis_usd",
-        "monthly_gross_revenue_usd",
+        "monthly_net_revenue_pre_loe_usd",
         "monthly_noi_usd",
         "payback_months",
         "sixty_month_net_surplus_usd",
         "clears_60m_ceiling",
-        "helix_pv_grade",
+        "stage1_indicative_pv_band_score",
         "helix_band"
       ],
       "properties": {
         "total_capital_basis_usd": { "type": "number" },
-        "monthly_gross_revenue_usd": { "type": "number" },
+        "monthly_net_revenue_pre_loe_usd": { "type": "number", "description": "NRI-netted monthly wellhead revenue prior to LOE, SWD, and taxes." },
         "monthly_noi_usd": { "type": "number" },
         "payback_months": { "type": ["number", "null"] },
         "sixty_month_net_surplus_usd": { "type": "number" },
         "clears_60m_ceiling": { "type": "boolean" },
-        "helix_pv_grade": { "type": "integer", "minimum": 10, "maximum": 40 },
+        "stage1_indicative_pv_band_score": { "type": "integer", "minimum": 10, "maximum": 40, "description": "Stage 1 undiscounted payout-velocity screen score (PV10-PV40 band mapping); true discounted cash-flow IRR is certified in Stage 2 ComboCurve DCF." },
         "helix_band": {
           "type": "string",
           "enum": ["Beta One (PV37-PV40)", "Beta Two (PV25-PV36)", "RBL Bank Grade (PV15-PV24)", "Non-Clearing Ceiling (PV10-PV14)"]
-        }
+        },
+        "stage2_10yr_10pct_decline_irr_pct": { "type": "number", "description": "Illustrative 10-year 10%/yr effective annual decline DCF IRR check confirming bankable positive return under decline." }
+      }
+    },
+    "unmanaged_stress_case": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Negative-NOI / non-clearing stress scenario illustrating deferred maintenance or shut-in gas sales.",
+      "required": ["net_bopd", "net_mcfd", "monthly_loe_swd_taxes_usd", "monthly_noi_usd", "sixty_month_net_surplus_usd", "opportunity_status"],
+      "properties": {
+        "net_bopd": { "type": "number", "minimum": 0 },
+        "net_mcfd": { "type": "number", "minimum": 0 },
+        "monthly_loe_swd_taxes_usd": { "type": "number", "minimum": 0 },
+        "monthly_noi_usd": { "type": "number" },
+        "sixty_month_net_surplus_usd": { "type": "number" },
+        "opportunity_status": { "type": "string", "enum": ["non_clearing_negative_value"] },
+        "note": { "type": "string" }
       }
     },
     "stage2_blueprint_scope": {
@@ -130,6 +157,7 @@
     },
     "clearing_gates": {
       "type": "object",
+      "additionalProperties": false,
       "required": ["gate_01_3d_price_lock", "gate_02_90d_field_nri_psa", "gate_03_clearing_close"],
       "properties": {
         "gate_01_3d_price_lock": { "type": "string", "enum": ["VERIFIED", "PENDING", "BLOCKED"] },
@@ -139,6 +167,7 @@
     },
     "validation_lineage": {
       "type": "object",
+      "additionalProperties": false,
       "required": ["regulatory_source_partner", "engineering_validation_partner", "commodity_basis"],
       "properties": {
         "regulatory_source_partner": { "type": "string" },

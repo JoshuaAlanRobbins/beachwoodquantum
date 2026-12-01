@@ -15,9 +15,10 @@
   <meta property="og:site_name" content="The Beachwood Helix Corporation" />
   <meta property="og:url" content="https://beachwoodquantum.com/gem.html" />
   <meta property="og:title" content="GEM Mapped Asset System &amp; Helix Price Guide (PV10–PV40) | Beachwood Quantum" />
-  <meta property="og:description" content="Interactive Lower 48 API well file prototype graded on The Helix Price Guide (PV10–PV40), first-party field job economics, and bilateral 3-day / 90-day clearing across 515,000+ mapped assets." />
-  <meta property="og:image" content="https://beachwoodquantum.com/assets/anadarko-kagome-pilot.jpg" />
+  <meta property="og:description" content="Interactive Lower 48 API well file prototype graded on The Helix Price Guide (PV10–PV40), first-party field job economics, and bilateral 3-day / 90-day clearing across 515,000+ addressable Lower 48 APIs." />
+  <meta property="og:image" content="https://beachwoodquantum.com/assets/gem-clearing-og.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/gem-clearing-og.png" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum A2A Agent Card" href="https://beachwoodquantum.com/.well-known/agent-card.json" />
@@ -1608,9 +1609,10 @@
             <h3>Ownership Control Drives Capital Velocity</h3>
             <p>
               Because 100% WI absorbs fixed monthly LOE, every point of <strong>NRI above 75%</strong>
-              delivers <code>~2.0x&ndash;2.14x</code> operating leverage on 60-month net surplus.
-              Pairing &gt;75% NRI with <strong>Operated WI control</strong> removes non-technical
-              outside AFE/ballot lag—unlocking true compounding across reinvestment cycles.
+              delivers <code>~2.0x&ndash;2.14x</code> operating leverage on 60-month net surplus at a
+              fixed gross well price (<code>~1.27x</code> at constant $/net BOPD). Pairing &gt;75% NRI
+              with <strong>Operated WI control</strong> removes non-technical outside AFE/ballot
+              lag&mdash;unlocking faster compounding across reinvestment cycles.
             </p>
           </article>
 
@@ -1632,7 +1634,7 @@
           <strong>75% NRI</strong> baseline (<code>37.5 Net BOPD</code>, no uneconomic water-trucking
           drag) calibrates at <strong>$1,935,639.75</strong> (<code>$38,713 / gross BOPD</code>)—clearing
           cleanly in the <strong>PV29.6&ndash;PV39.2</strong> band across $70&ndash;$80 realized WTI
-          (full machine validation in <a href="gem-archetypes.json" class="mono">/gem-archetypes.json</a>).
+          under a 10%/yr conventional decline (full machine validation in <a href="gem-archetypes.json" class="mono">/gem-archetypes.json</a>).
         </div>
       </div>
     </section>
@@ -1643,13 +1645,15 @@
         <p class="eyebrow">Interactive Prototype &bull; Living API Well File Explorer</p>
         <h2>Helix Price Guide (PV10&ndash;PV40), First-Party Scope &amp; Common-Language Translator</h2>
         <p class="section-intro">
-          GEM operates as a <strong>stateless pricing and clearing overlay</strong>&mdash;never
-          duplicating stale production warehouses. Regulatory well-file lineage is validated via
-          <strong>WellDatabase</strong> (partnered since 2018), decline-curve engineering via
-          <strong>ComboCurve</strong>, and commodity basis via <strong>U.S. EIA monthly strips</strong>.
-          Adjust real Stage 1 economic levers below (matching <a href="mandates.json" class="mono">/mandates.json</a>
-          and <a href="gem-schema.json" class="mono">/gem-schema.json</a>) to watch each reference
-          well transition across Beta One, Beta Two, RBL, and negative-value Non-Clearing states.
+          GEM operates as a <strong>stateless pricing and clearing overlay</strong> across 515,000+
+          addressable Lower 48 APIs&mdash;never duplicating stale production warehouses. Regulatory
+          well-file lineage is validated via <strong>WellDatabase</strong> (partnered since 2018),
+          decline-curve engineering via <strong>ComboCurve</strong>, and commodity basis via
+          <strong>U.S. EIA monthly strips</strong>. Adjust the <strong>Stage 1 flat-rate indicative
+          payout screen</strong> below (matching <a href="mandates.json" class="mono">/mandates.json</a>
+          and <a href="gem-schema.json" class="mono">/gem-schema.json</a>); full Stage 2 ComboCurve
+          decline-curve DCF, WI/NRI splits, gas/NGL shrink, and P&amp;A/ARO schedules are certified in
+          Engagement 02 (<a href="sow.html">sow.html</a>).
         </p>
 
         <div class="console-frame" role="region" aria-label="GEM Interactive API Well File Explorer">
@@ -1659,7 +1663,7 @@
               <span class="status-indicator" aria-hidden="true"></span>
               <div>
                 <div class="console-title">GEM DETERMINISTIC CLEARING ENGINE // HELIX PRICE GUIDE (PV10&ndash;PV40)</div>
-                <div class="console-sub mono">STATELESS OVERLAY &bull; WELLDATABASE (2018+) &bull; COMBOCURVE &bull; EIA STRIP</div>
+                <div class="console-sub mono">STAGE 1 INDICATIVE SCREEN &bull; WELLDATABASE (2018+) &bull; COMBOCURVE &bull; EIA STRIP</div>
               </div>
             </div>
             <div class="lens-bar" role="group" aria-label="Perspective Lens">
@@ -1693,10 +1697,10 @@
             <button type="button" class="asset-card-btn" data-asset="appalachia">
               <div class="asset-card-top">
                 <span class="asset-basin mono">LEGACY STRIPPER</span>
-                <span class="asset-grade-pill mono" id="pill-appalachia">PV21 &middot; RBL</span>
+                <span class="asset-grade-pill mono" id="pill-appalachia">PV23 &middot; RBL</span>
               </div>
               <div class="asset-name">Shut-In Turn-On Revival</div>
-              <div class="asset-meta">Stripper cluster &bull; $310K Basis</div>
+              <div class="asset-meta">Stripper cluster &bull; $415K Basis</div>
             </button>
 
             <button type="button" class="asset-card-btn" data-asset="gulf">
@@ -1712,17 +1716,17 @@
           <!-- Live KPI Strip -->
           <div class="kpi-strip">
             <div class="kpi-cell">
-              <div class="kpi-label">Helix Price Guide Band</div>
+              <div class="kpi-label">Stage 1 Indicative Helix Band</div>
               <div id="kpi-grade" class="kpi-value teal mono">PV38 &middot; Beta One</div>
-              <div id="kpi-grade-note" class="kpi-note">Beta One (PV37&ndash;PV40) &middot; &le;12m Recovery</div>
+              <div id="kpi-grade-note" class="kpi-note">Stage 1 Payout Screen &middot; Stage 2 DCF certifies IRR</div>
             </div>
             <div class="kpi-cell">
               <div class="kpi-label">Monthly Net Operating Income</div>
               <div id="kpi-prob" class="kpi-value teal mono">$50,313 / mo</div>
-              <div id="kpi-prob-note" class="kpi-note">Stage 1 NOI net of LOE, SWD &amp; taxes</div>
+              <div id="kpi-prob-note" class="kpi-note">Net Rev less LOE, SWD &amp; taxes</div>
             </div>
             <div class="kpi-cell">
-              <div class="kpi-label">Full Principal Recovery</div>
+              <div class="kpi-label">Stage 1 Principal Recovery</div>
               <div id="kpi-payback" class="kpi-value teal mono">10.7 mo</div>
               <div id="kpi-payback-note" class="kpi-note">49.3 mo ahead of 60m ceiling</div>
             </div>
@@ -1857,7 +1861,7 @@
                     <ul class="lang-list">
                       <li><span>Unassisted Book Label</span><strong id="bank-unassisted">Underperforming / Discounted Oil</strong></li>
                       <li><span>Expense Visibility</span><strong id="bank-quotes">First-Party Verified Quotes</strong></li>
-                      <li><span>Principal Recovery Path</span><strong id="bank-payback" class="mono">10.6 Months</strong></li>
+                      <li><span>Principal Recovery Path</span><strong id="bank-payback" class="mono">10.7 Months</strong></li>
                       <li><span>Capital Validation Role</span><strong id="bank-validation">Low-Cost Proof for Larger Projects</strong></li>
                     </ul>
                   </div>
@@ -1876,7 +1880,7 @@
                     <div class="lang-eyebrow exec">One Signature &amp; Machine-Readable AI Decision Brief</div>
                     <ul class="lang-list">
                       <li><span>Counterparty Entity</span><strong>The Beachwood Helix Corporation</strong></li>
-                      <li><span>Clearing Determination</span><strong id="exec-decision">CLEARS &bull; PV38 Beta One (10.6 mo)</strong></li>
+                      <li><span>Clearing Determination</span><strong id="exec-decision">CLEARS &bull; PV38 Beta One (10.7 mo)</strong></li>
                       <li><span>Downside Guardrail</span><strong>90-Day Physical/NRI Validation &bull; Penalty-Free Exit</strong></li>
                       <li><span>Recommended Entry Wedge</span><strong id="exec-wedge">02 Single-Asset Blueprint ($5,000 &bull; 48h &bull; Zero Tail)</strong></li>
                     </ul>
@@ -1895,14 +1899,14 @@
                       <span>01 &bull; 3-Day Price Lock</span>
                       <span class="transfer-status mono">LOCKED</span>
                     </div>
-                    <div>PV10&ndash;PV40 band &amp; first-party quotes verified</div>
+                    <div>Stage 1 PV10&ndash;PV40 screen &amp; first-party quotes</div>
                   </div>
                   <div class="transfer-step" id="step-turnon">
                     <div class="transfer-step-head">
                       <span>02 &bull; 90-Day Field &amp; NRI</span>
                       <span class="transfer-status mono">LOCKED</span>
                     </div>
-                    <div>Wellhead test, surface reconnect &amp; NRI audit</div>
+                    <div>Stage 2 ComboCurve DCF, physical test &amp; NRI audit</div>
                   </div>
                   <div class="transfer-step" id="step-scale">
                     <div class="transfer-step-head">
@@ -1927,7 +1931,8 @@
         <p class="section-intro">
           The Gamified Energy Machine bridges individual API well files and transparent first-party
           field economics with Beachwood Helix Corporation&rsquo;s research, edge systems, and
-          educational ecosystem.
+          educational ecosystem—while enforcing a strict firewall between bankable commercial
+          underwriting and long-horizon lab research.
         </p>
 
         <div class="arch-tabs" role="tablist" aria-label="Beachwood Four-Layer Architecture">
@@ -1951,42 +1956,26 @@
 
         <div id="arch-detail-panel" class="arch-detail" role="tabpanel">
           <div>
-            <p class="card-tag" id="arch-tag">Index 03 &bull; Edge &amp; Hardware Systems</p>
+            <p class="card-tag" id="arch-tag">Index 03 &bull; Commercial Pricing Overlay &amp; Field Systems</p>
             <h3 id="arch-heading">Beachwood Systems &amp; The GEM Platform</h3>
             <p id="arch-body">
-              Home to the Gamified Energy Machine (GEM) API directory and the future GEM Console2028
-              runtime. In its 2024&ndash;2026 iteration, GEM maps 515,000 Lower 48 oil assets into
-              living well files graded on The Helix Price Guide (PV10&ndash;PV40) and backed by
-              first-party quotes and bilateral 3-day / 90-day clearing—forming the foundation for
-              deterministic C++20 edge telemetry and thermofluidic loops.
+              Home to the Gamified Energy Machine (GEM) stateless pricing overlay and the future GEM
+              Console2028 runtime. Across 515,000+ addressable Lower 48 oil APIs (validated via
+              WellDatabase, ComboCurve, and EIA strips), GEM translates Geology, Engineering, Land,
+              and Legal into living well files backed by first-party quotes and bilateral 3-day /
+              90-day clearing.
             </p>
             <p id="arch-repo-note" class="sans" style="font-size:0.86rem;color:var(--accent);">
-              <strong>Repository Anchor:</strong> <code>gem.html</code> &rarr; Lower 48 API well-file schema, PV10&ndash;PV40 grading logic, and Console2028 modules.
+              <strong>Repository Anchor:</strong> <code>gem.html</code> &rarr; <code>gem-schema.json</code> &amp; <code>gem-archetypes.json</code> commercial underwriting contracts.
             </p>
-            <figure id="arch-figure" class="arch-figure hidden">
-              <img
-                src="assets/anadarko-kagome-pilot.jpg"
-                alt="Anadarko Basin Garvin County Oklahoma 5x5 mile pilot subsurface cutaway showing Deese Group, Simpson Group, en echelon fault boundary, and Kagome Lattice (z=4, L(T)) overlay"
-                width="1024"
-                height="571"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>
-                <strong>Study Plate &bull; Garvin County, OK (Anadarko Basin):</strong>
-                Kagome Lattice (<code>z=4, L(T)</code>) boundary containment model mapped across
-                Deese and Simpson intervals.
-                <a href="#horizon">View full study &darr;</a>
-              </figcaption>
-            </figure>
           </div>
           <div class="spec-box">
             <h4>Core Capabilities</h4>
             <ul id="arch-specs" class="spec-list">
-              <li><strong>515,000 Mapped APIs:</strong> Ever-developing well files graded live on The Helix Price Guide (PV10&ndash;PV40).</li>
+              <li><strong>515,000+ Addressable APIs:</strong> Stateless BYOD overlay via WellDatabase (2018+) &amp; ComboCurve—zero stale database duplication.</li>
               <li><strong>Bilateral 3d / 90d Clearing:</strong> First-party quote verification, 3-day price lock, and 90-day field &amp; NRI audit.</li>
-              <li><strong>Deterministic Telemetry:</strong> Zero-allocation C++20 runtime roadmap for live edge monitoring.</li>
-              <li><strong>Thermofluidic Loops:</strong> Future subsurface heat recovery &amp; localized micro-utility balance.</li>
+              <li><strong>Next-Gen Field Workstations:</strong> Merging visual console ergonomics with the traditional field-gauger role.</li>
+              <li><strong>Deterministic Telemetry:</strong> Zero-allocation C++20 edge monitoring roadmap for live location diagnostics.</li>
             </ul>
           </div>
         </div>
@@ -1996,21 +1985,22 @@
     <!-- Evolution Roadmap -->
     <section id="roadmap">
       <div class="container">
-        <p class="eyebrow">Iteration Roadmap &bull; Built Directly in GitHub</p>
-        <h2>From 2024&ndash;2026 Living Well Files to GEM Console2028</h2>
+        <p class="eyebrow">Iteration Roadmap &bull; Commercial Field Evolution</p>
+        <h2>From Living API Well Files to Next-Generation Field-Gauger Workstations</h2>
         <p class="section-intro">
           GEM develops step by step—starting with verifiable field economics and lower-cost jobs
-          that prove tangible profitability before scaling into larger capital and hardware loops.
+          that prove tangible profitability before scaling into next-generation on-site operating
+          workstations and deterministic edge telemetry.
         </p>
 
         <div class="roadmap-grid">
           <article class="card">
-            <span class="stage-pill live">2024&ndash;2026 &bull; Current Iteration</span>
-            <h3>515,000 Living API Well Files</h3>
+            <span class="stage-pill live">2024&ndash;2026 &bull; Active Commercial</span>
+            <h3>Stateless Lower 48 Clearing Overlay</h3>
             <p>
-              Anchored to The Helix Price Guide (PV10&ndash;PV40)—pairing first-party equipment and
-              supply quotes with plain-language operating plans so buyers, lenders, and field crews
-              clear assets on one independent standard.
+              Anchored to The Helix Price Guide (PV10&ndash;PV40)—pairing WellDatabase lineage,
+              ComboCurve decline validation, EIA monthly strips, and first-party vendor quotes so
+              buyers, lenders, and operators clear assets on one independent standard.
             </p>
           </article>
 
@@ -2019,141 +2009,43 @@
             <h3>Transferable Field Blueprints</h3>
             <p>
               Standardizing proven surface and downhole patterns—heater-treaters, piping, turn-on
-              checklists, and workover diagnostics—so the next generation can steward legacy wells.
+              checklists, and workover diagnostics—so veteran field craft transfers cleanly into
+              documented API well files.
             </p>
           </article>
 
           <article class="card">
-            <span class="stage-pill">Horizon &bull; Conceptual R&amp;D</span>
-            <h3>Downsized Midstream &amp; Console2028</h3>
+            <span class="stage-pill">Future GEM &bull; Workforce &amp; Console2028</span>
+            <h3>Onsite Field-Gauger Workstations</h3>
             <p>
-              Pairing principal-recovered locations with modular site-level processing, digital
-              Energy Libraries, deterministic C++20 edge telemetry, and field-validated downstream
-              optimization.
+              Merging intuitive &ldquo;gaming&rdquo; visual telemetry with the traditional oilfield
+              gauger role—pairing principal-recovered locations with compact on-site operating
+              consoles and deterministic C++20 edge monitoring to encourage next-generation field
+              employment.
             </p>
           </article>
         </div>
 
-        <!-- Future Horizon: Beyond Risk Spreadsheets -->
-        <div id="horizon" class="horizon-panel" aria-label="Future Horizon — Field Geology and Conceptual R&D">
-          <div class="horizon-head">
-            <div>
-              <p class="card-tag" style="margin-bottom:0.25rem;">Beyond Risk Spreadsheets &bull; Field-Grounded Horizon</p>
-              <h3 style="font-size:1.35rem;margin:0;">Subsurface Depth, Downsized Midstream &amp; Energy Libraries</h3>
-            </div>
-            <span class="horizon-badge">Idea Phase &bull; Pending Equipment &amp; Field Validation</span>
-          </div>
-
-          <figure class="horizon-figure">
-            <img
-              src="assets/anadarko-kagome-pilot.jpg"
-              alt="3D subsurface geological cutaway of Garvin County, Oklahoma (5x5 mile pilot, T4N-5N, R3W-4W) in the Anadarko Basin illustrating 0 to 15,000 ft depth, Deese Group, Simpson Group, an en echelon fault boundary, and a Kagome Lattice (z=4, L(T)) conceptual overlay"
-              width="1024"
-              height="571"
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption class="horizon-figcaption">
-              <span>
-                <strong>Garvin County, OK &mdash; Anadarko Basin Subsurface &amp; Lattice Study:</strong>
-                5&times;5 mi conceptual pilot (<code>T4N&ndash;5N, R3W&ndash;4W</code>) illustrating
-                0&ndash;15,000 ft stratigraphic relief across the Deese and Simpson groups, en
-                &eacute;chelon fault boundaries, and Beachwood Research Lab&rsquo;s Kagome Lattice
-                (<code>z=4, L(T)</code>) boundary model.
-              </span>
-              <span class="horizon-fig-tag mono">INDEX 02 &times; INDEX 03 STUDY PLATE</span>
-            </figcaption>
-          </figure>
-
-          <div class="horizon-grid">
-            <div class="horizon-col">
-              <h3>Rooted in Real Basin Geology</h3>
-              <p>
-                Today&rsquo;s immediate priority is funding disciplined, well-by-well field execution
-                through clear fintech-to-industry language. Behind that underwriting discipline sits
-                deep subsurface study across complex multi-zone basins—such as the
-                <strong>Golden Trend of south-central Oklahoma</strong> (western McClain and Garvin
-                counties in the Southeastern embayment of the Anadarko Basin, bounded by the
-                Nemaha&ndash;Pauls Valley uplifts and western Arbuckle Mountains).
-              </p>
-              <p>
-                Across Permian through Ordovician intervals, stratigraphic onlap and fault-block
-                relief reward careful geological study—reminding capital partners that real rocks,
-                real iron, and real physics anchor every financial model.
-              </p>
-
-              <div class="strata-strip">
-                <div class="strata-cell">
-                  <strong>Deese Sandstones</strong>
-                  <span>Pennsylvanian stratigraphic traps lapping onto the Pauls Valley uplift</span>
-                </div>
-                <div class="strata-cell">
-                  <strong>Hunton &amp; Viola</strong>
-                  <span>Devonian/Silurian &amp; Ordovician limestone reservoirs</span>
-                </div>
-                <div class="strata-cell">
-                  <strong>Simpson Group</strong>
-                  <span>Ordovician structural traps across faulted basin blocks</span>
-                </div>
-                <div class="strata-cell">
-                  <strong>Midstream Optimization</strong>
-                  <span>Studying direct, certified upstream-to-downstream pathways</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="horizon-col">
-              <div
-                role="note"
-                aria-label="Epistemic Firewall — Unvalidated Horizon R&D"
-                style="margin-bottom:0.9rem;padding:0.75rem 0.95rem;background-color:var(--surface);border:1px solid var(--border);border-left:3px solid #9a7432;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:0.79rem;line-height:1.5;color:var(--text);"
-              >
-                <strong style="color:#1d3c45;text-transform:uppercase;letter-spacing:0.08em;font-size:0.71rem;">Epistemic Boundary &bull; Horizon R&amp;D Only (SPEC-01 Rev 1.2):</strong>
-                The exploratory concepts below (produced-stream co-products, sulfur isotopes, hydrogeneration,
-                and modular processing) are strictly <strong>quarantined from active commercial GEM underwriting</strong>.
-                Client acquisition models and RBL/institutional credit files rest solely on physical oil/gas cash
-                flows, WellDatabase/ComboCurve validation, and first-party vendor quotes.
-              </div>
-              <h3>Future Processing &amp; Modular Site Concepts</h3>
-              <p>
-                As physical equipment and shipping logistics are validated on live field locations,
-                GEM explores downsizing traditional midstream functions into compact, instrumented
-                field sites where hardware and digital telemetry work hand in hand:
-              </p>
-              <ul class="rd-list">
-                <li>
-                  <strong>Modular Field Pads &amp; Energy Libraries</strong>
-                  Compact on-location sites combining housed field processing equipment, live data
-                  terminals, and Energy Libraries so operators and next-generation teams learn
-                  directly beside active iron.
-                </li>
-                <li>
-                  <strong>Certified Direct-to-Downstream Mineral &amp; Elemental Streams</strong>
-                  Exploratory scientific analysis of commercial co-products from produced streams—including
-                  sulfur isotopes (<code>S-32</code>, <code>S-33</code>, <code>S-34</code>, <code>S-36</code>),
-                  cinnabar / <code>HgS</code>, sodium, and chloride—subject to strict labeling,
-                  certification, and physical field validation.
-                </li>
-                <li>
-                  <strong>In-Line Produced Water, CO&#8322; &amp; Facility Efficiency</strong>
-                  Investigating in-line saltwater hydrogeneration paired with power purchase
-                  agreements, closed-loop CO&#8322; reinjection for carbon energy credits, facility
-                  energy-savings performance contracts, and temperature-specific subsurface laboratories.
-                </li>
-              </ul>
-            </div>
-          </div>
-
+        <!-- Epistemic Firewall: Strict Separation from Horizon R&D -->
+        <div id="horizon" class="horizon-panel" aria-label="Epistemic Firewall — Separate Horizon R&D Specification">
           <div
-            style="margin-top:1.5rem;padding:1rem 1.2rem;background-color:var(--bg);border:1px solid var(--border);border-left:3px solid var(--accent);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.85rem 1.25rem;"
+            style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem 1.5rem;"
           >
-            <div class="sans" style="font-size:0.86rem;color:var(--muted);max-width:62ch;line-height:1.55;">
-              <strong style="color:var(--text);">Open Field Specification &amp; Two-Track Equations:</strong>
-              Inspect the foundational community energy charter, anisotropic Kagome transport
-              equations, delay-bounded C++20 state-space control model, and Open Calibration Log.
+            <div style="max-width:68ch;">
+              <p class="card-tag" style="margin-bottom:0.3rem;">Strict Epistemic Firewall &bull; Commercial vs. Horizon R&amp;D</p>
+              <h3 style="font-size:1.25rem;margin:0 0 0.45rem 0;">Long-Horizon R&amp;D Is Quarantined on <code>spec.html</code></h3>
+              <p style="margin:0;font-size:0.92rem;color:var(--muted);line-height:1.6;">
+                All active Track 01 GEM underwriting, bank RBL credit files, and Single-Asset
+                Blueprints (<a href="sow.html">sow.html</a>) rest <strong>exclusively</strong> on
+                physical oil/gas cash flows, WellDatabase/ComboCurve validation, and first-party
+                vendor quotes. Long-horizon research concepts—including Beachwood Research Lab&rsquo;s
+                Garvin County subsurface lattice study, exploratory produced-stream concepts, and the
+                Open Calibration Log (<code>SPEC-01 Rev 1.2</code>)—are deliberately quarantined off
+                this commercial underwriting page.
+              </p>
             </div>
             <a href="spec.html" class="btn btn-secondary">
-              Open Field Specification &rarr;
+              Inspect Quarantined R&amp;D Spec (<code>spec.html</code>) &rarr;
             </a>
           </div>
         </div>
@@ -2249,7 +2141,7 @@
             }
           ],
           defaults: { bopd: 26.0, mcfd: 0, wti: 82, gas: 3.0, capexK: 536, loe: 14500 },
-          unmanaged: { bopd: 4.5, wti: 82, capexK: 536, loe: 13500 }
+          unmanaged: { bopd: 4.5, mcfd: 0, wti: 82, capexK: 536, loe: 13500 }
         },
         permian: {
           name: "Shallow Shelf Rod & Tubing Reconnect",
@@ -2281,7 +2173,7 @@
             }
           ],
           defaults: { bopd: 15.0, mcfd: 25, wti: 82, gas: 3.0, capexK: 480, loe: 11500 },
-          unmanaged: { bopd: 2.5, wti: 82, capexK: 480, loe: 10500 }
+          unmanaged: { bopd: 2.5, mcfd: 0, wti: 82, capexK: 480, loe: 10500 }
         },
         appalachia: {
           name: "Legacy Stripper Turn-On Revival",
@@ -2292,7 +2184,7 @@
           validationRole: "Repeatable Multi-Well Template",
           fieldTask: "Inspect valves, swab fluid, restart flow",
           fieldIron: "2\" master valves, gauges, swab cups",
-          fieldOutcome: "Idle cluster returned to steady sales",
+          fieldOutcome: "8.0 Net BOPD + 15 MCFD steady sales",
           wrenchNote:
             "Assets written off as generational liabilities often only lack an operator who knows how to safely inspect a valve, clear fluid load, and listen to the well.",
           bom: [
@@ -2312,8 +2204,8 @@
               source: "Source: Verified Field Transfer Log"
             }
           ],
-          defaults: { bopd: 6.5, mcfd: 15, wti: 82, gas: 3.0, capexK: 310, loe: 8800 },
-          unmanaged: { bopd: 1.5, wti: 82, capexK: 310, loe: 8200 }
+          defaults: { bopd: 8.0, mcfd: 15, wti: 82, gas: 3.0, capexK: 415, loe: 6500 },
+          unmanaged: { bopd: 1.5, mcfd: 0, wti: 82, capexK: 415, loe: 6200 }
         },
         gulf: {
           name: "Immediate-Pay Portfolio Anchor",
@@ -2345,7 +2237,7 @@
             }
           ],
           defaults: { bopd: 52.0, mcfd: 85, wti: 82, gas: 3.0, capexK: 2200, loe: 35000 },
-          unmanaged: { bopd: 10.0, wti: 82, capexK: 2200, loe: 32000 }
+          unmanaged: { bopd: 10.0, mcfd: 0, wti: 82, capexK: 2200, loe: 32000 }
         }
       };
 
@@ -2356,52 +2248,53 @@
           body: "Publishes The Helix Price Guide (PV10–PV40) and the Bilateral 3-Day Price Lock / 90-Day Field & NRI Validation Protocol that keep GEM grounded in reproducible functional math. Assets clear across Beta One (≤12 mo), Beta Two (12–24 mo), and RBL (24–60 mo) bands so remaining reserves operate free of capital drag.",
           repo: "Repository Anchor: index.html → The Helix Price Guide (PV10–PV40) & bilateral clearing protocol.",
           specs: [
-            ["The Helix Price Guide:", "PV10–PV40 payback-velocity bands from Beta One (≤12 mo) to 60-month ceiling."],
+            ["The Helix Price Guide:", "PV10–PV40 clearing bands from Beta One (≤12 mo) to 60-month ceiling."],
             ["Bilateral 3d / 90d Clearing:", "3-day objective price lock paired with 90-day field & NRI validation."],
             ["Portfolio Staging:", "Combining immediate-pay anchors with high-probability field revivals."],
             ["Energy For Everyone:", "Clear public commentary demystifying energy finance and M&A."]
           ]
         },
         research: {
-          tag: "Index 02 • Theoretical & Applied Research",
-          heading: "Beachwood Research Lab",
-          body: "Develops the formal models and verifiable data lineage supporting Beachwood's long-term systems architecture—from technical monographs to physics-informed computation and deterministic reasoning.",
-          repo: "Repository Anchor: technical monographs & verifiable lineage architecture.",
+          tag: "Index 02 • Quarantined Horizon R&D (spec.html)",
+          heading: "Beachwood Research Lab (Walled Off From Commercial GEM)",
+          body: "Strictly quarantined from active Track 01 underwriting under SPEC-01 Rev 1.2. All exploratory physics heuristics, subsurface lattice studies, and the Open Calibration Log (CAL-000–CAL-003) live exclusively on spec.html and never enter commercial deal math.",
+          repo: "Repository Anchor: spec.html → SPEC-01 Rev 1.2 Open Field Specification & Calibration Log.",
           specs: [
-            ["Monograph Series:", "Quantum Helix Research technical papers (through Paper 010)."],
-            ["Lattice & Boundary Models:", "Kagome geometry, containment stability, and noise control."],
-            ["Deterministic Logic:", "Spiking neural networks with reproducible reasoning."],
-            ["Data Lineage:", "Ensuring every mapped API well file traces cleanly to verifiable inputs."]
+            ["Strict Epistemic Firewall:", "Zero unvalidated lab heuristics are ever used in client underwriting."],
+            ["Open Calibration Log:", "Public falsification discipline (CAL-000 through CAL-003) on spec.html."],
+            ["Track 02 Compute Bridge:", "Separate fixed-scope industrial commercialization for frontier-compute teams."],
+            ["Dedicated Contact:", "qhr@beachwoodquantum.com (walled off from Mandate Desk underwriting)."]
           ]
         },
         systems: {
-          tag: "Index 03 • Edge & Hardware Systems",
+          tag: "Index 03 • Commercial Pricing Overlay & Field Systems",
           heading: "Beachwood Systems & The GEM Platform",
-          body: "Home to the Gamified Energy Machine (GEM) API directory and the future GEM Console2028 runtime. In its 2024–2026 iteration, GEM maps 515,000 Lower 48 oil assets into living well files graded on The Helix Price Guide (PV10–PV40) and backed by first-party quotes and bilateral 3-day / 90-day clearing—forming the foundation for deterministic C++20 edge telemetry and thermofluidic loops.",
-          repo: "Repository Anchor: gem.html → Lower 48 API well-file schema, PV10–PV40 grading logic, and Console2028 modules.",
+          body: "Home to the Gamified Energy Machine (GEM) stateless pricing overlay and the future GEM Console2028 runtime. Across 515,000+ addressable Lower 48 oil APIs (validated via WellDatabase, ComboCurve, and EIA strips), GEM translates Geology, Engineering, Land, and Legal into living well files backed by first-party quotes and bilateral 3-day / 90-day clearing.",
+          repo: "Repository Anchor: gem.html → gem-schema.json & gem-archetypes.json commercial underwriting contracts.",
           specs: [
-            ["515,000 Mapped APIs:", "Ever-developing well files graded live on The Helix Price Guide (PV10–PV40)."],
+            ["515,000+ Addressable APIs:", "Stateless BYOD overlay via WellDatabase (2018+) & ComboCurve—zero stale database duplication."],
             ["Bilateral 3d / 90d Clearing:", "First-party quote verification, 3-day price lock, and 90-day field & NRI audit."],
-            ["Deterministic Telemetry:", "Zero-allocation C++20 runtime roadmap for live edge monitoring."],
-            ["Thermofluidic Loops:", "Future subsurface heat recovery & localized micro-utility balance."]
+            ["Next-Gen Field Workstations:", "Merging visual console ergonomics with the traditional field-gauger role."],
+            ["Deterministic Telemetry:", "Zero-allocation C++20 edge monitoring roadmap for live location diagnostics."]
           ]
         },
         ecosystem: {
-          tag: "Index 04 • Foundational Ecosystem",
+          tag: "Index 04 • Foundational Ecosystem & Workforce",
           heading: "Beachwood Foundational Ecosystem",
-          body: "Focuses on practical energy literacy, hands-on training workstations, and generational stewardship—ensuring veteran field knowledge transfers cleanly to the next generation in both digital and physical environments.",
-          repo: "Repository Anchor: Energy Library, operational workstations, and Astaria materials.",
+          body: "Focuses on practical energy literacy, next-generation onsite field-gauger workstations, and generational craft stewardship—helping new operators reconnect surface iron to subsurface economics.",
+          repo: "Repository Anchor: spec.html#charter → Community Energy Charter & field workstation literacy.",
           specs: [
-            ["Generational Literacy:", "Practical guides helping new operators reconnect surface to subsurface."],
-            ["Operational Workstations:", "Tech-forward field and learning workstations."],
-            ["Energy Library:", "Plain-language reference archive accessible beyond industry insiders."],
-            ["Astaria Artifacts:", "Bilingual scroll and classroom educational materials."]
+            ["Generational Literacy:", "Plain-language guides helping new operators understand Geology, Engineering, Land, and Legal."],
+            ["Onsite Field-Gauger Workstations:", "Visual operating consoles designed to attract next-generation field talent."],
+            ["Energy Library:", "Plain-language reference archive accessible beyond legacy industry silos."],
+            ["Workforce Continuity:", "Capturing veteran field craft before retirement drains operational know-how."]
           ]
         }
       };
 
       let currentAssetKey = "heater";
       let currentLens = "unified";
+      let isStressMode = false;
 
       const sliderBopd = document.getElementById("slider-bopd");
       const sliderWti = document.getElementById("slider-wti");
@@ -2475,7 +2368,7 @@
             cls: "rust",
             note: monthlyNoi <= 0
               ? "Negative Monthly NOI · Liability Tail (Non-Clearing)"
-              : "Exceeds 60m Full Principal Recovery Ceiling (PV10–PV14)"
+              : "Exceeds 60m Principal Ceiling (Stage 1 Non-Clear)"
           };
         }
         if (payback <= 12.0) {
@@ -2485,7 +2378,7 @@
             label: `PV${pv} · Beta One`,
             pill: `PV${pv} · B1`,
             cls: "teal",
-            note: "Beta One (PV37–PV40) · ≤12m Recovery"
+            note: "Stage 1 Payout Screen (≤12m) · Stage 2 DCF certifies IRR"
           };
         }
         if (payback <= 24.0) {
@@ -2495,7 +2388,7 @@
             label: `PV${pv} · Beta Two`,
             pill: `PV${pv} · B2`,
             cls: "amber",
-            note: "Beta Two (PV25–PV36) · 12–24m Scale Band"
+            note: "Stage 1 Payout Screen (12–24m) · Stage 2 DCF certifies IRR"
           };
         }
         const pv = Math.max(15, Math.min(24, Math.round(24 - ((payback - 24) / 36) * 9)));
@@ -2504,7 +2397,7 @@
           label: `PV${pv} · RBL Band`,
           pill: `PV${pv} · RBL`,
           cls: "",
-          note: "RBL Bank Grade (PV15–PV24) · 24–60m Band"
+          note: "Stage 1 Payout Screen (24–60m) · Stage 2 DCF certifies IRR"
         };
       }
 
@@ -2514,12 +2407,14 @@
         const wti = Number(sliderWti.value);
         const capexK = Number(sliderCapex.value);
         const loe = Number(sliderLoe.value);
-        const mcfd = asset.defaults.mcfd || 0;
+        const mcfd = isStressMode ? (asset.unmanaged.mcfd || 0) : (asset.defaults.mcfd || 0);
         const gasPrice = asset.defaults.gas || 3.0;
 
         const totalCapex = capexK * 1000;
-        const monthlyGross = bopd * 30.4 * wti + mcfd * 30.4 * gasPrice;
-        const monthlyNoi = monthlyGross - loe;
+        const monthlyNetRev = bopd * 30.4 * wti + mcfd * 30.4 * gasPrice;
+        const monthlyNoi = monthlyNetRev - loe;
+        const loeRatio = monthlyNetRev > 0 ? loe / monthlyNetRev : 1.0;
+        const highLoeWarning = monthlyNoi > 0 && loeRatio > 0.45;
         const payback = monthlyNoi > 0 ? totalCapex / monthlyNoi : null;
         const clearsCeiling = monthlyNoi > 0 && payback !== null && payback <= 60.0;
         const freeWindow = clearsCeiling ? Math.max(0, 60 - payback) : 0;
@@ -2527,7 +2422,7 @@
         const helixBand = gradeHelixBand(payback, monthlyNoi);
 
         let statusClass = "teal";
-        let statusNote = "BETA ONE CLEAR • Post-payback cash flow";
+        let statusNote = "BETA ONE SCREEN • Stage 2 ComboCurve DCF Ready";
         let readiness = "WellDatabase + ComboCurve Ready";
 
         if (monthlyNoi <= 0) {
@@ -2538,13 +2433,17 @@
           statusClass = "rust";
           statusNote = "NON-CLEARING • Re-trade basis or walk";
           readiness = "Fails 60m Principal Ceiling";
+        } else if (highLoeWarning) {
+          statusClass = "amber";
+          statusNote = "HIGH LOE (>45% REV) • Stage 2 decline DCF required";
+          readiness = "Flagged — High Fixed-LOE Decline Sensitivity";
         } else if (payback > 24.0) {
           statusClass = "amber";
-          statusNote = "RBL CLEARING • Inside 60m borrowing-base ceiling";
+          statusNote = "RBL SCREEN • Inside 60m ceiling (Stage 2 DCF req.)";
           readiness = "Stage 2 Blueprint & RBL Audit Ready";
         } else if (payback > 12.0) {
           statusClass = "amber";
-          statusNote = "BETA TWO CLEAR • 12–24m strategic scale band";
+          statusNote = "BETA TWO SCREEN • 12–24m strategic scale band";
           readiness = "Stage 2 Decline & BOM Verification Ready";
         }
 
@@ -2557,8 +2456,10 @@
           capexK,
           totalCapex,
           loe,
-          monthlyGross,
+          monthlyNetRev,
           monthlyNoi,
+          loeRatio,
+          highLoeWarning,
           payback,
           clearsCeiling,
           freeWindow,
@@ -2672,14 +2573,16 @@
 
         kpiGrade.textContent = m.helixBand.label;
         kpiGrade.className = "kpi-value mono" + (m.helixBand.cls ? " " + m.helixBand.cls : "");
-        kpiGradeNote.textContent = m.helixBand.note;
+        kpiGradeNote.textContent = m.highLoeWarning
+          ? "High LOE (>45% Net Rev) · Stage 2 decline DCF mandatory"
+          : m.helixBand.note;
 
         const noiRounded = Math.round(m.monthlyNoi);
         kpiProb.textContent = `${noiRounded < 0 ? "-" : ""}$${Math.abs(noiRounded).toLocaleString()} / mo`;
         kpiProb.className = "kpi-value mono " + (m.monthlyNoi > 0 ? "teal" : "rust");
         kpiProbNote.textContent = m.monthlyNoi > 0
-          ? `Gross $${Math.round(m.monthlyGross).toLocaleString()}/mo less $${m.loe.toLocaleString()} LOE/SWD`
-          : "Fixed LOE/SWD exceeds wellhead revenue";
+          ? `Net Rev $${Math.round(m.monthlyNetRev).toLocaleString()}/mo less $${m.loe.toLocaleString()} LOE/SWD`
+          : "Fixed LOE/SWD exceeds wellhead net revenue";
 
         const pill = document.getElementById("pill-" + currentAssetKey);
         if (pill) pill.textContent = m.helixBand.pill;
@@ -2718,22 +2621,22 @@
         fieldReadiness.textContent = m.readiness;
 
         const step1 = m.monthlyNoi > 0 && m.clearsCeiling;
-        const step2 = step1 && m.bopd >= 5;
-        const step3 = step1 && step2 && m.sixtyMonthSurplus > 0;
+        const step2 = false;
+        const step3 = false;
 
         [
-          ["step-quotes", step1],
-          ["step-turnon", step2],
-          ["step-scale", step3]
-        ].forEach(([id, ok]) => {
+          ["step-quotes", step1, step1 ? "SCREEN PASS" : "BLOCKED"],
+          ["step-turnon", step2, "STAGE 2"],
+          ["step-scale", step3, "PENDING"]
+        ].forEach(([id, ok, lbl]) => {
           const el = document.getElementById(id);
           el.classList.toggle("unlocked", ok);
-          el.querySelector(".transfer-status").textContent = ok ? "VERIFIED" : "PENDING";
+          el.querySelector(".transfer-status").textContent = lbl;
         });
 
         if (execDecision) {
           execDecision.textContent = m.clearsCeiling
-            ? `CLEARS · ${m.helixBand.label} (${m.payback.toFixed(1)} mo | ${fmtUsdCompact(m.sixtyMonthSurplus)} 60m)`
+            ? `CLEARS STAGE 1 · ${m.helixBand.label} (${m.payback.toFixed(1)} mo | ${fmtUsdCompact(m.sixtyMonthSurplus)} 60m)`
             : `NON-CLEARING · ${m.helixBand.label} (Re-Trade or Walk)`;
         }
         if (execWedge) {
@@ -2744,6 +2647,7 @@
         if (execJsonBlock) {
           const execPayload = {
             schema_ref: "https://beachwoodquantum.com/gem-schema.json",
+            schema_version: "1.1.0",
             counterparty: "The Beachwood Helix Corporation",
             epistemic_tier: "commercial_bankable",
             validation_lineage: "WellDatabase (2018+ regulatory) | ComboCurve (engineering) | U.S. EIA monthly strip",
@@ -2756,16 +2660,19 @@
               monthly_loe_swd_taxes_usd: m.loe
             },
             stage1_outputs: {
+              monthly_net_revenue_pre_loe_usd: Number(m.monthlyNetRev.toFixed(2)),
               monthly_noi_usd: Number(m.monthlyNoi.toFixed(2)),
               payback_months: m.payback === null ? null : Number(m.payback.toFixed(1)),
               sixty_month_net_surplus_usd: Number(m.sixtyMonthSurplus.toFixed(2)),
               clears_60m_ceiling: m.clearsCeiling,
-              helix_band: m.helixBand.label
+              stage1_indicative_pv_band_score: m.helixBand.pv,
+              helix_band: m.helixBand.label,
+              high_loe_decline_warning: m.highLoeWarning
             },
             clearing_gates: {
-              gate_01_3d_price_lock: step1 ? "VERIFIED" : "PENDING",
-              gate_02_90d_field_nri_psa: step2 ? "VERIFIED" : "PENDING",
-              gate_03_clearing_close: step3 ? "VERIFIED" : "PENDING"
+              gate_01_3d_price_lock: step1 ? "VERIFIED" : "BLOCKED",
+              gate_02_90d_field_nri_psa: "PENDING",
+              gate_03_clearing_close: "PENDING"
             },
             recommended_entry_wedge: m.clearsCeiling
               ? "Engagement 02: Single-Asset Strategic Blueprint ($5,000 fixed, 48h, zero tail, 100% credit to Charter within 30d)"
@@ -2784,6 +2691,7 @@
       }
 
       function loadAssetDefaults(key) {
+        isStressMode = false;
         const d = ASSETS[key].defaults;
         sliderBopd.value = d.bopd;
         sliderWti.value = d.wti;
@@ -2860,11 +2768,15 @@
 
       // Sliders
       [sliderBopd, sliderWti, sliderCapex, sliderLoe].forEach((el) => {
-        el.addEventListener("input", updateUI);
+        el.addEventListener("input", function () {
+          isStressMode = false;
+          updateUI();
+        });
       });
 
       // Quick contrast buttons (Negative-Value Tail Stress vs. Restored GEM Well Plan)
       document.getElementById("btn-neglect").addEventListener("click", function () {
+        isStressMode = true;
         const u = ASSETS[currentAssetKey].unmanaged;
         sliderBopd.value = u.bopd;
         sliderWti.value = u.wti;
@@ -2885,7 +2797,6 @@
       const archBody = document.getElementById("arch-body");
       const archRepoNote = document.getElementById("arch-repo-note");
       const archSpecs = document.getElementById("arch-specs");
-      const archFigure = document.getElementById("arch-figure");
 
       function selectArchLayer(layerKey) {
         const data = LAYERS[layerKey];
@@ -2904,10 +2815,6 @@
         archSpecs.innerHTML = data.specs
           .map(([title, desc]) => `<li><strong>${title}</strong> ${desc}</li>`)
           .join("");
-
-        if (archFigure) {
-          archFigure.classList.toggle("hidden", layerKey !== "research");
-        }
       }
 
       archTabs.forEach((tab) => {
@@ -2948,8 +2855,8 @@
 
       Object.keys(ASSETS).forEach((key) => {
         const d = ASSETS[key].defaults;
-        const gross = d.bopd * 30.4 * d.wti + (d.mcfd || 0) * 30.4 * (d.gas || 3.0);
-        const noi = gross - d.loe;
+        const netRev = d.bopd * 30.4 * d.wti + (d.mcfd || 0) * 30.4 * (d.gas || 3.0);
+        const noi = netRev - d.loe;
         const pb = noi > 0 ? (d.capexK * 1000) / noi : null;
         const b = gradeHelixBand(pb, noi);
         const pillEl = document.getElementById("pill-" + key);

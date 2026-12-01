@@ -1,12 +1,12 @@
 {
   "canonical_url": "https://beachwoodquantum.com/gem-archetypes.json",
-  "schema_ref": "https://beachwoodquantum.com/gem-schema.json",
-  "schema_version": "1.0.0",
+  "well_file_schema": "https://beachwoodquantum.com/gem-schema.json",
+  "schema_version": "1.1.0",
   "last_verified": "2026-12-01",
-  "architecture_note": "Anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client deals use live regulatory feeds (WellDatabase partnership since 2018), decline-curve validation (ComboCurve), EIA monthly commodity pricing, and verified first-party field BOM quotes—never duplicated stale production warehouses.",
+  "architecture_note": "Four anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client engagements evaluate target packages across 515,000+ addressable Lower 48 APIs via live regulatory feeds (WellDatabase partnership since 2018), decline-curve validation (ComboCurve), U.S. EIA monthly commodity strips, and verified first-party field BOM quotes—never duplicated stale production warehouses and never a 515k-row public bulk download.",
   "origin_and_four_silo_unification": {
     "catalyst": "Originated in Oklahoma City across private-equity-backed STACK asset cycles where Geology and Engineering did not speak the same language, and Land and Legal sat outside the technical conversation entirely. As PE teams repeatedly built and flipped assets, newly capitalized industry insiders needed to understand the full upstream machine at once.",
-    "why_gamified": "Explain in money (PV10-PV40 clearing math, first-party BOM, >75% NRI / Operated WI velocity) and explain in pictures (subsurface strata, living API well files, 60-month recovery curves) so every stakeholder sees how disciplined capital cycles compound.",
+    "why_gamified": "Explain in money (PV10-PV40 clearing math, first-party BOM, >75% NRI / Operated WI velocity) and explain in pictures (living API well files, 60-month recovery curves, and next-generation visual field-gauger workstations) so every stakeholder sees how disciplined capital cycles compound.",
     "four_unified_silos": {
       "geology": "Subsurface strata, structural traps, and reservoir boundaries rendered visually in living API files.",
       "engineering": "ComboCurve decline curves, artificial lift, and first-party workover BOM quotes tied to daily barrels and LOE/SWD reality.",
@@ -15,8 +15,9 @@
     }
   },
   "stage1_formula": {
-    "monthly_gross_revenue_usd": "(net_bopd * 30.4 * realized_wti_usd_bbl) + (net_mcfd * 30.4 * realized_gas_usd_mcf)",
-    "monthly_noi_usd": "monthly_gross_revenue_usd - monthly_loe_swd_taxes_usd",
+    "scope_disclaimer": "Stage 1 computes an undiscounted flat-rate screening payout (30.4 days/mo, zero decline). Full Stage 2 underwriting (Engagement 02, $5,000 / 48-hr Blueprint) runs ComboCurve decline-curve DCF (Di, b, Dmin), WI cost vs. NRI revenue splits, gas/NGL shrink & gathering deducts, variable vs. fixed LOE/SWD, and P&A/ARO schedules under conservative bank price decks.",
+    "monthly_net_revenue_pre_loe_usd": "(net_bopd * 30.4 * realized_wti_usd_bbl) + (net_mcfd * 30.4 * realized_gas_usd_mcf)",
+    "monthly_noi_usd": "monthly_net_revenue_pre_loe_usd - monthly_loe_swd_taxes_usd",
     "total_capital_basis_usd": "acquisition_basis_usd + first_party_workover_bom_usd",
     "payback_months": "total_capital_basis_usd / monthly_noi_usd (null if monthly_noi_usd <= 0)",
     "sixty_month_net_surplus_usd": "(monthly_noi_usd * 60) - total_capital_basis_usd"
@@ -29,7 +30,7 @@
   },
   "archetypes": [
     {
-      "schema_version": "1.0.0",
+      "schema_version": "1.1.0",
       "epistemic_tier": "commercial_bankable",
       "asset_id": "heater",
       "name": "Surface Heater-Treater Development Plan",
@@ -67,16 +68,18 @@
       ],
       "stage1_outputs": {
         "total_capital_basis_usd": 536000,
-        "monthly_gross_revenue_usd": 64812.8,
+        "monthly_net_revenue_pre_loe_usd": 64812.8,
         "monthly_noi_usd": 50312.8,
         "payback_months": 10.7,
         "sixty_month_net_surplus_usd": 2482768.0,
         "clears_60m_ceiling": true,
-        "helix_pv_grade": 38,
-        "helix_band": "Beta One (PV37-PV40)"
+        "stage1_indicative_pv_band_score": 38,
+        "helix_band": "Beta One (PV37-PV40)",
+        "stage2_10yr_10pct_decline_irr_pct": 156.6
       },
       "unmanaged_stress_case": {
         "net_bopd": 4.5,
+        "net_mcfd": 0.0,
         "monthly_loe_swd_taxes_usd": 13500,
         "monthly_noi_usd": -2282.4,
         "sixty_month_net_surplus_usd": -672944.0,
@@ -85,8 +88,8 @@
       },
       "clearing_gates": {
         "gate_01_3d_price_lock": "VERIFIED",
-        "gate_02_90d_field_nri_psa": "VERIFIED",
-        "gate_03_clearing_close": "VERIFIED"
+        "gate_02_90d_field_nri_psa": "PENDING",
+        "gate_03_clearing_close": "PENDING"
       },
       "validation_lineage": {
         "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
@@ -96,7 +99,7 @@
       }
     },
     {
-      "schema_version": "1.0.0",
+      "schema_version": "1.1.0",
       "epistemic_tier": "commercial_bankable",
       "asset_id": "permian",
       "name": "Shallow Shelf Rod & Tubing Reconnect",
@@ -134,18 +137,28 @@
       ],
       "stage1_outputs": {
         "total_capital_basis_usd": 480000,
-        "monthly_gross_revenue_usd": 39672.0,
+        "monthly_net_revenue_pre_loe_usd": 39672.0,
         "monthly_noi_usd": 28172.0,
         "payback_months": 17.0,
         "sixty_month_net_surplus_usd": 1210320.0,
         "clears_60m_ceiling": true,
-        "helix_pv_grade": 31,
-        "helix_band": "Beta Two (PV25-PV36)"
+        "stage1_indicative_pv_band_score": 31,
+        "helix_band": "Beta Two (PV25-PV36)",
+        "stage2_10yr_10pct_decline_irr_pct": 69.4
+      },
+      "unmanaged_stress_case": {
+        "net_bopd": 2.5,
+        "net_mcfd": 0.0,
+        "monthly_loe_swd_taxes_usd": 10500,
+        "monthly_noi_usd": -4268.0,
+        "sixty_month_net_surplus_usd": -736080.0,
+        "opportunity_status": "non_clearing_negative_value",
+        "note": "Parted rod string and shut-in gas sales leave fixed LOE uncovered, driving negative monthly NOI."
       },
       "clearing_gates": {
         "gate_01_3d_price_lock": "VERIFIED",
-        "gate_02_90d_field_nri_psa": "VERIFIED",
-        "gate_03_clearing_close": "VERIFIED"
+        "gate_02_90d_field_nri_psa": "PENDING",
+        "gate_03_clearing_close": "PENDING"
       },
       "validation_lineage": {
         "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
@@ -155,7 +168,7 @@
       }
     },
     {
-      "schema_version": "1.0.0",
+      "schema_version": "1.1.0",
       "epistemic_tier": "commercial_bankable",
       "asset_id": "appalachia",
       "name": "Legacy Stripper Turn-On Revival",
@@ -164,15 +177,15 @@
       "production_type": "oil_and_associated_gas",
       "opportunity_status": "market_priced",
       "stage1_inputs": {
-        "net_bopd": 6.5,
+        "net_bopd": 8.0,
         "net_mcfd": 15.0,
         "nri_decimal": 0.80,
         "wi_decimal": 1.00,
         "realized_wti_usd_bbl": 82.0,
         "realized_gas_usd_mcf": 3.0,
-        "acquisition_basis_usd": 292000,
+        "acquisition_basis_usd": 397000,
         "first_party_workover_bom_usd": 18000,
-        "monthly_loe_swd_taxes_usd": 8800
+        "monthly_loe_swd_taxes_usd": 6500
       },
       "first_party_bom": [
         {
@@ -192,19 +205,29 @@
         }
       ],
       "stage1_outputs": {
-        "total_capital_basis_usd": 310000,
-        "monthly_gross_revenue_usd": 17571.2,
-        "monthly_noi_usd": 8771.2,
-        "payback_months": 35.3,
-        "sixty_month_net_surplus_usd": 216272.0,
+        "total_capital_basis_usd": 415000,
+        "monthly_net_revenue_pre_loe_usd": 21310.4,
+        "monthly_noi_usd": 14810.4,
+        "payback_months": 28.0,
+        "sixty_month_net_surplus_usd": 473624.0,
         "clears_60m_ceiling": true,
-        "helix_pv_grade": 21,
-        "helix_band": "RBL Bank Grade (PV15-PV24)"
+        "stage1_indicative_pv_band_score": 23,
+        "helix_band": "RBL Bank Grade (PV15-PV24)",
+        "stage2_10yr_10pct_decline_irr_pct": 27.9
+      },
+      "unmanaged_stress_case": {
+        "net_bopd": 1.5,
+        "net_mcfd": 0.0,
+        "monthly_loe_swd_taxes_usd": 6200,
+        "monthly_noi_usd": -2460.8,
+        "sixty_month_net_surplus_usd": -562648.0,
+        "opportunity_status": "non_clearing_negative_value",
+        "note": "Fluid-loaded stripper cluster left unswabbed falls into negative monthly NOI and orphan-plugging drag."
       },
       "clearing_gates": {
         "gate_01_3d_price_lock": "VERIFIED",
-        "gate_02_90d_field_nri_psa": "VERIFIED",
-        "gate_03_clearing_close": "VERIFIED"
+        "gate_02_90d_field_nri_psa": "PENDING",
+        "gate_03_clearing_close": "PENDING"
       },
       "validation_lineage": {
         "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
@@ -214,7 +237,7 @@
       }
     },
     {
-      "schema_version": "1.0.0",
+      "schema_version": "1.1.0",
       "epistemic_tier": "commercial_bankable",
       "asset_id": "gulf",
       "name": "Immediate-Pay Portfolio Anchor",
@@ -252,18 +275,28 @@
       ],
       "stage1_outputs": {
         "total_capital_basis_usd": 2200000,
-        "monthly_gross_revenue_usd": 137377.6,
+        "monthly_net_revenue_pre_loe_usd": 137377.6,
         "monthly_noi_usd": 102377.6,
         "payback_months": 21.5,
         "sixty_month_net_surplus_usd": 3942656.0,
         "clears_60m_ceiling": true,
-        "helix_pv_grade": 27,
-        "helix_band": "Beta Two (PV25-PV36)"
+        "stage1_indicative_pv_band_score": 27,
+        "helix_band": "Beta Two (PV25-PV36)",
+        "stage2_10yr_10pct_decline_irr_pct": 48.2
+      },
+      "unmanaged_stress_case": {
+        "net_bopd": 10.0,
+        "net_mcfd": 0.0,
+        "monthly_loe_swd_taxes_usd": 32000,
+        "monthly_noi_usd": -7072.0,
+        "sixty_month_net_surplus_usd": -2624320.0,
+        "opportunity_status": "non_clearing_negative_value",
+        "note": "Severe choke/separator neglect with curtailed gas sales drops Monthly NOI to -$7,072/mo."
       },
       "clearing_gates": {
         "gate_01_3d_price_lock": "VERIFIED",
-        "gate_02_90d_field_nri_psa": "VERIFIED",
-        "gate_03_clearing_close": "VERIFIED"
+        "gate_02_90d_field_nri_psa": "PENDING",
+        "gate_03_clearing_close": "PENDING"
       },
       "validation_lineage": {
         "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
@@ -275,14 +308,14 @@
   ],
   "empirical_closed_clearing_benchmark": {
     "benchmark_name": "50 Gross BOPD Common-Expense Closed-Transaction Clearing Benchmark",
-    "validation_standard": "Calibrated against executed purchase closings under The Beachwood Helix Corporation pricing model (counterparty-blind; zero PII).",
+    "validation_standard": "Calibrated against executed purchase closings under The Beachwood Helix Corporation pricing model (counterparty-blind; zero PII). Decline check reflects a mature conventional 10%/yr effective annual exponential decline; hyperbolic tight-rock wells are modeled separately in Stage 2 ComboCurve DCF.",
     "gross_bopd": 50.0,
     "baseline_nri_decimal": 0.75,
     "baseline_net_bopd": 37.5,
     "calibrated_listing_price_usd": 1935639.75,
     "price_per_gross_bopd_usd": 38712.80,
     "price_per_net_bopd_usd": 51617.06,
-    "common_expense_assumption": "Normal lease operating expense ($10,000/mo illustrative LOE + 7.1% severance/ad valorem taxes) with no uneconomic water-trucking feature.",
+    "common_expense_assumption": "Normal lease operating expense ($10,000/mo illustrative fixed LOE + 7.1% severance/ad valorem taxes) with no uneconomic water-trucking feature.",
     "stage2_decline_validation_10pct_annual": [
       {
         "realized_wti_usd_bbl": 70.0,
@@ -306,8 +339,8 @@
         "listing_pct_of_10yr_pv10": 53.5
       }
     ],
-    "ownership_and_governance_rule": "NRI above 75% yields ~2.0x-2.14x linear operating leverage on 60-month net surplus because 100% WI absorbs fixed LOE; pairing >75% NRI with Operated WI control (removing non-technical outside AFE/ballot approval lag) shortens reinvestment cycles (e.g., 38.6 mo at 75% NRI + 6m lag to 27.5 mo at 85% NRI + 0m lag) and unlocks exponential capital-velocity compounding (2.94x to 4.53x over 60 months).",
-    "uneconomic_feature_disqualifier": "Extreme non-productive operating drag—such as 20,000+ bbl/month trucked saltwater ($50,000-$70,000/mo at $2.50-$3.50/bbl)—erases 67%-94% of Monthly NOI and flags the asset non-clearing."
+    "ownership_and_governance_rule": "At a fixed gross well acquisition price ($/gross BOPD seller basis), NRI above 75% yields ~2.0x-2.14x linear operating leverage on 60-month net surplus because 100% WI absorbs fixed LOE; at constant $/net BOPD pricing, pure fixed-LOE operating leverage is ~1.27x. In both pricing regimes, pairing >75% NRI with Operated WI control removes non-technical outside AFE/ballot approval lag—an illustrative frictionless reinvestment model shows shortening cycles from 38.6 mo (75% NRI + 6m lag) to 27.5 mo (85% NRI + 0m lag) compounds theoretical 60-month velocity from 2.94x to 4.53x (pre-tax, pre-G&A).",
+    "uneconomic_feature_disqualifier": "Extreme non-productive operating drag—such as 20,000+ bbl/month trucked saltwater ($50,000-$70,000/mo at $2.50-$3.50/bbl)—erases 67%-94% of Monthly NOI at $80 WTI (and >100% at $70-$75 WTI) and flags the asset non-clearing."
   },
   "commercial_handoff": {
     "standalone_sow_url": "https://beachwoodquantum.com/sow.html",

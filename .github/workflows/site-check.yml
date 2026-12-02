@@ -173,7 +173,7 @@ jobs:
               errors.append(f"sitemap.xml invalid XML: {exc}")
 
           # 3. Load HTML DOM IDs and enforce JSON-LD + alternate discovery links on all core pages
-          core_pages = ["index.html", "gem.html", "agreement.html", "sow.html", "spec.html"]
+          core_pages = ["index.html", "commercialization.html", "about.html", "gem.html", "agreement.html", "sow.html", "spec.html"]
           dom_ids = {}
           html_bodies = {}
           for page in core_pages:
@@ -242,7 +242,8 @@ jobs:
               llms_full = open("llms-full.txt", encoding="utf-8").read()
               for e in engs:
                   price_str = f"${e['price_usd']:,}"
-                  for fname, text in [("index.html", html_bodies["index.html"]), ("llms.txt", llms_txt), ("llms-full.txt", llms_full)]:
+                  page_target = "commercialization.html" if e["id"] in {"04", "05"} else "index.html"
+                  for fname, text in [(page_target, html_bodies[page_target]), ("llms.txt", llms_txt), ("llms-full.txt", llms_full)]:
                       if price_str not in text:
                           errors.append(f"Price parity drift: {price_str} (Engagement {e['id']}) missing from {fname}")
 
@@ -304,22 +305,25 @@ jobs:
                   if abs(bench["calibrated_listing_price_usd"] / bench["baseline_net_bopd"] - bench["price_per_net_bopd_usd"]) > 0.02:
                       errors.append("gem-archetypes.json: benchmark $/net BOPD mismatch")
 
-          # 5b. Enforce commercial epistemic firewall, CAD SVG plates, twitter:image & zero orphan assets
+          # 5b. Enforce commercial epistemic firewall, Persona A surface hygiene, CAD SVG plates, twitter:image & zero orphan assets
           gem_html_low = html_bodies["gem.html"].lower()
           for bleed in ["anadarko-kagome-pilot.jpg", "cinnabar", "s-32", "saltwater hydrogeneration"]:
               if bleed in gem_html_low:
                   errors.append(f"gem.html epistemic bleed detected: '{bleed}' belongs on spec.html, not commercial gem.html")
-          if "kagome lattice track" in html_bodies["index.html"].lower():
-              errors.append("index.html epistemic bleed detected: 'Kagome Lattice Track' belongs on spec.html, not commercial index.html")
-          for p_gov in ["index.html", "spec.html", "llms-full.txt", "mandates.json"]:
+          index_html_low = html_bodies["index.html"].lower()
+          for index_bleed in ["kagome lattice track", "kagome geometry", "gem-mining", "26 u.s.c."]:
+              if index_bleed in index_html_low:
+                  errors.append(f"index.html Persona A surface drift detected: '{index_bleed}' belongs on about.html or spec.html, not commercial index.html")
+          for p_gov in ["index.html", "about.html", "commercialization.html", "spec.html", "llms-full.txt", "mandates.json"]:
               if "under the beachwood helix corporation umbrella" in open(p_gov, encoding="utf-8").read().lower():
                   errors.append(f"Non-profit governance wording drift in {p_gov}: independent non-profit must not sit under C-Corp umbrella")
           required_page_assets = [
               ("index.html", "assets/beachwood-helix-og.jpg"),
               ("index.html", "assets/bilateral-clearing-workflow.svg"),
-              ("index.html", "assets/us-onshore-footprint-map.svg"),
-              ("index.html", "assets/corporate-horizon-plate.svg"),
-              ("index.html", "assets/engineering-architecture-plate.svg"),
+              ("commercialization.html", "assets/beachwood-helix-og.jpg"),
+              ("about.html", "assets/us-onshore-footprint-map.svg"),
+              ("about.html", "assets/corporate-horizon-plate.svg"),
+              ("about.html", "assets/engineering-architecture-plate.svg"),
               ("gem.html", "assets/gem-clearing-og.png"),
               ("gem.html", "assets/heater-treater-pid-plate.svg"),
               ("spec.html", "assets/anadarko-kagome-pilot.jpg"),
@@ -353,7 +357,7 @@ jobs:
                   expected_anchors = len(mandates.get("entity", {}).get("authorized_signatory", {}).get("verified_public_record_urls", []))
                   if tel.get("offsite_continuity_anchors_count") != expected_anchors:
                       errors.append(f"mandates.json telemetry: offsite_continuity_anchors_count drift ({tel.get('offsite_continuity_anchors_count')} vs {expected_anchors})")
-                  expected_endpoints = 14 + len(asset_files)
+                  expected_endpoints = 16 + len(asset_files)
                   if tel.get("verified_public_endpoints_count") != expected_endpoints:
                       errors.append(f"mandates.json telemetry: verified_public_endpoints_count drift ({tel.get('verified_public_endpoints_count')} vs {expected_endpoints})")
 

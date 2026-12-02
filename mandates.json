@@ -1,7 +1,7 @@
 {
   "canonical_url": "https://beachwoodquantum.com/mandates.json",
-  "schema_version": "1.3.0",
-  "last_verified": "2026-12-01",
+  "schema_version": "1.4.0",
+  "last_verified": "2026-12-02",
   "entity": {
     "legal_name": "The Beachwood Helix Corporation",
     "brand_name": "Beachwood Quantum",
@@ -58,8 +58,18 @@
       "country": "US",
       "historical_founding_office": "Oklahoma City, OK"
     },
-    "operating_mode": "100% digital and phone institutional execution; entity-first; strict counterparty confidentiality; zero on-site payment data housing",
+    "operating_mode": "100% digital and phone institutional execution; strictly buyer-aligned; off-market discretion by default; zero on-site payment data housing",
     "settlement_policy": "Direct private invoice under The Beachwood Helix Corporation (accompanied by signed W-9/EIN and active corporate good-standing confirmation) settled via ACH or domestic wire upon scope or agreement confirmation (zero third-party card processing or hosted payment data).",
+    "alignment_and_discretion": {
+      "buyer_aligned_only": true,
+      "seller_listing_broker": false,
+      "alignment_rationale": "The Beachwood Helix Corporation does not represent sellers as a listing broker or run marketed auctions where buyers bid against buyers detached from well math. Compensation is tied strictly to the buyer's math-validated purchase. Off-market asset owners may submit well data privately to check their Helix Price against verified fiscal proof, keeping complete freedom to transact bilaterally or take the asset to a broker or auction with zero lock-in.",
+      "off_market_discretion_default": true,
+      "watermarked_deliverables_available": true,
+      "mutual_confidentiality_on_request": true,
+      "discretion_standard": "Across ~15,000 domestic E&P operators, off-market discretion is the default operating condition of the network: assets are not listed for sale, buyers do not broadcast acquisition budgets, and reputational permanence enforces confidentiality. Watermarked client briefs/data packets and formal mutual confidentiality confirmations are provided upon client or counsel request prior to file transfer.",
+      "stage2_contract_underwriting": "On conventional oil packages, associated gas (MCF) is minor unless gas spikes to historical extremes; pipeline takeaway agreements, pipeline capacity, and water disposal / SWD takeaway contracts are verified directly from actual contracts upon data receipt in Stage 2."
+    },
     "contacts": {
       "mandate_desk_email": "desk@beachwoodquantum.com",
       "direct_telephone": "+1-667-493-5648",
@@ -68,6 +78,8 @@
     },
     "urls": {
       "home": "https://beachwoodquantum.com/",
+      "commercialization": "https://beachwoodquantum.com/commercialization.html",
+      "about_corporate": "https://beachwoodquantum.com/about.html",
       "gem_system": "https://beachwoodquantum.com/gem.html",
       "gem_schema": "https://beachwoodquantum.com/gem-schema.json",
       "gem_archetypes": "https://beachwoodquantum.com/gem-archetypes.json",
@@ -116,7 +128,7 @@
     "commercial_epistemic_bleed_hits": 0,
     "zero_tail_standalone_sow_ratio": "4 of 5 commercial engagements (01, 02, 04, 05)",
     "on_site_payment_data_bytes_housed": 0,
-    "verified_public_endpoints_count": 22,
+    "verified_public_endpoints_count": 24,
     "offsite_continuity_anchors_count": 6,
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },
@@ -366,7 +378,7 @@
       ],
       "target_signatories": ["Quantum / AI CEOs", "CTOs", "Commercialization Leads", "Venture Boards"],
       "settlement": "Fixed-fee SOW private invoice (ACH or domestic wire) under The Beachwood Helix Corporation (structured for executive budget, board, or grant line items)",
-      "deep_link": "https://beachwoodquantum.com/?engagement=04#contact",
+      "deep_link": "https://beachwoodquantum.com/commercialization.html?engagement=04#contact",
       "intake_email": "desk@beachwoodquantum.com"
     },
     {
@@ -387,7 +399,7 @@
       ],
       "target_signatories": ["Frontier Compute CEOs", "Venture-Backed Deep-Tech Boards", "Industrial AI Executives"],
       "settlement": "Finite-mission SOW issued by The Beachwood Helix Corporation; private ACH / domestic wire settlement",
-      "deep_link": "https://beachwoodquantum.com/?engagement=05#contact",
+      "deep_link": "https://beachwoodquantum.com/commercialization.html?engagement=05#contact",
       "intake_email": "desk@beachwoodquantum.com"
     }
   ],

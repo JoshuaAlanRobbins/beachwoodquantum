@@ -304,15 +304,33 @@ jobs:
                   if abs(bench["calibrated_listing_price_usd"] / bench["baseline_net_bopd"] - bench["price_per_net_bopd_usd"]) > 0.02:
                       errors.append("gem-archetypes.json: benchmark $/net BOPD mismatch")
 
-          # 5b. Enforce commercial epistemic firewall on gem.html & institutional OG cards
+          # 5b. Enforce commercial epistemic firewall, CAD SVG plates, twitter:image & zero orphan assets
           gem_html_low = html_bodies["gem.html"].lower()
           for bleed in ["anadarko-kagome-pilot.jpg", "cinnabar", "s-32", "saltwater hydrogeneration"]:
               if bleed in gem_html_low:
                   errors.append(f"gem.html epistemic bleed detected: '{bleed}' belongs on spec.html, not commercial gem.html")
-          if "assets/beachwood-helix-og.jpg" not in html_bodies["index.html"] or not os.path.exists("assets/beachwood-helix-og.jpg"):
-              errors.append("index.html must reference existing commercial assets/beachwood-helix-og.jpg OG card")
-          if "assets/gem-clearing-og.png" not in html_bodies["gem.html"] or not os.path.exists("assets/gem-clearing-og.png"):
-              errors.append("gem.html must reference existing commercial assets/gem-clearing-og.png OG card")
+          required_page_assets = [
+              ("index.html", "assets/beachwood-helix-og.jpg"),
+              ("index.html", "assets/bilateral-clearing-workflow.svg"),
+              ("index.html", "assets/us-onshore-footprint-map.svg"),
+              ("index.html", "assets/engineering-architecture-plate.svg"),
+              ("gem.html", "assets/gem-clearing-og.png"),
+              ("gem.html", "assets/heater-treater-pid-plate.svg"),
+              ("spec.html", "assets/anadarko-kagome-pilot.jpg"),
+          ]
+          for page, asset_path in required_page_assets:
+              if asset_path not in html_bodies[page] or not os.path.exists(asset_path):
+                  errors.append(f"{page} must reference existing asset {asset_path}")
+          all_html_blob = "\n".join(html_bodies.values())
+          asset_files = sorted(f"assets/{fn}" for fn in os.listdir("assets") if os.path.isfile(os.path.join("assets", fn)))
+          for af in asset_files:
+              if af not in all_html_blob:
+                  errors.append(f"Orphaned unreferenced asset detected: {af}")
+          for page in core_pages:
+              og_img = re.search(r'<meta\s+property="og:image"\s+content="([^"]+)"', html_bodies[page])
+              tw_img = re.search(r'<meta\s+name="twitter:image"\s+content="([^"]+)"', html_bodies[page])
+              if not og_img or not tw_img or og_img.group(1) != tw_img.group(1):
+                  errors.append(f"{page}: twitter:image must exist and match og:image")
 
           # 5c. Enforce Public B2A Verification Telemetry parity in mandates.json
           if mandates and gem_archetypes:
@@ -329,6 +347,9 @@ jobs:
                   expected_anchors = len(mandates.get("entity", {}).get("authorized_signatory", {}).get("verified_public_record_urls", []))
                   if tel.get("offsite_continuity_anchors_count") != expected_anchors:
                       errors.append(f"mandates.json telemetry: offsite_continuity_anchors_count drift ({tel.get('offsite_continuity_anchors_count')} vs {expected_anchors})")
+                  expected_endpoints = 14 + len(asset_files)
+                  if tel.get("verified_public_endpoints_count") != expected_endpoints:
+                      errors.append(f"mandates.json telemetry: verified_public_endpoints_count drift ({tel.get('verified_public_endpoints_count')} vs {expected_endpoints})")
 
           if agent_card:
               if agent_card.get("governanceAndSecurity", {}).get("onSitePaymentDataHousing") is not False:

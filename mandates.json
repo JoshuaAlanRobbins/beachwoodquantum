@@ -103,7 +103,7 @@
     "commercial_epistemic_bleed_hits": 0,
     "zero_tail_standalone_sow_ratio": "4 of 5 commercial engagements (01, 02, 04, 05)",
     "on_site_payment_data_bytes_housed": 0,
-    "verified_public_endpoints_count": 16,
+    "verified_public_endpoints_count": 21,
     "offsite_continuity_anchors_count": 6,
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },

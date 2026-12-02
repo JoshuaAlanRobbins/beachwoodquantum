@@ -39,7 +39,7 @@
     },
     "helix_deal_id": {
       "type": ["string", "null"],
-      "description": "Internal Beachwood Helix Corporation clearing desk reference number."
+      "description": "Internal clearing desk reference number for The Beachwood Helix Corporation."
     },
     "basin_or_region": {
       "type": "string",

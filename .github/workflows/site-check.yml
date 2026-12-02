@@ -357,17 +357,21 @@ jobs:
               if agent_card.get("governanceAndSecurity", {}).get("autonomousBindingAuthorized") is not False:
                   errors.append("agent-card.json: autonomousBindingAuthorized must be false")
 
-          # 6. Zero card-processing / payment-data-housing policy guard
+          # 6. Zero card-processing / payment-data-housing policy guard & legal entity name parity
           forbidden_terms = ["corporate card", "checkout.stripe", "js.stripe.com"]
           for p in pathlib.Path(".").rglob("*"):
               if ".git" in p.parts or ".github" in p.parts or p.is_dir():
                   continue
-              if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".svg", ".ico", ".woff2"}:
+              if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".ico", ".woff2"}:
                   continue
-              low = p.read_text(encoding="utf-8", errors="ignore").lower()
-              for term in forbidden_terms:
-                  if term in low:
-                      errors.append(f"Policy violation: '{term}' found in {p}")
+              raw_text = p.read_text(encoding="utf-8", errors="ignore")
+              if p.suffix.lower() != ".svg":
+                  low = raw_text.lower()
+                  for term in forbidden_terms:
+                      if term in low:
+                          errors.append(f"Policy violation: '{term}' found in {p}")
+              if re.search(r'(?i)(?<!the )beachwood helix corporation', raw_text):
+                  errors.append(f"Legal entity name parity drift: 'Beachwood Helix Corporation' missing leading 'The ' in {p}")
 
           if errors:
               print("B2A INTEGRITY & PARITY CHECK FAILED:")

@@ -1868,6 +1868,9 @@
                 </label>
                 <input id="slider-loe" class="gem-slider" type="range" min="1500" max="45000" step="100" value="14500" />
                 <div class="control-help">Fixed lease operating expense, saltwater disposal drag, and severance/ad valorem taxes.</div>
+                <div class="control-help" style="margin-top:0.35rem;color:#c9d6d8;">
+                  <strong>Gas, Pipeline &amp; Water Contracts:</strong> On conventional oil packages, minor associated gas (MCFD shown explicitly in Net Rev) rarely moves clearing math unless gas spikes to historical extremes; pipeline takeaway capacity and water-disposal contracts are underwritten from actual agreements in Stage 2.
+                </div>
               </div>
 
               <div class="wrench-box">
@@ -2542,7 +2545,9 @@
         const gasPrice = asset.defaults.gas || 3.0;
 
         const totalCapex = capexK * 1000;
-        const monthlyNetRev = bopd * 30.4 * wti + mcfd * 30.4 * gasPrice;
+        const oilRev = bopd * 30.4 * wti;
+        const gasRev = mcfd * 30.4 * gasPrice;
+        const monthlyNetRev = oilRev + gasRev;
         const monthlyNoi = monthlyNetRev - loe;
         const loeRatio = monthlyNetRev > 0 ? loe / monthlyNetRev : 1.0;
         const highLoeWarning = monthlyNoi > 0 && loeRatio > 0.45;
@@ -2584,6 +2589,8 @@
           mcfd,
           wti,
           gasPrice,
+          oilRev,
+          gasRev,
           capexK,
           totalCapex,
           loe,
@@ -2712,7 +2719,9 @@
         kpiProb.textContent = `${noiRounded < 0 ? "-" : ""}$${Math.abs(noiRounded).toLocaleString()} / mo`;
         kpiProb.className = "kpi-value mono " + (m.monthlyNoi > 0 ? "teal" : "rust");
         kpiProbNote.textContent = m.monthlyNoi > 0
-          ? `Net Rev $${Math.round(m.monthlyNetRev).toLocaleString()}/mo less $${m.loe.toLocaleString()} LOE/SWD`
+          ? (m.mcfd > 0
+            ? `Oil $${Math.round(m.oilRev).toLocaleString()} + ${m.mcfd} MCFD ($${Math.round(m.gasRev).toLocaleString()}) − $${m.loe.toLocaleString()} LOE/SWD`
+            : `Oil Rev $${Math.round(m.oilRev).toLocaleString()}/mo less $${m.loe.toLocaleString()} LOE/SWD`)
           : "Fixed LOE/SWD exceeds wellhead net revenue";
 
         const pill = document.getElementById("pill-" + currentAssetKey);

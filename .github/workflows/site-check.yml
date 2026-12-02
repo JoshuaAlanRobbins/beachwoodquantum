@@ -309,6 +309,11 @@ jobs:
           for bleed in ["anadarko-kagome-pilot.jpg", "cinnabar", "s-32", "saltwater hydrogeneration"]:
               if bleed in gem_html_low:
                   errors.append(f"gem.html epistemic bleed detected: '{bleed}' belongs on spec.html, not commercial gem.html")
+          if "kagome lattice track" in html_bodies["index.html"].lower():
+              errors.append("index.html epistemic bleed detected: 'Kagome Lattice Track' belongs on spec.html, not commercial index.html")
+          for p_gov in ["index.html", "spec.html", "llms-full.txt", "mandates.json"]:
+              if "under the beachwood helix corporation umbrella" in open(p_gov, encoding="utf-8").read().lower():
+                  errors.append(f"Non-profit governance wording drift in {p_gov}: independent non-profit must not sit under C-Corp umbrella")
           required_page_assets = [
               ("index.html", "assets/beachwood-helix-og.jpg"),
               ("index.html", "assets/bilateral-clearing-workflow.svg"),

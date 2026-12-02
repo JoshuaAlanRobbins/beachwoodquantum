@@ -199,6 +199,10 @@ jobs:
                   errors.append(f"{page}: missing WCAG skip-link landmark")
               if re.search(r'\$0\b', body):
                   errors.append(f"{page}: forbidden '$0' display token detected")
+          not_found_body = open("404.html", encoding="utf-8").read()
+          for page in core_pages:
+              if f"/{page}" not in not_found_body and f'href="{page}"' not in not_found_body:
+                  errors.append(f"404.html: missing route recovery link for core page {page}")
 
           # 4. Validate every internal #fragment URL across JSON-LD, mandates.json, agent-card.json, gem-archetypes.json, llms*.txt
           jsonld_blob = "\n".join(

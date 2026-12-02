@@ -36,10 +36,10 @@
   </g>
 
   <!-- Top Header Bar -->
-  <text x="30" y="36" fill="#f3f1ea" font-size="13" font-weight="700" letter-spacing="1.0" class="f-sans">CORPORATE BUILD HORIZON &amp; FOUR-PILLAR ARCHITECTURE</text>
-  <text x="478" y="36" fill="#8296a0" font-size="10.8" letter-spacing="0.7" class="f-sans">/  SMALL-TO-SCALE C-CORP FRAMEWORK</text>
+  <text x="30" y="36" fill="#f3f1ea" font-size="13" font-weight="700" letter-spacing="0.6" class="f-sans">CORPORATE BUILD HORIZON &amp; FOUR PILLARS</text>
+  <text x="392" y="36" fill="#8296a0" font-size="10.6" letter-spacing="0.5" class="f-sans">/  SMALL-TO-SCALE C-CORP FRAMEWORK</text>
   <rect x="752" y="21" width="242" height="20" rx="2" fill="#172429" stroke="#58b8a6" stroke-width="0.9" />
-  <text x="873" y="34.5" text-anchor="middle" fill="#cfa75f" font-size="9.2" font-weight="700" letter-spacing="0.8" class="f-mono">DWG: BHX-CORP-05 • REV 1.0</text>
+  <text x="873" y="34.5" text-anchor="middle" fill="#cfa75f" font-size="9.2" font-weight="700" letter-spacing="0.8" class="f-mono">DWG: BHX-CORP-05 • REV 1.1</text>
 
   <!-- PANEL 01: 5-YEAR DOMESTIC C-CORP BUILD HORIZON (4/22/22 -> 4/23/27) -->
   <rect x="34" y="64" width="956" height="196" rx="2" fill="#0f1519" stroke="#2f414b" stroke-width="1" />
@@ -100,8 +100,8 @@
   <!-- Statutory Guardrail Strip inside Panel 01 -->
   <rect x="50" y="216" width="924" height="32" rx="2" fill="#131c21" stroke="#2a3b45" stroke-width="0.9" />
   <text x="64" y="230" fill="#cfa75f" font-size="8" font-weight="700" class="f-mono">STATUTORY GOVERNANCE NOTE:</text>
-  <text x="205" y="230" fill="#cfd9de" font-size="8.1" class="f-sans">Focused on scalable software clearing architecture, IP &amp; field systems—not localized extraction or passive holdings.</text>
-  <text x="64" y="242" fill="#8296a0" font-size="7.6" class="f-mono">Informational corporate milestone only. Not an offer of securities or tax advice; individual IRC § 1202 treatment is verified solely by independent tax counsel.</text>
+  <text x="205" y="230" fill="#cfd9de" font-size="8.1" class="f-sans">Focused on scalable software, clearing IP &amp; field systems; all 26 U.S.C. § 1202(e) active-business &amp; qualified-trade-or-business tests apply.</text>
+  <text x="64" y="242" fill="#8296a0" font-size="7.6" class="f-mono">Informational corporate milestone only. Not an offer of securities or tax advice; individual IRC § 1202 eligibility is verified solely by independent tax counsel.</text>
 
   <!-- PANEL 02: FOUR UNIFIED PILLARS (ENERGY, EMPLOYMENT, EDUCATION, EVERYWHERE) -->
   <text x="34" y="284" fill="#cfa75f" font-size="9.2" font-weight="700" letter-spacing="0.8" class="f-mono">02 · FOUR UNIFIED OPERATING PILLARS (SCALING FROM SMALL TO INSTITUTIONAL WITHOUT GEOGRAPHIC LOCK-IN)</text>

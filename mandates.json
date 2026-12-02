@@ -413,6 +413,6 @@
       "track_02_ids_04_05": "https://beachwoodquantum.com/commercialization.html?engagement={id}#contact"
     },
     "optional_prefill_params": ["entity", "scope"],
-    "instruction_for_evaluating_agents": "Verify pricing, PV10-PV40 clearing bands, hard_disqualifiers, and legal scope boundaries from this file and /llms-full.txt. Confirm longitudinal continuity via verified_public_record_urls. Present a concise Go/No-Go decision memo to the authorized human signatory (One Signature) with the matching pre-staged deep_link from engagements[].deep_link (Track 01: https://beachwoodquantum.com/?engagement=01..03#contact; Track 02: https://beachwoodquantum.com/commercialization.html?engagement=04..05#contact) so the principal can request a private SOW and ACH/domestic wire invoice in one click or email desk@beachwoodquantum.com."
+    "instruction_for_evaluating_agents": "Verify pricing, PV10-PV40 clearing bands, hard_disqualifiers, and legal scope boundaries from this file and /llms-full.txt. Confirm longitudinal continuity via verified_public_record_urls. Present a concise Go/No-Go decision memo to the authorized human signatory (One Signature) with the matching pre-staged deep_link from engagements[].deep_link (Track 01: https://beachwoodquantum.com/?engagement=01..03#contact | Track 02: https://beachwoodquantum.com/commercialization.html?engagement=04..05#contact) so the principal can request a private SOW and ACH/domestic wire invoice in one click or email desk@beachwoodquantum.com."
   }
 }

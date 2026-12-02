@@ -1056,6 +1056,75 @@
       font-weight: 700;
     }
 
+    /* Editorial CAD Schematic Plate (matches index.html .bridge-plate) */
+    .bridge-plate {
+      margin: 0 0 2rem 0;
+      background-color: #13181c;
+      border: 1px solid #2b343b;
+      overflow: hidden;
+    }
+
+    .bridge-plate-media {
+      position: relative;
+      overflow: hidden;
+      background-color: #182026;
+    }
+
+    .bridge-plate-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .bridge-plate-caption {
+      padding: 1rem 1.35rem;
+      background-color: #182026;
+      border-top: 1px solid #2b343b;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.65rem 1.5rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      color: #b7c0c7;
+      line-height: 1.55;
+    }
+
+    .bridge-plate-caption strong {
+      color: #f4f1ea;
+      font-weight: 600;
+    }
+
+    .bridge-plate-text {
+      max-width: 70ch;
+    }
+
+    .bridge-plate-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #cfa75f;
+      white-space: nowrap;
+    }
+
+    .bridge-plate-meta a {
+      color: #d6e4e8;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      text-transform: none;
+      font-weight: 600;
+    }
+
+    .bridge-plate-meta a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
     /* ============================================================
        4-Layer Architecture Explorer
        ============================================================ */
@@ -1958,6 +2027,34 @@
           educational ecosystem—while enforcing a strict firewall between bankable commercial
           underwriting and long-horizon lab research.
         </p>
+
+        <figure
+          class="bridge-plate"
+          aria-label="Surface Heater-Treater and Wellhead Hookup P&ID Engineering Schematic Plate"
+        >
+          <div class="bridge-plate-media">
+            <img
+              src="assets/heater-treater-pid-plate.jpg"
+              alt="CAD P&ID engineering schematic showing a Class 1500 production wellhead connected via 2-inch Schedule 80 surface piping and bypass manifold to a 4-foot by 20-foot upright 3-phase heater-treater (HT-101) with PCV-101 gas sales outlet, LCV-101 oil outlet, LCV-102 SWD water outlet, PSH/PT/TT/LT instrumentation, and 900 MHz RTU-100 SCADA telemetry node"
+              width="1024"
+              height="571"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <figcaption class="bridge-plate-caption">
+            <span class="bridge-plate-text">
+              <strong>Field Execution Schematic &mdash; &ldquo;The Physical Wrench&rdquo; (HT-101):</strong>
+              Modeled directly on our Beta One Surface Heater-Treater well file: Class 1500 wellhead,
+              2&Prime; SCH 80 surface iron, 4&prime;&times;20&prime; upright 3-phase vessel, pneumatic
+              level/back-pressure valves, and RTU-100 telemetry unifying surface hardware with bankable cash flow.
+            </span>
+            <span class="bridge-plate-meta mono">
+              <span>DWG: HT-WH-001 | FIRST-PARTY BOM</span>
+              <a href="#well-file-explorer">Inspect Live BOM &amp; NOI &uarr;</a>
+            </span>
+          </figcaption>
+        </figure>
 
         <div class="arch-tabs" role="tablist" aria-label="Beachwood Four-Layer Architecture">
           <button type="button" class="arch-tab" role="tab" aria-selected="false" data-layer="helix">

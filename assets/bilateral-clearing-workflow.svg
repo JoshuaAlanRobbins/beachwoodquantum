@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 571" width="1024" height="571" role="img" aria-label="Beachwood Helix Corporation Bilateral 3-Day Price Lock, 90-Day Field and NRI Validation, and Human-Signatory Clearing Close Architectural Workflow Plate">
+  <defs>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#2b3840" opacity="0.7" />
+    </pattern>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11171b" />
+      <stop offset="50%" stop-color="#151d22" />
+      <stop offset="100%" stop-color="#10161a" />
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#182228" />
+      <stop offset="100%" stop-color="#12191e" />
+    </linearGradient>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#58b8a6" />
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#6f8590" />
+    </marker>
+    <marker id="arrow-brass" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#cfa75f" />
+    </marker>
+  </defs>
+
+  <style>
+    .f-sans { font-family: "Liberation Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .f-mono { font-family: "Liberation Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Canvas & Technical Blueprint Grid -->
+  <rect width="1024" height="571" fill="url(#bg-grad)" />
+  <rect x="24" y="48" width="976" height="486" fill="url(#dot-grid)" />
+
+  <!-- Outer Architectural Blueprint Frame -->
+  <rect x="16" y="14" width="992" height="543" fill="none" stroke="#2c3a43" stroke-width="1" />
+  <line x1="16" y1="48" x2="1008" y2="48" stroke="#2c3a43" stroke-width="1" />
+  <line x1="16" y1="534" x2="1008" y2="534" stroke="#2c3a43" stroke-width="1" />
+
+  <!-- Corner Registration Marks -->
+  <g stroke="#58b8a6" stroke-width="1.2" opacity="0.75">
+    <path d="M 16 26 L 16 14 L 28 14" fill="none" />
+    <path d="M 996 14 L 1008 14 L 1008 26" fill="none" />
+    <path d="M 16 545 L 16 557 L 28 557" fill="none" />
+    <path d="M 996 557 L 1008 557 L 1008 545" fill="none" />
+  </g>
+
+  <!-- Top Header Strip -->
+  <text x="30" y="36" fill="#f3f1ea" font-size="14" font-weight="700" letter-spacing="1.1" class="f-sans">BILATERAL CLEARING PROTOCOL</text>
+  <text x="322" y="36" fill="#8296a0" font-size="12" letter-spacing="1.0" class="f-sans">/  THE HELIX PRICE GUIDE (PV10–PV40)</text>
+  <text x="636" y="35" fill="#7c919b" font-size="9.5" letter-spacing="0.8" class="f-mono">DOC: BHX-CLR-03</text>
+  <rect x="752" y="21" width="242" height="20" rx="2" fill="#172429" stroke="#58b8a6" stroke-width="0.9" />
+  <text x="873" y="34.5" text-anchor="middle" fill="#cfa75f" font-size="9.5" font-weight="700" letter-spacing="0.8" class="f-mono">HUMAN-IN-THE-LOOP • PSA GOVERNED</text>
+
+  <!-- ====================================================================== -->
+  <!-- STAGE 01: BILATERAL 3-DAY PRICE LOCK                                   -->
+  <!-- ====================================================================== -->
+  <g transform="translate(52, 82)">
+    <rect width="264" height="346" rx="3" fill="url(#card-grad)" stroke="#384b56" stroke-width="1.2" />
+    <!-- Stage Header -->
+    <rect width="264" height="54" rx="3" fill="#1b272e" />
+    <line x1="0" y1="54" x2="264" y2="54" stroke="#384b56" stroke-width="1" />
+    <text x="16" y="24" fill="#f3f1ea" font-size="13" font-weight="700" class="f-sans">1. Bilateral 3-Day Price Lock</text>
+    <text x="16" y="42" fill="#8ea3ad" font-size="10.2" class="f-sans">Objective Valuation &amp; Liquidity Gate</text>
+    <rect x="200" y="13" width="52" height="19" rx="2" fill="#111a1f" stroke="#58b8a6" stroke-width="0.9" />
+    <text x="226" y="26" text-anchor="middle" fill="#58b8a6" font-size="9" font-weight="700" class="f-mono">01_LOCK</text>
+
+    <!-- Metric Sub-Bar -->
+    <rect x="14" y="66" width="236" height="26" rx="2" fill="#10171b" stroke="#283841" stroke-width="1" />
+    <text x="24" y="83" fill="#cfa75f" font-size="10.5" font-weight="700" class="f-mono">WINDOW: ≤ 72 HOURS (3 DAYS)</text>
+
+    <!-- Node 1A -->
+    <rect x="18" y="108" width="228" height="44" rx="2" fill="#162127" stroke="#455c68" stroke-width="1" />
+    <text x="132" y="126" text-anchor="middle" fill="#eef2ef" font-size="11" font-weight="700" class="f-sans">Helix PV10–PV40 Clearing Band</text>
+    <text x="132" y="142" text-anchor="middle" fill="#95aab4" font-size="9.2" class="f-mono">Beta One (≤12m) • Beta Two (12–24m) • RBL</text>
+
+    <line x1="132" y1="152" x2="132" y2="176" stroke="#6f8590" stroke-width="1.2" marker-end="url(#arrow-slate)" />
+
+    <!-- Dual Badges -->
+    <rect x="18" y="178" width="110" height="22" rx="2" fill="#111a1f" stroke="#31444e" stroke-width="0.9" />
+    <text x="73" y="192.5" text-anchor="middle" fill="#a8bcc5" font-size="8.7" class="f-mono">First-Party BOM</text>
+    <rect x="136" y="178" width="110" height="22" rx="2" fill="#111a1f" stroke="#31444e" stroke-width="0.9" />
+    <text x="191" y="192.5" text-anchor="middle" fill="#a8bcc5" font-size="8.7" class="f-mono">Verified Liquidity</text>
+
+    <line x1="132" y1="200" x2="132" y2="220" stroke="#6f8590" stroke-width="1.2" marker-end="url(#arrow-slate)" />
+
+    <!-- Node 1B -->
+    <rect x="18" y="222" width="228" height="44" rx="2" fill="#162127" stroke="#455c68" stroke-width="1" />
+    <text x="132" y="240" text-anchor="middle" fill="#eef2ef" font-size="11" font-weight="700" class="f-sans">Bilateral Signatory Term Lock</text>
+    <text x="132" y="256" text-anchor="middle" fill="#95aab4" font-size="9.2" class="f-mono">No Broker Auction • Zero Seller Sunk Cost</text>
+
+    <line x1="132" y1="266" x2="132" y2="286" stroke="#cfa75f" stroke-width="1.2" marker-end="url(#arrow-brass)" />
+
+    <!-- Node 1C -->
+    <rect x="18" y="288" width="228" height="42" rx="2" fill="#132125" stroke="#58b8a6" stroke-width="1" />
+    <text x="132" y="305" text-anchor="middle" fill="#eef2ef" font-size="10.5" font-weight="700" class="f-sans">Counsel-Reviewed PSA Gate Open</text>
+    <text x="132" y="321" text-anchor="middle" fill="#58b8a6" font-size="9.2" class="f-mono">Basis Locked • 60-Mo Ceiling Enforced</text>
+  </g>
+
+  <!-- Stage 01 Bottom I/O -->
+  <line x1="120" y1="454" x2="120" y2="430" stroke="#6f8590" stroke-width="1.1" marker-end="url(#arrow-slate)" />
+  <rect x="52" y="456" width="126" height="32" rx="2" fill="#131c21" stroke="#344650" stroke-width="1" />
+  <text x="115" y="476" text-anchor="middle" fill="#cfd9de" font-size="9.5" class="f-mono">IN: Well File / BOM</text>
+
+  <line x1="252" y1="428" x2="252" y2="454" stroke="#58b8a6" stroke-width="1.1" marker-end="url(#arrow-teal)" />
+  <rect x="188" y="456" width="128" height="32" rx="2" fill="#131c21" stroke="#344650" stroke-width="1" />
+  <text x="252" y="476" text-anchor="middle" fill="#58b8a6" font-size="9.5" class="f-mono">OUT: Locked Band</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="316" y1="255" x2="378" y2="255" stroke="#58b8a6" stroke-width="1.6" marker-end="url(#arrow-teal)" />
+  <rect x="325" y="228" width="44" height="17" rx="2" fill="#152c2a" stroke="#58b8a6" stroke-width="0.9" />
+  <text x="347" y="240" text-anchor="middle" fill="#58b8a6" font-size="8.5" font-weight="700" class="f-mono">CLEAR</text>
+  <text x="347" y="272" text-anchor="middle" fill="#889da7" font-size="8.2" class="f-mono">Price Lock</text>
+
+  <!-- ====================================================================== -->
+  <!-- STAGE 02: 90-DAY FIELD & NRI VALIDATION                                -->
+  <!-- ====================================================================== -->
+  <g transform="translate(380, 82)">
+    <rect width="264" height="346" rx="3" fill="url(#card-grad)" stroke="#384b56" stroke-width="1.2" />
+    <!-- Stage Header -->
+    <rect width="264" height="54" rx="3" fill="#1b272e" />
+    <line x1="0" y1="54" x2="264" y2="54" stroke="#384b56" stroke-width="1" />
+    <text x="16" y="24" fill="#f3f1ea" font-size="13.5" font-weight="700" class="f-sans">2. 90-Day Field &amp; NRI Audit</text>
+    <text x="16" y="42" fill="#8ea3ad" font-size="10.5" class="f-sans">Geology, Engineering, Land &amp; Legal</text>
+    <rect x="196" y="13" width="56" height="19" rx="2" fill="#111a1f" stroke="#cfa75f" stroke-width="0.9" />
+    <text x="224" y="26" text-anchor="middle" fill="#cfa75f" font-size="9" font-weight="700" class="f-mono">02_AUDIT</text>
+
+    <!-- Metric Sub-Bar -->
+    <rect x="14" y="66" width="236" height="26" rx="2" fill="#10171b" stroke="#283841" stroke-width="1" />
+    <text x="24" y="83" fill="#cfa75f" font-size="10.5" font-weight="700" class="f-mono">DURATION: 90 DAYS  |  FIELD-FIRST</text>
+
+    <!-- Node 2A -->
+    <rect x="18" y="108" width="228" height="44" rx="2" fill="#162127" stroke="#455c68" stroke-width="1" />
+    <text x="132" y="126" text-anchor="middle" fill="#eef2ef" font-size="11" font-weight="700" class="f-sans">Physical Wellhead &amp; Flow Verification</text>
+    <text x="132" y="142" text-anchor="middle" fill="#95aab4" font-size="9.2" class="f-mono">WellDatabase • ComboCurve • Tank Runs</text>
+
+    <line x1="132" y1="152" x2="132" y2="174" stroke="#6f8590" stroke-width="1.2" marker-end="url(#arrow-slate)" />
+
+    <!-- Node 2B: 4-Silo Checklist Matrix -->
+    <rect x="18" y="176" width="228" height="84" rx="2" fill="#131c21" stroke="#455c68" stroke-width="1" />
+    <text x="28" y="194" fill="#f3f1ea" font-size="10.2" font-weight="700" class="f-sans">4-Silo Clearing Matrix (WI / NRI)</text>
+    <line x1="28" y1="201" x2="236" y2="201" stroke="#283841" stroke-width="0.9" />
+    <text x="28" y="217" fill="#58b8a6" font-size="8.9" class="f-mono">[✓] Net Revenue Interest (NRI) &amp; Title</text>
+    <text x="28" y="233" fill="#58b8a6" font-size="8.9" class="f-mono">[✓] Trailing LOE, SWD &amp; ARO Liability</text>
+    <text x="28" y="249" fill="#58b8a6" font-size="8.9" class="f-mono">[✓] Surface Iron &amp; First-Party Quotes</text>
+
+    <line x1="132" y1="260" x2="132" y2="286" stroke="#cfa75f" stroke-width="1.2" marker-end="url(#arrow-brass)" />
+
+    <!-- Node 2C: Penalty-Free Release Protection -->
+    <rect x="18" y="288" width="228" height="42" rx="2" fill="#1d1c19" stroke="#cfa75f" stroke-width="1" />
+    <text x="132" y="305" text-anchor="middle" fill="#f3f1ea" font-size="10.5" font-weight="700" class="f-sans">Bilateral Divergence Protection</text>
+    <text x="132" y="321" text-anchor="middle" fill="#cfa75f" font-size="9" class="f-mono">Output Diverges → Penalty-Free PSA Exit</text>
+  </g>
+
+  <!-- Stage 02 Bottom I/O -->
+  <line x1="448" y1="454" x2="448" y2="430" stroke="#6f8590" stroke-width="1.1" marker-end="url(#arrow-slate)" />
+  <rect x="380" y="456" width="126" height="32" rx="2" fill="#131c21" stroke="#344650" stroke-width="1" />
+  <text x="443" y="476" text-anchor="middle" fill="#cfd9de" font-size="9.5" class="f-mono">IN: Field &amp; Title</text>
+
+  <line x1="580" y1="428" x2="580" y2="454" stroke="#58b8a6" stroke-width="1.1" marker-end="url(#arrow-teal)" />
+  <rect x="516" y="456" width="128" height="32" rx="2" fill="#131c21" stroke="#344650" stroke-width="1" />
+  <text x="580" y="476" text-anchor="middle" fill="#58b8a6" font-size="9.5" class="f-mono">OUT: Verified NOI</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="644" y1="255" x2="706" y2="255" stroke="#58b8a6" stroke-width="1.6" marker-end="url(#arrow-teal)" />
+  <rect x="652" y="228" width="46" height="17" rx="2" fill="#152c2a" stroke="#58b8a6" stroke-width="0.9" />
+  <text x="675" y="240" text-anchor="middle" fill="#58b8a6" font-size="8.5" font-weight="700" class="f-mono">AUDIT</text>
+  <text x="675" y="272" text-anchor="middle" fill="#889da7" font-size="8.2" class="f-mono">Field Pass</text>
+
+  <!-- ====================================================================== -->
+  <!-- STAGE 03: COMMERCIAL CLEARING CLOSE                                    -->
+  <!-- ====================================================================== -->
+  <g transform="translate(708, 82)">
+    <rect width="264" height="346" rx="3" fill="url(#card-grad)" stroke="#384b56" stroke-width="1.2" />
+    <!-- Stage Header -->
+    <rect width="264" height="54" rx="3" fill="#1b272e" />
+    <line x1="0" y1="54" x2="264" y2="54" stroke="#384b56" stroke-width="1" />
+    <text x="16" y="24" fill="#f3f1ea" font-size="13" font-weight="700" class="f-sans">3. Institutional Close</text>
+    <text x="16" y="42" fill="#8ea3ad" font-size="10.2" class="f-sans">100% Digital / Phone Clearing Close</text>
+    <rect x="196" y="13" width="56" height="19" rx="2" fill="#111a1f" stroke="#58b8a6" stroke-width="0.9" />
+    <text x="224" y="26" text-anchor="middle" fill="#58b8a6" font-size="9" font-weight="700" class="f-mono">03_CLOSE</text>
+
+    <!-- Metric Sub-Bar -->
+    <rect x="14" y="66" width="236" height="26" rx="2" fill="#10171b" stroke="#283841" stroke-width="1" />
+    <text x="24" y="83" fill="#58b8a6" font-size="10.5" font-weight="700" class="f-mono">BENCHMARK: 64-DAY DIGITAL CLOSE</text>
+
+    <!-- Dual Progress Gauges -->
+    <text x="18" y="110" fill="#8ea3ad" font-size="8.6" class="f-mono">PRINCIPAL RECOVERY</text>
+    <rect x="18" y="115" width="108" height="7" rx="1" fill="#10171b" stroke="#2f414b" stroke-width="0.8" />
+    <rect x="19" y="116" width="84" height="5" rx="1" fill="#58b8a6" />
+
+    <text x="138" y="110" fill="#8ea3ad" font-size="8.6" class="f-mono">COUNSEL &amp; W-9 VERIFY</text>
+    <rect x="138" y="115" width="108" height="7" rx="1" fill="#10171b" stroke="#2f414b" stroke-width="0.8" />
+    <rect x="139" y="116" width="106" height="5" rx="1" fill="#cfa75f" />
+
+    <!-- Node 3A -->
+    <rect x="18" y="136" width="228" height="46" rx="2" fill="#162127" stroke="#455c68" stroke-width="1" />
+    <text x="132" y="155" text-anchor="middle" fill="#eef2ef" font-size="11" font-weight="700" class="f-sans">Definitive PSA &amp; Human Execution</text>
+    <text x="132" y="171" text-anchor="middle" fill="#95aab4" font-size="9.2" class="f-mono">Authorized Signatories • Counsel Redline</text>
+
+    <line x1="132" y1="182" x2="132" y2="206" stroke="#6f8590" stroke-width="1.2" marker-end="url(#arrow-slate)" />
+
+    <!-- Node 3B -->
+    <rect x="18" y="208" width="228" height="46" rx="2" fill="#162127" stroke="#455c68" stroke-width="1" />
+    <text x="132" y="227" text-anchor="middle" fill="#eef2ef" font-size="11" font-weight="700" class="f-sans">Direct ACH / Domestic Wire Settlement</text>
+    <text x="132" y="243" text-anchor="middle" fill="#95aab4" font-size="9.2" class="f-mono">W-9 / Good-Standing • Zero On-Site Cards</text>
+
+    <line x1="132" y1="254" x2="132" y2="286" stroke="#58b8a6" stroke-width="1.2" marker-end="url(#arrow-teal)" />
+
+    <!-- Node 3C -->
+    <rect x="18" y="288" width="228" height="42" rx="2" fill="#132426" stroke="#58b8a6" stroke-width="1" />
+    <text x="132" y="305" text-anchor="middle" fill="#eef2ef" font-size="10.5" font-weight="700" class="f-sans">Unencumbered Cash-Flow Asset</text>
+    <text x="132" y="321" text-anchor="middle" fill="#58b8a6" font-size="9.2" class="f-mono">12-Mo Realized ROI Verified Post-Close</text>
+  </g>
+
+  <!-- Stage 03 Bottom I/O -->
+  <line x1="776" y1="454" x2="776" y2="430" stroke="#6f8590" stroke-width="1.1" marker-end="url(#arrow-slate)" />
+  <rect x="708" y="456" width="126" height="32" rx="2" fill="#131c21" stroke="#344650" stroke-width="1" />
+  <text x="771" y="476" text-anchor="middle" fill="#cfd9de" font-size="9.5" class="f-mono">IN: Signed PSA</text>
+
+  <line x1="908" y1="428" x2="908" y2="454" stroke="#58b8a6" stroke-width="1.1" marker-end="url(#arrow-teal)" />
+  <rect x="844" y="456" width="128" height="32" rx="2" fill="#131c21" stroke="#344650" stroke-width="1" />
+  <text x="908" y="476" text-anchor="middle" fill="#58b8a6" font-size="9.5" class="f-mono">OUT: Cleared Asset</text>
+
+  <!-- Subtle Horizontal Datum Line Above Footer -->
+  <line x1="52" y1="510" x2="972" y2="510" stroke="#243139" stroke-width="0.9" stroke-dasharray="3 3" />
+  <text x="52" y="525" fill="#6f848e" font-size="8.6" letter-spacing="0.6" class="f-mono">THE BEACHWOOD HELIX CORPORATION  •  BEACHWOODQUANTUM.COM</text>
+  <text x="972" y="525" text-anchor="end" fill="#6f848e" font-size="8.6" letter-spacing="0.6" class="f-mono">EPISTEMIC BOUNDARY: ROCK ECONOMICS &amp; FIRST-PARTY QUOTES ONLY</text>
+
+  <!-- Bottom Index Strip -->
+  <text x="30" y="549" fill="#9eb2bc" font-size="9.2" font-weight="700" letter-spacing="0.9" class="f-mono">INDEX 01 × 03</text>
+  <line x1="126" y1="539" x2="126" y2="553" stroke="#2c3a43" stroke-width="1" />
+  <rect x="138" y="539" width="44" height="14" rx="1.5" fill="#152c2a" stroke="#58b8a6" stroke-width="0.8" />
+  <text x="160" y="549" text-anchor="middle" fill="#58b8a6" font-size="8.2" font-weight="700" class="f-mono">PV10–40</text>
+  <rect x="190" y="539" width="82" height="14" rx="1.5" fill="#211f1a" stroke="#cfa75f" stroke-width="0.8" />
+  <text x="231" y="549" text-anchor="middle" fill="#cfa75f" font-size="8.2" font-weight="700" class="f-mono">60-MO CEILING</text>
+  <text x="290" y="549" fill="#8296a0" font-size="9" class="f-mono">SCOPE FIREWALL: ENG 01/02/04/05 (SOW.HTML, ZERO TAIL)  |  ENG 03 (AGREEMENT.HTML)</text>
+  <text x="994" y="549" text-anchor="end" fill="#58b8a6" font-size="9" class="f-mono">DESK@BEACHWOODQUANTUM.COM</text>
+</svg>

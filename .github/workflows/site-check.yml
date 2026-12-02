@@ -313,6 +313,7 @@ jobs:
               ("index.html", "assets/beachwood-helix-og.jpg"),
               ("index.html", "assets/bilateral-clearing-workflow.svg"),
               ("index.html", "assets/us-onshore-footprint-map.svg"),
+              ("index.html", "assets/corporate-horizon-plate.svg"),
               ("index.html", "assets/engineering-architecture-plate.svg"),
               ("gem.html", "assets/gem-clearing-og.png"),
               ("gem.html", "assets/heater-treater-pid-plate.svg"),

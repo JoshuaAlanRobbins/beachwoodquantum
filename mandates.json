@@ -79,6 +79,19 @@
       "agent_card": "https://beachwoodquantum.com/.well-known/agent-card.json",
       "security_txt": "https://beachwoodquantum.com/.well-known/security.txt",
       "linkedin_newsletter": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+    },
+    "corporate_build_horizon": {
+      "entity_structure": "Domestic U.S. C-Corporation (The Beachwood Helix Corporation)",
+      "original_issuance_anchor_date": "2022-04-22",
+      "five_year_milestone_date": "2027-04-23",
+      "policy_alignment": "Aligned with the long-term small-to-scale enterprise-building intent of 26 U.S.C. § 1202—scaling proprietary clearing software (GEM), data architecture, and transferable field operating systems rather than localized extraction.",
+      "four_unified_pillars": {
+        "energy": "Index 01 — The Helix Price Guide (PV10-PV40), 60-month principal ceiling, and bilateral 3d/90d clearing.",
+        "employment": "Index 03 — Transferable field blueprints and Onsite Field-Gauger Workstations merging visual telemetry with real oilfield careers.",
+        "education": "Index 04 — Separate non-profit New Perspectives Energy Foundation (Edmond, OK Energy Library STEM beta), cleanly separated from commercial underwriting.",
+        "everywhere": "Stateless digital/phone execution from OKC (2014) to Annapolis, MD across 515,000+ addressable Lower 48 APIs with zero geographic lock-in."
+      },
+      "statutory_disclaimer": "Informational corporate milestone only; not an offer to sell securities or tax advice. Individual shareholder eligibility under 26 U.S.C. § 1202 (including § 1202(e) active-business tests) is determined solely by independent tax counsel."
     }
   },
   "security_and_integrity": {
@@ -103,7 +116,7 @@
     "commercial_epistemic_bleed_hits": 0,
     "zero_tail_standalone_sow_ratio": "4 of 5 commercial engagements (01, 02, 04, 05)",
     "on_site_payment_data_bytes_housed": 0,
-    "verified_public_endpoints_count": 21,
+    "verified_public_endpoints_count": 22,
     "offsite_continuity_anchors_count": 6,
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },

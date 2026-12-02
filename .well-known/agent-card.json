@@ -66,7 +66,7 @@
     {
       "id": "mandate_scoping_handoff",
       "name": "Agent-Prepared, Human-Approved Mandate Handoff",
-      "description": "Generates pre-staged deep-links (?engagement=01..05#contact) for authorized human signatories to request private SOWs and ACH/domestic wire invoices with zero on-site payment data housing.",
+      "description": "Generates pre-staged deep-links (Track 01: /?engagement=01..03#contact; Track 02: /commercialization.html?engagement=04..05#contact) for authorized human signatories to request private SOWs and ACH/domestic wire invoices with zero on-site payment data housing.",
       "tags": ["handoff", "B2A", "ACH", "wire", "human-in-the-loop"],
       "referenceUrl": "https://beachwoodquantum.com/?engagement=02#contact"
     }

@@ -46,9 +46,11 @@
 - **Counterparty Entity:** The Beachwood Helix Corporation (founded 2014; historical Oklahoma City, OK operating office reflected in legacy directories; principal executive office now Annapolis, Maryland; CEO & Authorized Signatory: Joshua Alan Robbins).
 - **Why `BeachwoodQuantum.com`:** Nearly 13 years of Lower 48 oilfield deal discipline anchor the balance sheet; Track 02 (`commercialization.html`) monetizes that buyer-side credibility for frontier compute teams; Horizon R&D (`spec.html`) and corporate lineage (`about.html`) are strictly separated from Track 01 well underwriting.
 - **Settlement Rail (Zero Payment Data Housing):** Direct private invoice under The Beachwood Helix Corporation accompanied by signed Form W-9 / EIN and active corporate good-standing confirmation, settled via **ACH or domestic wire**—zero third-party card processing or hosted payment credentials on `beachwoodquantum.com`.
-- **Verified Off-Site Continuity:**
+- **Verified Off-Site Continuity (6 Public Anchors):**
   - [Oil and Gas Startups Podcast — Inaugural Episode (Beachwood Marketing / Josh Robbins)](https://ogstartups.collide.io/episodes/beachwood-marketing-josh-robbins-on-oil-and-gas-startups-podcast)
   - [Oil and Gas Startups Podcast — Return Episode (Beachwood Cloud / Josh Robbins)](https://ogstartups.collide.io/episodes/beachwood-josh-robbins-on-oil-and-gas-startups)
+  - [Newswire.com (Jan 2021) — Beachwood × WellDatabase Partnership (Since 2018) & A&D Bench](https://www.newswire.com/news/beachwood-adds-business-development-expert-michael-falen-to-the-team-21295180)
+  - [Newswire.com (Feb 2021) — Beachwood Engineering Bench & WellDatabase Nationwide Data](https://www.newswire.com/news/beachwood-builds-tremendous-knowledge-and-expertise-by-adding-brandon-21315060)
   - [Energy For Everyone on LinkedIn (Free Public Commentary)](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416)
   - [Public Specification & Terms Repository (GitHub)](https://github.com/JoshuaAlanRobbins/beachwoodquantum)
 - **Mandate & Commercial Desk:** `desk@beachwoodquantum.com` | Direct Line: `+1-667-493-5648` | Annapolis, Maryland.

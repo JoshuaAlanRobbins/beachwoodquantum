@@ -1,0 +1,371 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 571" width="1024" height="571" role="img" aria-label="CAD P&amp;ID engineering schematic HT-WH-001 showing a Class 1500 production wellhead, 2-inch Schedule 80 surface piping and bypass manifold, 4-foot by 20-foot upright 3-phase heater-treater HT-101 with firetube and vertical exhaust stack, PCV-101 back-pressure valve, PSV-101 pop-off safety valve, LCV-101 oil outlet, LCV-102 water outlet, and RTU-100 SCADA telemetry node">
+  <defs>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#2b3840" opacity="0.6" />
+    </pattern>
+    <pattern id="mist-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#58b8a6" stroke-width="0.9" opacity="0.55" />
+      <line x1="0" y1="0" x2="6" y2="0" stroke="#58b8a6" stroke-width="0.9" opacity="0.35" />
+    </pattern>
+    <pattern id="concrete-hatch" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r="0.8" fill="#6f8590" opacity="0.55" />
+      <circle cx="7" cy="7" r="0.7" fill="#6f8590" opacity="0.45" />
+      <path d="M 4 8 L 6 5 L 8 8 Z" fill="none" stroke="#5c717c" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11171b" />
+      <stop offset="50%" stop-color="#151d22" />
+      <stop offset="100%" stop-color="#10161a" />
+    </linearGradient>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#58b8a6" />
+    </marker>
+    <marker id="arr-brass" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#cfa75f" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#65a8d6" />
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#8ea3ad" />
+    </marker>
+  </defs>
+
+  <style>
+    .f-sans { font-family: "Liberation Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .f-mono { font-family: "Liberation Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Canvas & Technical Blueprint Frame -->
+  <rect width="1024" height="571" fill="url(#bg-grad)" />
+  <rect x="24" y="48" width="976" height="486" fill="url(#dot-grid)" />
+  <rect x="16" y="14" width="992" height="543" fill="none" stroke="#2c3a43" stroke-width="1" />
+  <line x1="16" y1="48" x2="1008" y2="48" stroke="#2c3a43" stroke-width="1" />
+  <line x1="16" y1="534" x2="1008" y2="534" stroke="#2c3a43" stroke-width="1" />
+
+  <!-- Corner Registration Marks -->
+  <g stroke="#58b8a6" stroke-width="1.2" opacity="0.75">
+    <path d="M 16 26 L 16 14 L 28 14" fill="none" />
+    <path d="M 996 14 L 1008 14 L 1008 26" fill="none" />
+    <path d="M 16 545 L 16 557 L 28 557" fill="none" />
+    <path d="M 996 557 L 1008 557 L 1008 545" fill="none" />
+  </g>
+
+  <!-- Top Header Strip -->
+  <text x="30" y="36" fill="#f3f1ea" font-size="13.5" font-weight="700" letter-spacing="1.1" class="f-sans">SURFACE HEATER-TREATER P&amp;ID (HT-101)</text>
+  <text x="366" y="36" fill="#8296a0" font-size="11.5" letter-spacing="0.9" class="f-sans">/  BETA ONE FIRST-PARTY BOM SCHEMATIC</text>
+  <rect x="752" y="21" width="242" height="20" rx="2" fill="#172429" stroke="#58b8a6" stroke-width="0.9" />
+  <text x="873" y="34.5" text-anchor="middle" fill="#cfa75f" font-size="9.2" font-weight="700" letter-spacing="0.8" class="f-mono">DWG: HT-WH-001 • REV 1.0 • NTS</text>
+
+  <!-- ====================================================================== -->
+  <!-- TOP-LEFT ENGINEERING NOTES BLOCK (EXACT 2" SPECS, ZERO TYPOS)          -->
+  <!-- ====================================================================== -->
+  <g transform="translate(32, 62)">
+    <rect width="348" height="118" rx="2" fill="#121a1f" fill-opacity="0.95" stroke="#31444e" stroke-width="1" />
+    <text x="12" y="18" fill="#cfa75f" font-size="9.4" font-weight="700" letter-spacing="0.9" class="f-mono">ENGINEERING NOTES (FIRST-PARTY BOM):</text>
+    <line x1="12" y1="24" x2="336" y2="24" stroke="#283841" stroke-width="0.8" />
+    <g fill="#cfd9de" font-size="8.6" class="f-mono">
+      <text x="12" y="38">1. PIPING: 2&quot; SCH 80 ASTM A106 GR. B SEAMLESS</text>
+      <text x="12" y="52">2. VESSEL: 4&apos;-0&quot; O.D. × 20&apos;-0&quot; T-T 3-PHASE TREATER</text>
+      <text x="12" y="66">3. SURFACE IRON: 2&quot; 700 LB BALL, CHECK &amp; 125 PSI BP</text>
+      <text x="12" y="80">4. DUMPS &amp; RELIEF: 2&quot; G/O/W DUMPS + POP-OFF PSV-101</text>
+      <text x="12" y="94">5. CIVIL: 15&apos;×20&apos; POURED CONCRETE PAD &amp; CRANE SET</text>
+      <text x="12" y="108">6. TELEMETRY: SCADA RTU-100 (24VDC / 900 MHZ LINK)</text>
+    </g>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 1: PRODUCTION WELLHEAD (CLASS 1500 CHRISTMAS TREE)             -->
+  <!-- ====================================================================== -->
+  <g id="wellhead">
+    <text x="112" y="210" text-anchor="middle" fill="#f3f1ea" font-size="10.2" font-weight="700" letter-spacing="0.7" class="f-sans">WELLHEAD (CLASS 1500)</text>
+    <text x="112" y="223" text-anchor="middle" fill="#8296a0" font-size="8.3" class="f-mono">TUBING &amp; CASING TREE</text>
+
+    <!-- Subsurface Casing & Ground Line -->
+    <line x1="48" y1="454" x2="176" y2="454" stroke="#455c68" stroke-width="1.1" stroke-dasharray="6 3" />
+    <rect x="98" y="454" width="28" height="32" fill="#172228" stroke="#6f8590" stroke-width="1.2" />
+    <line x1="104" y1="454" x2="104" y2="486" stroke="#455c68" stroke-width="0.9" />
+    <line x1="120" y1="454" x2="120" y2="486" stroke="#455c68" stroke-width="0.9" />
+
+    <!-- Casing Head Spool & Tubing Head Flanges -->
+    <rect x="88" y="438" width="48" height="16" rx="1" fill="#1c2a31" stroke="#8ea3ad" stroke-width="1.2" />
+    <rect x="93" y="418" width="38" height="20" rx="1" fill="#172228" stroke="#8ea3ad" stroke-width="1.2" />
+    <!-- Casing Annulus Valve (left) -->
+    <line x1="88" y1="446" x2="64" y2="446" stroke="#8ea3ad" stroke-width="1.8" />
+    <polygon points="78,440 78,452 68,446" fill="#121a1f" stroke="#8ea3ad" stroke-width="1.1" />
+    <polygon points="58,440 58,452 68,446" fill="#121a1f" stroke="#8ea3ad" stroke-width="1.1" />
+    <text x="68" y="434" text-anchor="middle" fill="#7c919b" font-size="7.6" class="f-mono">CSG VLV</text>
+
+    <!-- Vertical Tree Stem -->
+    <line x1="112" y1="258" x2="112" y2="418" stroke="#8ea3ad" stroke-width="3.2" />
+
+    <!-- Top Pressure Gauge (PI-101) -->
+    <circle cx="112" cy="246" r="10" fill="#121a1f" stroke="#58b8a6" stroke-width="1.1" />
+    <text x="112" y="249" text-anchor="middle" fill="#58b8a6" font-size="7.2" font-weight="700" class="f-mono">PI</text>
+
+    <!-- Swab Valve (top) -->
+    <polygon points="105,268 119,268 112,279" fill="#172429" stroke="#8ea3ad" stroke-width="1.2" />
+    <polygon points="105,290 119,290 112,279" fill="#172429" stroke="#8ea3ad" stroke-width="1.2" />
+    <line x1="112" y1="279" x2="96" y2="279" stroke="#8ea3ad" stroke-width="1.1" />
+    <line x1="96" y1="273" x2="96" y2="285" stroke="#8ea3ad" stroke-width="1.3" />
+    <text x="90" y="282" text-anchor="end" fill="#8ea3ad" font-size="7.8" class="f-mono">SWAB</text>
+
+    <!-- Flow Tee at y=312 -->
+    <rect x="104" y="304" width="16" height="16" fill="#1c2a31" stroke="#58b8a6" stroke-width="1.2" />
+
+    <!-- Master Valve (MV-1) -->
+    <polygon points="105,342 119,342 112,354" fill="#172429" stroke="#cfa75f" stroke-width="1.2" />
+    <polygon points="105,366 119,366 112,354" fill="#172429" stroke="#cfa75f" stroke-width="1.2" />
+    <line x1="112" y1="354" x2="94" y2="354" stroke="#cfa75f" stroke-width="1.2" />
+    <line x1="94" y1="347" x2="94" y2="361" stroke="#cfa75f" stroke-width="1.5" />
+    <text x="88" y="352" text-anchor="end" fill="#cfa75f" font-size="8" font-weight="700" class="f-mono">MASTER</text>
+    <text x="88" y="362" text-anchor="end" fill="#8ea3ad" font-size="7.6" class="f-mono">VALVE</text>
+
+    <!-- Lower Master Valve (MV-2) -->
+    <polygon points="105,384 119,384 112,395" fill="#172429" stroke="#8ea3ad" stroke-width="1.2" />
+    <polygon points="105,406 119,406 112,395" fill="#172429" stroke="#8ea3ad" stroke-width="1.2" />
+
+    <!-- Horizontal Wing & Choke Assembly exiting Flow Tee at y=312 -->
+    <line x1="120" y1="312" x2="228" y2="312" stroke="#58b8a6" stroke-width="2.6" />
+    <!-- Wing Valve -->
+    <polygon points="134,305 134,319 146,312" fill="#172429" stroke="#58b8a6" stroke-width="1.2" />
+    <polygon points="158,305 158,319 146,312" fill="#172429" stroke="#58b8a6" stroke-width="1.2" />
+    <line x1="146" y1="312" x2="146" y2="298" stroke="#58b8a6" stroke-width="1.1" />
+    <line x1="140" y1="298" x2="152" y2="298" stroke="#58b8a6" stroke-width="1.4" />
+    <text x="146" y="291" text-anchor="middle" fill="#cfd9de" font-size="7.8" class="f-mono">WING</text>
+
+    <!-- Adjustable Choke -->
+    <rect x="176" y="303" width="22" height="18" rx="1" fill="#162329" stroke="#cfa75f" stroke-width="1.2" />
+    <line x1="179" y1="318" x2="195" y2="306" stroke="#cfa75f" stroke-width="1.2" />
+    <text x="187" y="334" text-anchor="middle" fill="#cfa75f" font-size="7.8" font-weight="700" class="f-mono">CHOKE</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 2: 2" SCH 80 PIPING & BYPASS MANIFOLD                          -->
+  <!-- ====================================================================== -->
+  <g id="manifold">
+    <text x="330" y="230" text-anchor="middle" fill="#f3f1ea" font-size="10.2" font-weight="700" letter-spacing="0.7" class="f-sans">2&quot; PIPING &amp; MANIFOLD</text>
+    <text x="330" y="243" text-anchor="middle" fill="#8296a0" font-size="8.2" class="f-mono">ASTM A106 GR. B • 700 LB IRON</text>
+
+    <!-- Flowline Label -->
+    <text x="219" y="302" text-anchor="middle" fill="#58b8a6" font-size="7.5" class="f-mono">2&quot; SCH 80</text>
+
+    <!-- Manifold Split Node x=240 -->
+    <line x1="228" y1="312" x2="242" y2="312" stroke="#58b8a6" stroke-width="2.6" />
+    <line x1="242" y1="274" x2="242" y2="350" stroke="#58b8a6" stroke-width="2.2" />
+
+    <!-- Upper Primary Treater Run (y=274) -->
+    <line x1="242" y1="274" x2="394" y2="274" stroke="#58b8a6" stroke-width="2.6" />
+    <!-- 2" Ball Valve BV-101 -->
+    <polygon points="274,267 274,281 286,274" fill="#172429" stroke="#58b8a6" stroke-width="1.2" />
+    <polygon points="298,267 298,281 286,274" fill="#172429" stroke="#58b8a6" stroke-width="1.2" />
+    <circle cx="286" cy="274" r="3" fill="#58b8a6" />
+    <text x="286" y="261" text-anchor="middle" fill="#cfd9de" font-size="7.6" class="f-mono">2&quot; BALL (BV-101)</text>
+
+    <!-- 2" Check Valve CK-101 (Proper ISA Check Symbol) -->
+    <line x1="340" y1="266" x2="360" y2="282" stroke="#cfa75f" stroke-width="1.5" />
+    <line x1="340" y1="266" x2="340" y2="282" stroke="#cfa75f" stroke-width="1.3" />
+    <line x1="360" y1="266" x2="360" y2="282" stroke="#cfa75f" stroke-width="1.3" />
+    <polygon points="354,274 360,282 351,280" fill="#cfa75f" />
+    <text x="350" y="294" text-anchor="middle" fill="#cfa75f" font-size="7.6" class="f-mono">2&quot; CHECK</text>
+
+    <!-- Lower Parallel 2" Bypass Line (y=350) -->
+    <line x1="242" y1="350" x2="394" y2="350" stroke="#6f8590" stroke-width="2" stroke-dasharray="5 3" />
+    <polygon points="306,343 306,357 318,350" fill="#172429" stroke="#8ea3ad" stroke-width="1.1" />
+    <polygon points="330,343 330,357 318,350" fill="#172429" stroke="#8ea3ad" stroke-width="1.1" />
+    <text x="318" y="370" text-anchor="middle" fill="#8ea3ad" font-size="7.8" class="f-mono">2&quot; BYPASS LINE (NC)</text>
+
+    <!-- Rejoin & Inlet Into HT-101 -->
+    <line x1="394" y1="274" x2="394" y2="350" stroke="#6f8590" stroke-width="2" />
+    <line x1="394" y1="274" x2="494" y2="274" stroke="#58b8a6" stroke-width="2.6" marker-end="url(#arr-teal)" />
+    <text x="454" y="266" text-anchor="middle" fill="#58b8a6" font-size="7.8" font-weight="700" class="f-mono">2&quot; INLET</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 3: 4'-0" x 20'-0" UPRIGHT 3-PHASE HEATER-TREATER (HT-101)      -->
+  <!-- ====================================================================== -->
+  <g id="heater-treater">
+    <!-- Dimension Callout: 4'-0" O.D. (Top) -->
+    <line x1="504" y1="108" x2="504" y2="128" stroke="#6f8590" stroke-width="0.9" />
+    <line x1="608" y1="108" x2="608" y2="128" stroke="#6f8590" stroke-width="0.9" />
+    <line x1="504" y1="116" x2="608" y2="116" stroke="#8ea3ad" stroke-width="1" />
+    <rect x="526" y="106" width="60" height="16" fill="#121a1f" />
+    <text x="556" y="118" text-anchor="middle" fill="#f3f1ea" font-size="9.2" font-weight="700" class="f-mono">4&apos;-0&quot; O.D.</text>
+
+    <!-- Dimension Callout: 20'-0" T-T (Left Vertical) -->
+    <line x1="466" y1="154" x2="496" y2="154" stroke="#6f8590" stroke-width="0.9" />
+    <line x1="466" y1="432" x2="496" y2="432" stroke="#6f8590" stroke-width="0.9" />
+    <line x1="474" y1="154" x2="474" y2="432" stroke="#8ea3ad" stroke-width="1" />
+    <text x="469" y="220" text-anchor="middle" fill="#cfd9de" font-size="8.6" font-weight="700" class="f-mono" transform="rotate(-90 469 220)">20&apos;-0&quot; T-T</text>
+
+    <!-- Vessel Shell (4' x 20' Upright Cylindrical Pressure Vessel) -->
+    <path d="M 504 162 A 52 28 0 0 1 608 162 L 608 424 A 52 24 0 0 1 504 424 Z" fill="#152026" stroke="#b4c6cf" stroke-width="2" />
+
+    <!-- Internal Stratified Fluid Zones -->
+    <!-- Water Bath (Bottom Heating Zone) -->
+    <path d="M 506 346 L 606 346 L 606 424 A 50 22 0 0 1 506 424 Z" fill="#183244" fill-opacity="0.72" />
+    <!-- Oil / Emulsion Separation Zone -->
+    <rect x="506" y="278" width="100" height="68" fill="#3a2f1d" fill-opacity="0.65" />
+    <line x1="506" y1="346" x2="606" y2="346" stroke="#65a8d6" stroke-width="1" stroke-dasharray="4 2" />
+    <line x1="506" y1="278" x2="606" y2="278" stroke="#cfa75f" stroke-width="1" stroke-dasharray="4 2" />
+
+    <!-- Mist Extractor & Coalescing Pack -->
+    <rect x="506" y="182" width="100" height="22" fill="url(#mist-hatch)" stroke="#58b8a6" stroke-width="1" />
+    <text x="556" y="196.5" text-anchor="middle" fill="#eef2ef" font-size="7.8" font-weight="700" class="f-mono">MIST EXTRACTOR</text>
+
+    <!-- Internal Baffles / Coalescing Plates -->
+    <line x1="506" y1="226" x2="574" y2="226" stroke="#8ea3ad" stroke-width="1.3" />
+    <line x1="538" y1="250" x2="606" y2="250" stroke="#8ea3ad" stroke-width="1.3" />
+
+    <!-- Zone Labels -->
+    <text x="556" y="170" text-anchor="middle" fill="#58b8a6" font-size="8.6" font-weight="700" class="f-mono">GAS PHASE</text>
+    <text x="556" y="241" text-anchor="middle" fill="#9eb2bc" font-size="7.6" class="f-mono">COALESCING BAFFLES</text>
+    <text x="556" y="314" text-anchor="middle" fill="#cfa75f" font-size="8.4" font-weight="700" class="f-mono">OIL / EMULSION</text>
+    <text x="556" y="366" text-anchor="middle" fill="#65a8d6" font-size="8.2" font-weight="700" class="f-mono">WATER BATH</text>
+
+    <!-- Firetube / Burner U-Tube Assembly inside Bottom Water Bath -->
+    <path d="M 484 396 L 584 396 A 11 11 0 0 1 584 418 L 484 418" fill="none" stroke="#d47b5a" stroke-width="2.4" />
+    <rect x="520" y="390" width="60" height="34" rx="2" fill="none" stroke="#d47b5a" stroke-width="0.9" stroke-dasharray="3 2" opacity="0.7" />
+    <text x="556" y="410" text-anchor="middle" fill="#f2b299" font-size="7.6" font-weight="700" class="f-mono">FIRETUBE</text>
+
+    <!-- Burner Box (Left Base) & VERTICAL EXHAUST STACK Rising Upward Cleanly -->
+    <rect x="466" y="408" width="22" height="16" rx="1" fill="#2b1e1a" stroke="#d47b5a" stroke-width="1.3" />
+    <text x="458" y="421" text-anchor="end" fill="#f2b299" font-size="7.6" font-weight="700" class="f-mono">BURNER</text>
+    <!-- Exhaust Stack Elbow turning UPWARD (Physically Accurate!) -->
+    <path d="M 484 396 L 452 396 Q 444 396 444 388 L 444 316" fill="none" stroke="#d47b5a" stroke-width="2.8" />
+    <line x1="444" y1="316" x2="444" y2="296" stroke="#d47b5a" stroke-width="1.4" marker-end="url(#arr-slate)" />
+    <text x="436" y="330" text-anchor="end" fill="#d47b5a" font-size="7.6" font-weight="700" class="f-mono">EXHAUST</text>
+    <text x="436" y="340" text-anchor="end" fill="#d47b5a" font-size="7.6" font-weight="700" class="f-mono">STACK ↑</text>
+
+    <!-- Structural Skirt Base & 15'x20' Poured Concrete Pad -->
+    <path d="M 508 430 L 500 456 L 612 456 L 604 430" fill="#1a252b" stroke="#9eb2bc" stroke-width="1.5" />
+    <rect x="486" y="456" width="140" height="22" fill="url(#concrete-hatch)" stroke="#8ea3ad" stroke-width="1.3" />
+    <text x="556" y="494" text-anchor="middle" fill="#f3f1ea" font-size="10.2" font-weight="700" letter-spacing="0.6" class="f-sans">3-PHASE HEATER-TREATER (HT-101)</text>
+    <text x="556" y="507" text-anchor="middle" fill="#8296a0" font-size="8.2" class="f-mono">15&apos;×20&apos; POURED CONCRETE PAD • SKIRT BASE</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 4: GAS / OIL / WATER OUTLETS & VALVES (SINGLE CLEAN TAGS)      -->
+  <!-- ====================================================================== -->
+  <!-- Top Gas Outlet Line + PSV-101 Pop-Off + Single PCV-101 Back-Pressure -->
+  <path d="M 556 134 L 556 88 L 918 88" fill="none" stroke="#58b8a6" stroke-width="2.6" marker-end="url(#arr-teal)" />
+
+  <!-- PSV-101 Pop-Off Safety Relief Valve (Vertical Branch) -->
+  <line x1="612" y1="88" x2="612" y2="66" stroke="#d47b5a" stroke-width="1.6" />
+  <polygon points="606,72 618,72 612,82" fill="#2b1e1a" stroke="#d47b5a" stroke-width="1.1" />
+  <line x1="612" y1="66" x2="626" y2="66" stroke="#d47b5a" stroke-width="1.4" />
+  <text x="632" y="69" fill="#f2b299" font-size="8" font-weight="700" class="f-mono">PSV-101 (POP-OFF)</text>
+
+  <!-- Single PCV-101 Back-Pressure Valve -->
+  <polygon points="810,81 810,95 822,88" fill="#172429" stroke="#58b8a6" stroke-width="1.2" />
+  <polygon points="834,81 834,95 822,88" fill="#172429" stroke="#58b8a6" stroke-width="1.2" />
+  <line x1="822" y1="88" x2="822" y2="74" stroke="#58b8a6" stroke-width="1.1" />
+  <path d="M 812 74 A 10 8 0 0 1 832 74 Z" fill="#172429" stroke="#58b8a6" stroke-width="1.1" />
+  <text x="822" y="63" text-anchor="middle" fill="#58b8a6" font-size="8.4" font-weight="700" class="f-mono">PCV-101 (125 PSI BP)</text>
+  <text x="928" y="84" fill="#58b8a6" font-size="8.2" font-weight="700" class="f-mono">2&quot; GAS</text>
+  <text x="928" y="95" fill="#9eb2bc" font-size="7.8" class="f-mono">TO SALES</text>
+
+  <!-- Oil Dump Outlet (LCV-101) -->
+  <line x1="608" y1="330" x2="918" y2="330" stroke="#cfa75f" stroke-width="2.5" marker-end="url(#arr-brass)" />
+  <polygon points="852,323 852,337 864,330" fill="#211f1a" stroke="#cfa75f" stroke-width="1.2" />
+  <polygon points="876,323 876,337 864,330" fill="#211f1a" stroke="#cfa75f" stroke-width="1.2" />
+  <line x1="864" y1="330" x2="864" y2="317" stroke="#cfa75f" stroke-width="1.1" />
+  <path d="M 855 317 A 9 7 0 0 1 873 317 Z" fill="#211f1a" stroke="#cfa75f" stroke-width="1.1" />
+  <text x="864" y="308" text-anchor="middle" fill="#cfa75f" font-size="8.5" font-weight="700" class="f-mono">LCV-101</text>
+  <text x="928" y="326" fill="#cfa75f" font-size="8.2" font-weight="700" class="f-mono">2&quot; OIL</text>
+  <text x="928" y="337" fill="#9eb2bc" font-size="7.8" class="f-mono">TO TANKS</text>
+
+  <!-- Water Dump Outlet (LCV-102) -->
+  <line x1="608" y1="382" x2="918" y2="382" stroke="#65a8d6" stroke-width="2.5" marker-end="url(#arr-blue)" />
+  <polygon points="852,375 852,389 864,382" fill="#14232d" stroke="#65a8d6" stroke-width="1.2" />
+  <polygon points="876,375 876,389 864,382" fill="#14232d" stroke="#65a8d6" stroke-width="1.2" />
+  <line x1="864" y1="382" x2="864" y2="369" stroke="#65a8d6" stroke-width="1.1" />
+  <path d="M 855 369 A 9 7 0 0 1 873 369 Z" fill="#14232d" stroke="#65a8d6" stroke-width="1.1" />
+  <text x="864" y="360" text-anchor="middle" fill="#65a8d6" font-size="8.5" font-weight="700" class="f-mono">LCV-102</text>
+  <text x="928" y="378" fill="#65a8d6" font-size="8.2" font-weight="700" class="f-mono">2&quot; WATER</text>
+  <text x="928" y="389" fill="#9eb2bc" font-size="7.8" class="f-mono">TO SWD</text>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 5: INSTRUMENTATION LOOPS & SCADA RTU-100                       -->
+  <!-- ====================================================================== -->
+  <g id="scada">
+    <!-- ISA Field Instrument Bubbles (PSH, PT, TT, LT) -->
+    <!-- PSH-101 -->
+    <line x1="608" y1="168" x2="646" y2="168" stroke="#8ea3ad" stroke-width="1.1" />
+    <circle cx="660" cy="168" r="14" fill="#121a1f" stroke="#58b8a6" stroke-width="1.1" />
+    <text x="660" y="166" text-anchor="middle" fill="#58b8a6" font-size="7.4" font-weight="700" class="f-mono">PSH</text>
+    <text x="660" y="176" text-anchor="middle" fill="#9eb2bc" font-size="7" class="f-mono">101</text>
+
+    <!-- PT-101 -->
+    <line x1="608" y1="210" x2="646" y2="210" stroke="#8ea3ad" stroke-width="1.1" />
+    <circle cx="660" cy="210" r="14" fill="#121a1f" stroke="#58b8a6" stroke-width="1.1" />
+    <text x="660" y="208" text-anchor="middle" fill="#58b8a6" font-size="7.4" font-weight="700" class="f-mono">PT</text>
+    <text x="660" y="218" text-anchor="middle" fill="#9eb2bc" font-size="7" class="f-mono">101</text>
+
+    <!-- TT-101 -->
+    <line x1="608" y1="252" x2="646" y2="252" stroke="#8ea3ad" stroke-width="1.1" />
+    <circle cx="660" cy="252" r="14" fill="#121a1f" stroke="#cfa75f" stroke-width="1.1" />
+    <text x="660" y="250" text-anchor="middle" fill="#cfa75f" font-size="7.4" font-weight="700" class="f-mono">TT</text>
+    <text x="660" y="260" text-anchor="middle" fill="#9eb2bc" font-size="7" class="f-mono">101</text>
+
+    <!-- LT-101 -->
+    <line x1="608" y1="294" x2="646" y2="294" stroke="#8ea3ad" stroke-width="1.1" />
+    <circle cx="660" cy="294" r="14" fill="#121a1f" stroke="#65a8d6" stroke-width="1.1" />
+    <text x="660" y="292" text-anchor="middle" fill="#65a8d6" font-size="7.4" font-weight="700" class="f-mono">LT</text>
+    <text x="660" y="302" text-anchor="middle" fill="#9eb2bc" font-size="7" class="f-mono">101</text>
+
+    <!-- Dashed Telemetry Signal Bus to RTU-100 -->
+    <path d="M 674 168 L 748 168 L 748 214 L 784 214" fill="none" stroke="#58b8a6" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M 674 210 L 740 210 L 740 226 L 784 226" fill="none" stroke="#58b8a6" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M 674 252 L 740 252 L 740 238 L 784 238" fill="none" stroke="#cfa75f" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M 674 294 L 748 294 L 748 250 L 784 250" fill="none" stroke="#65a8d6" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="712" y="162" text-anchor="middle" fill="#8296a0" font-size="7.4" class="f-mono">24VDC / RS-485</text>
+
+    <!-- SCADA RTU-100 Enclosure & 900 MHz Mast -->
+    <line x1="824" y1="120" x2="824" y2="200" stroke="#9eb2bc" stroke-width="2" />
+    <line x1="814" y1="130" x2="834" y2="130" stroke="#58b8a6" stroke-width="1.2" />
+    <line x1="817" y1="140" x2="831" y2="140" stroke="#58b8a6" stroke-width="1.2" />
+    <circle cx="824" cy="120" r="3" fill="#58b8a6" />
+    <text x="842" y="132" fill="#58b8a6" font-size="8" font-weight="700" class="f-mono">900 MHZ</text>
+    <text x="842" y="143" fill="#8ea3ad" font-size="7.6" class="f-mono">SCADA ANTENNA</text>
+
+    <rect x="784" y="200" width="108" height="66" rx="2" fill="#162228" stroke="#58b8a6" stroke-width="1.2" />
+    <rect x="794" y="210" width="88" height="16" rx="1" fill="#10181c" stroke="#2c3a43" stroke-width="0.9" />
+    <text x="838" y="221" text-anchor="middle" fill="#58b8a6" font-size="8.4" font-weight="700" class="f-mono">RTU-100 NODE</text>
+    <text x="838" y="241" text-anchor="middle" fill="#cfd9de" font-size="7.8" class="f-mono">LOCAL TELEMETRY</text>
+    <text x="838" y="254" text-anchor="middle" fill="#cfa75f" font-size="7.6" class="f-mono">24VDC • ALARM LINK</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- BOTTOM-RIGHT CAD ENGINEERING TITLE BLOCK (SINGLE CLEAN SCALE: NTS)     -->
+  <!-- ====================================================================== -->
+  <g transform="translate(696, 424)">
+    <rect width="296" height="94" fill="#121a1f" stroke="#455c68" stroke-width="1.2" />
+    <line x1="0" y1="24" x2="296" y2="24" stroke="#31444e" stroke-width="1" />
+    <line x1="0" y1="52" x2="296" y2="52" stroke="#31444e" stroke-width="1" />
+    <line x1="0" y1="74" x2="296" y2="74" stroke="#31444e" stroke-width="1" />
+    <line x1="154" y1="52" x2="154" y2="94" stroke="#31444e" stroke-width="1" />
+    <line x1="226" y1="74" x2="226" y2="94" stroke="#31444e" stroke-width="1" />
+
+    <text x="10" y="16" fill="#cfa75f" font-size="9" font-weight="700" letter-spacing="0.8" class="f-mono">THE BEACHWOOD HELIX CORPORATION</text>
+    <text x="10" y="36" fill="#8296a0" font-size="7.2" class="f-mono">DRAWING TITLE</text>
+    <text x="10" y="47" fill="#f3f1ea" font-size="9.4" font-weight="700" class="f-sans">Surface Heater-Treater &amp; Wellhead Hookup</text>
+
+    <text x="10" y="66" fill="#cfd9de" font-size="8.2" class="f-mono">DWG NO: HT-WH-001</text>
+    <text x="164" y="66" fill="#58b8a6" font-size="8.2" font-weight="700" class="f-mono">BOM: $50,000 (BETA 1)</text>
+
+    <text x="10" y="87" fill="#9eb2bc" font-size="8" class="f-mono">UNIT: UPSTREAM FIELD</text>
+    <text x="164" y="87" fill="#9eb2bc" font-size="8" class="f-mono">SCALE: NTS</text>
+    <text x="236" y="87" fill="#cfa75f" font-size="8" font-weight="700" class="f-mono">REV: 1.0</text>
+  </g>
+
+  <!-- Bottom Index Strip -->
+  <text x="30" y="549" fill="#9eb2bc" font-size="9.2" font-weight="700" letter-spacing="0.9" class="f-mono">INDEX 03 • GEM</text>
+  <line x1="138" y1="539" x2="138" y2="553" stroke="#2c3a43" stroke-width="1" />
+  <rect x="150" y="539" width="66" height="14" rx="1.5" fill="#152c2a" stroke="#58b8a6" stroke-width="0.8" />
+  <text x="183" y="549" text-anchor="middle" fill="#58b8a6" font-size="8.2" font-weight="700" class="f-mono">PV38 BETA 1</text>
+  <rect x="224" y="539" width="84" height="14" rx="1.5" fill="#211f1a" stroke="#cfa75f" stroke-width="0.8" />
+  <text x="266" y="549" text-anchor="middle" fill="#cfa75f" font-size="8.2" font-weight="700" class="f-mono">10.7-MO PAYBACK</text>
+  <text x="324" y="549" fill="#8296a0" font-size="8.8" class="f-mono">FIRST-PARTY EQUIPMENT, PAD, CRANE &amp; IRON QUOTES ONLY  |  ZERO THEATER</text>
+  <text x="994" y="549" text-anchor="end" fill="#58b8a6" font-size="9" class="f-mono">BEACHWOODQUANTUM.COM/GEM.HTML</text>
+</svg>

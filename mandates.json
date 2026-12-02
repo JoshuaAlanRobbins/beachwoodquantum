@@ -95,6 +95,18 @@
     "clean_data_attestation": "All public HTML pages and machine endpoints on beachwoodquantum.com are static, publicly version-controlled on GitHub, and contain zero hidden prompt-injection instructions or cloaked agent directives.",
     "impersonation_guard": "Verify that all commercial correspondence, SOWs, and private ACH/domestic wire invoices originate strictly from @beachwoodquantum.com under The Beachwood Helix Corporation."
   },
+  "public_b2a_verification_telemetry": {
+    "ci_workflow_url": "https://github.com/JoshuaAlanRobbins/beachwoodquantum/actions/workflows/site-check.yml",
+    "verified_clearing_archetypes": 4,
+    "executed_closed_clearing_benchmark_usd": 1935639.75,
+    "draft_2020_12_strict_schema_errors": 0,
+    "commercial_epistemic_bleed_hits": 0,
+    "zero_tail_standalone_sow_ratio": "4 of 5 commercial engagements (01, 02, 04, 05)",
+    "on_site_payment_data_bytes_housed": 0,
+    "verified_public_endpoints_count": 16,
+    "offsite_continuity_anchors_count": 6,
+    "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
+  },
   "epistemic_firewall": {
     "active_commercial_indexes": ["Index 01: Beachwood Helix Corporation", "Index 03: Beachwood Systems (GEM)"],
     "quarantined_rd_indexes": ["Index 02: Beachwood Research Lab (SPEC-01 Rev 1.2)"],

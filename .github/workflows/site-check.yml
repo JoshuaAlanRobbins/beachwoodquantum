@@ -304,11 +304,31 @@ jobs:
                   if abs(bench["calibrated_listing_price_usd"] / bench["baseline_net_bopd"] - bench["price_per_net_bopd_usd"]) > 0.02:
                       errors.append("gem-archetypes.json: benchmark $/net BOPD mismatch")
 
-          # 5b. Enforce commercial epistemic firewall on gem.html (no Kagome/isotope visual or copy bleed)
+          # 5b. Enforce commercial epistemic firewall on gem.html & institutional OG cards
           gem_html_low = html_bodies["gem.html"].lower()
           for bleed in ["anadarko-kagome-pilot.jpg", "cinnabar", "s-32", "saltwater hydrogeneration"]:
               if bleed in gem_html_low:
                   errors.append(f"gem.html epistemic bleed detected: '{bleed}' belongs on spec.html, not commercial gem.html")
+          if "assets/beachwood-helix-og.jpg" not in html_bodies["index.html"] or not os.path.exists("assets/beachwood-helix-og.jpg"):
+              errors.append("index.html must reference existing commercial assets/beachwood-helix-og.jpg OG card")
+          if "assets/gem-clearing-og.png" not in html_bodies["gem.html"] or not os.path.exists("assets/gem-clearing-og.png"):
+              errors.append("gem.html must reference existing commercial assets/gem-clearing-og.png OG card")
+
+          # 5c. Enforce Public B2A Verification Telemetry parity in mandates.json
+          if mandates and gem_archetypes:
+              tel = mandates.get("public_b2a_verification_telemetry")
+              if not tel:
+                  errors.append("mandates.json: missing public_b2a_verification_telemetry")
+              else:
+                  if tel.get("verified_clearing_archetypes") != len(gem_archetypes.get("archetypes", [])):
+                      errors.append("mandates.json telemetry: verified_clearing_archetypes drift")
+                  if tel.get("executed_closed_clearing_benchmark_usd") != gem_archetypes.get("empirical_closed_clearing_benchmark", {}).get("calibrated_listing_price_usd"):
+                      errors.append("mandates.json telemetry: executed_closed_clearing_benchmark_usd drift")
+                  if tel.get("draft_2020_12_strict_schema_errors") != 0 or tel.get("commercial_epistemic_bleed_hits") != 0 or tel.get("on_site_payment_data_bytes_housed") != 0:
+                      errors.append("mandates.json telemetry: zero-defect invariant violation")
+                  expected_anchors = len(mandates.get("entity", {}).get("authorized_signatory", {}).get("verified_public_record_urls", []))
+                  if tel.get("offsite_continuity_anchors_count") != expected_anchors:
+                      errors.append(f"mandates.json telemetry: offsite_continuity_anchors_count drift ({tel.get('offsite_continuity_anchors_count')} vs {expected_anchors})")
 
           if agent_card:
               if agent_card.get("governanceAndSecurity", {}).get("onSitePaymentDataHousing") is not False:

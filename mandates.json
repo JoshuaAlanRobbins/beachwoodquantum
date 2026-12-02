@@ -108,7 +108,7 @@
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },
   "epistemic_firewall": {
-    "active_commercial_indexes": ["Index 01: Beachwood Helix Corporation", "Index 03: Beachwood Systems (GEM)"],
+    "active_commercial_indexes": ["Index 01: The Beachwood Helix Corporation", "Index 03: Beachwood Systems (GEM)"],
     "quarantined_rd_indexes": ["Index 02: Beachwood Research Lab (SPEC-01 Rev 1.2)"],
     "stewardship_indexes": ["Index 04: Beachwood Foundational Ecosystem"],
     "underwriting_rule": "Active commercial underwriting relies exclusively on conservative rock economics, verified trailing NOI, and first-party equipment/crew quotes. Unvalidated frontier physics heuristics are explicitly quarantined and never substituted for bankable underwriting."

@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://beachwoodquantum.com/.well-known/agent-card.json</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://beachwoodquantum.com/gem-archetypes.json</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>

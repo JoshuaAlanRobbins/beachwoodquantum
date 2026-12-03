@@ -1,10 +1,10 @@
 {
   "protocolVersion": "0.3.0",
   "name": "The Beachwood Helix Corporation (Beachwood Quantum)",
-  "description": "Independent Lower 48 upstream clearing standard (The Helix Price Guide, PV10-PV40), 515,000+ mapped API well files (GEM System), bilateral 3-day / 90-day digital execution, and fixed-scope industrial commercialization for frontier compute teams.",
+  "description": "Independent Lower 48 upstream clearing standard (The Helix Price Guide, PV10-PV40), 515,000+ addressable Lower 48 APIs via stateless GEM overlay, bilateral 3-day / 90-day digital execution, and fixed-scope industrial commercialization for frontier compute teams.",
   "url": "https://beachwoodquantum.com/",
   "version": "1.5.0",
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-03",
   "provider": {
     "organization": "The Beachwood Helix Corporation",
     "url": "https://beachwoodquantum.com/",
@@ -46,14 +46,14 @@
     {
       "id": "helix_clearing_evaluation",
       "name": "Helix Price Guide (PV10-PV40) Clearing Evaluation",
-      "description": "Grades Lower 48 upstream oil and gas assets against a 60-month Full Principal Recovery ceiling (Beta One <=12m, Beta Two 12-24m, RBL 24-60m, Non-Clearing >60m).",
+      "description": "Screens Lower 48 upstream oil and gas assets on Stage 1 payout speed (Beta One <=12m, Beta Two 12-24m, Core 24-60m, Non-Clearing >60m) and underwrites Stage 2 decline-adjusted DCF PV10-PV40 IRR.",
       "tags": ["energy", "upstream", "PV10-PV40", "principal-recovery", "underwriting"],
       "referenceUrl": "https://beachwoodquantum.com/mandates.json"
     },
     {
       "id": "gem_well_file_grading",
-      "name": "GEM 515,000+ Mapped Lower 48 API Well File Inspection",
-      "description": "Translates first-party field quotes and surface development plans across Unified GEM, Banking, Field & Wrench, and One Signature AI Brief lenses.",
+      "name": "GEM 515,000+ Addressable Lower 48 API Overlay Inspection",
+      "description": "Translates first-party field quotes and surface development plans across Unified GEM, Banking, Field & Wrench, and Executive Decision Brief lenses.",
       "tags": ["GEM", "Lower-48", "oil-assets", "first-party-quotes"],
       "referenceUrl": "https://beachwoodquantum.com/gem.html"
     },
@@ -67,7 +67,7 @@
     {
       "id": "mandate_scoping_handoff",
       "name": "Agent-Prepared, Human-Approved Mandate Handoff",
-      "description": "Generates pre-staged deep-links (Track 01: /?engagement=01..03#contact; Track 02: /commercialization.html?engagement=04..05#contact) for authorized human signatories to request private SOWs and ACH/domestic wire invoices with zero on-site payment data housing.",
+      "description": "Generates pre-staged deep-links (Track 01: /?engagement=01..03#contact; Off-Market Owner Price Check: /?engagement=price-check#contact; Track 02: /commercialization.html?engagement=04..05#contact) for authorized human signatories to request private SOWs and ACH/domestic wire invoices with zero on-site payment data housing.",
       "tags": ["handoff", "B2A", "ACH", "wire", "human-in-the-loop"],
       "referenceUrl": "https://beachwoodquantum.com/?engagement=02#contact"
     }

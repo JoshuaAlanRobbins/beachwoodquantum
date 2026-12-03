@@ -322,11 +322,11 @@ jobs:
               if "under the beachwood helix corporation umbrella" in open(p_gov, encoding="utf-8").read().lower():
                   errors.append(f"Non-profit governance wording drift in {p_gov}: independent non-profit must not sit under C-Corp umbrella")
           required_page_assets = [
-              ("index.html", "assets/helix-clearing-og.png"),
+              ("index.html", "assets/helix-clearing-og-v2.png"),
               ("index.html", "assets/bilateral-clearing-workflow.svg"),
-              ("about.html", "assets/helix-clearing-og.png"),
-              ("sow.html", "assets/helix-clearing-og.png"),
-              ("agreement.html", "assets/helix-clearing-og.png"),
+              ("about.html", "assets/helix-clearing-og-v2.png"),
+              ("sow.html", "assets/helix-clearing-og-v2.png"),
+              ("agreement.html", "assets/helix-clearing-og-v2.png"),
               ("commercialization.html", "assets/beachwood-helix-og.jpg"),
               ("preprint-01.html", "assets/beachwood-helix-og.jpg"),
               ("about.html", "assets/us-onshore-footprint-map.svg"),

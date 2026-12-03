@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pre-Print 01: Wellhead Power Conditioning, Co-Product LCOE &amp; Edge Dispatch | The Beachwood Helix Corporation</title>
+  <meta
+    name="description"
+    content="Engineering Reference Pre-Print 01 (Rev 1.0) by The Beachwood Helix Corporation — dimensional mass-energy balance for produced-brine ORC and stranded-gas power conditioning, H2S/NaCl/45Q co-product net LCOE, and IEEE 1547-2018 sub-3-cycle (45.0 ms) edge compute dispatch."
+  />
+  <link rel="canonical" href="https://beachwoodquantum.com/preprint-01.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="theme-color" content="#1d3c45" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Beachwood Quantum | The Beachwood Helix Corporation" />
+  <meta property="og:url" content="https://beachwoodquantum.com/preprint-01.html" />
+  <meta property="og:title" content="Pre-Print 01: Wellhead Power Conditioning, Co-Product LCOE &amp; Edge Dispatch" />
+  <meta property="og:description" content="Dimensional engineering pre-print covering IEEE 1547-2018 / UL 1741 SB wellhead power conditioning, co-product net LCOE under 26 U.S.C. § 45Q floors, and 45.0 ms Console 2028 edge compute dispatch." />
+  <meta property="og:image" content="https://beachwoodquantum.com/assets/beachwood-helix-og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pre-Print 01: Wellhead Power Conditioning, Co-Product LCOE &amp; Edge Dispatch" />
+  <meta name="twitter:description" content="Engineering Reference Pre-Print (Rev 1.0): produced-brine &amp; stranded-gas busbar math, co-product net LCOE, and sub-3-cycle (45.0 ms) edge compute load following." />
+  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/beachwood-helix-og.jpg" />
+  <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
+  <link rel="alternate" type="text/plain" title="Beachwood Quantum Full Executive & Legal Dossier" href="https://beachwoodquantum.com/llms-full.txt" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum A2A Agent Card" href="https://beachwoodquantum.com/.well-known/agent-card.json" />
+  <!-- Pinned KaTeX 0.16.11 with verified SHA-384 SRI -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"
+    integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+"
+    crossorigin="anonymous"
+  />
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"
+    integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk"
+    crossorigin="anonymous"
+  ></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Pre-Print 01: Wellhead Power Conditioning, Co-Product Net LCOE, and Edge Compute Dispatch",
+    "url": "https://beachwoodquantum.com/preprint-01.html",
+    "version": "1.0",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "description": "Engineering Reference Pre-Print (Rev 1.0) presenting closed-form SI and oilfield mass-energy equations for produced-brine binary ORC and stranded-gas power conditioning (IEEE 1547-2018 / UL 1741 SB), co-product net LCOE (H2S elemental sulfur, brine NaCl, and statutory 26 U.S.C. § 45Q floors), and sub-3-cycle (45.0 ms) edge compute load following. Strictly quarantined from active Track 01 PDP underwriting.",
+    "author": {
+      "@type": "Organization",
+      "name": "The Beachwood Helix Corporation",
+      "url": "https://beachwoodquantum.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Beachwood Helix Corporation",
+      "url": "https://beachwoodquantum.com/"
+    },
+    "about": [
+      "IEEE Std 1547-2018 and UL 1741 SB busbar power conditioning",
+      "Produced-brine binary Organic Rankine Cycle (ORC) and stranded associated gas",
+      "Co-product net behind-the-meter LCOE and 26 U.S.C. § 45Q statutory capture floors",
+      "Deterministic 45.0 ms (sub-3-cycle) edge compute synthetic damping (Console 2028)"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #f2f0ea;
+      --surface-alt: #eae7df;
+      --text: #181816;
+      --muted: #57554f;
+      --border: #dad6cc;
+      --accent: #1d3c45;
+      --accent-hover: #142b32;
+      --sage: #3d5a4c;
+      --brass: #9a7432;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.5rem;
+      z-index: 100;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.5rem 0.9rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 0.75rem; }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      font-size: 16.5px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+    .paper-col { width: 100%; max-width: 860px; margin: 0 auto; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(250, 249, 246, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding: 1.05rem 0;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; flex-direction: column; gap: 0.1rem; color: var(--text); text-decoration: none; }
+    .brand:hover { text-decoration: none; }
+    .brand-title { font-size: 1.06rem; font-weight: 700; letter-spacing: 0.015em; }
+    .brand-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 0.48rem 0.8rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); text-decoration: none; }
+
+    .hero { padding: 3.6rem 0 2.6rem; border-bottom: 1px solid var(--border); }
+
+    .eyebrow {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.75rem;
+    }
+    h1 {
+      font-size: clamp(1.85rem, 3.5vw, 2.55rem);
+      line-height: 1.18;
+      letter-spacing: -0.016em;
+      margin: 0 0 1rem;
+      font-weight: 600;
+    }
+    h2 {
+      font-size: clamp(1.42rem, 2.4vw, 1.82rem);
+      line-height: 1.25;
+      letter-spacing: -0.012em;
+      margin: 0 0 0.9rem;
+      font-weight: 600;
+    }
+    h3 {
+      font-size: 1.08rem;
+      line-height: 1.35;
+      margin: 1.75rem 0 0.65rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .lead { font-size: 1.04rem; color: var(--muted); margin: 0 0 1.35rem; }
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem 1.15rem;
+      padding: 0.85rem 1.05rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--brass);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .meta-strip strong { color: var(--text); }
+
+    .toc-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.1rem;
+      margin-top: 1.2rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    section { padding: 3.15rem 0; border-bottom: 1px solid var(--border); }
+    section.section-alt { background-color: var(--surface); }
+
+    /* Single-Column Enlarged KaTeX Equation Blocks */
+    .eq-block {
+      position: relative;
+      margin: 1.15rem 0 1.25rem;
+      padding: 1.15rem 1.35rem;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      max-width: 100%;
+    }
+    section.section-alt .eq-block { background-color: #ffffff; }
+    .eq-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0.55rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .eq-math {
+      font-size: 1.12rem;
+      padding: 0.25rem 0;
+      min-width: 0;
+    }
+    .eq-math .katex-display {
+      position: relative;
+      margin: 0.6rem 0;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding-bottom: 0.15rem;
+    }
+    .katex { position: relative; }
+
+    .closure-note {
+      position: relative;
+      margin: 0.6rem 0 1.2rem;
+      padding: 0.75rem 1rem;
+      background-color: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.84rem;
+      color: var(--muted);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      max-width: 100%;
+    }
+    .closure-note strong { color: var(--text); }
+    .closure-note ul { margin: 0.35rem 0 0; padding-left: 1.2rem; }
+    .closure-note li { margin: 0.2rem 0; }
+
+    .takeaway-box {
+      margin: 1.65rem 0 0;
+      padding: 1.15rem 1.35rem;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--sage);
+      font-size: 0.96rem;
+      line-height: 1.62;
+    }
+    section.section-alt .takeaway-box { background-color: #ffffff; }
+    .takeaway-kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin: 0 0 0.4rem;
+    }
+    .takeaway-box p { margin: 0; color: var(--text); }
+
+    .caution-box {
+      margin: 1.25rem 0;
+      padding: 1rem 1.2rem;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brass);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      line-height: 1.58;
+      color: var(--muted);
+    }
+    section.section-alt .caution-box { background-color: #ffffff; }
+    .caution-box strong { color: var(--text); }
+    .caution-box ul { margin: 0.45rem 0 0; padding-left: 1.2rem; }
+    .caution-box li { margin: 0.25rem 0; }
+
+    .table-scroll {
+      position: relative;
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 1rem 0 1.25rem;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+    }
+    section.section-alt .table-scroll { background-color: #ffffff; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.83rem;
+      min-width: 620px;
+    }
+    th, td {
+      padding: 0.65rem 0.8rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background-color: var(--surface);
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    tr:last-child td { border-bottom: none; }
+
+    .ref-list {
+      margin: 0;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .ref-list li { margin-bottom: 0.75rem; }
+    .ref-list strong { color: var(--text); }
+
+    .site-footer {
+      padding: 2.5rem 0 3rem;
+      background-color: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .footer-inner p { margin: 0 0 0.35rem; }
+
+    @media (max-width: 820px) {
+      .nav-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+        padding-top: 0.85rem;
+        border-top: 1px solid var(--border);
+      }
+      .nav-links.is-open { display: flex; }
+      .eq-block { padding: 0.95rem 0.95rem; }
+      .eq-math { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">Beachwood Quantum</span>
+        <span class="brand-sub">The Beachwood Helix Corporation &bull; Pre-Print 01</span>
+      </a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="bw-nav-toggle"
+        aria-expanded="false"
+        aria-controls="bw-primary-nav"
+      >
+        Menu
+      </button>
+      <nav class="nav-links" id="bw-primary-nav" aria-label="Pre-Print Navigation">
+        <a href="commercialization.html">&larr; Track 02 Compute</a>
+        <a href="spec.html">Field Spec</a>
+        <a href="#nomenclature">Nomenclature</a>
+        <a href="#module-1">Module I</a>
+        <a href="#module-2">Module II</a>
+        <a href="#module-3">Module III</a>
+        <a href="#references">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="paper-col">
+          <p class="eyebrow">Engineering Reference Pre-Print 01 &bull; Rev 1.0 &bull; December 2, 2026</p>
+          <h1>Wellhead Power Conditioning, Co-Product \(\text{LCOE}_{\text{net}}\), and Edge Compute Dispatch</h1>
+          <p class="lead">
+            Closed-form SI and oilfield mass-energy equations for converting co-produced brine
+            thermal head and stranded associated gas into IEEE Std 1547-2018 / UL 1741 SB busbar
+            electricity, quantifying net co-product cost offsets under statutory 26 U.S.C. &sect; 45Q
+            capture floors, and bounding sub-3-cycle (\(45.0\text{ ms}\)) edge compute load following
+            for Console 2028 nodes.
+          </p>
+          <div class="meta-strip" role="note" aria-label="Epistemic Tier and Quarantine Notice">
+            <span><strong>Epistemic Tier:</strong> Engineering Reference Pre-Print (Rev 1.0) &middot; Site-Specific Field Validation Pending</span>
+            <span><strong>Commercial Quarantine:</strong> Strictly separated from Track 01 PDP clearing (<a href="index.html">index.html</a> &amp; <a href="gem.html">gem.html</a>)</span>
+            <span><strong>Publisher:</strong> The Beachwood Helix Corporation</span>
+          </div>
+          <nav class="toc-bar" aria-label="Pre-Print Sections">
+            <a href="#nomenclature">0. Nomenclature &amp; Units</a>
+            <a href="#module-1">I. Power Conditioning</a>
+            <a href="#module-2">II. Co-Product \(\text{LCOE}_{\text{net}}\)</a>
+            <a href="#module-3">III. Edge Compute Dispatch</a>
+            <a href="#references">IV. Standards &amp; References</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 0: Nomenclature -->
+    <section id="nomenclature" class="section-alt">
+      <div class="container">
+        <div class="paper-col">
+          <p class="eyebrow">Section 0 &bull; Dimensional Closure</p>
+          <h2>Master Nomenclature &amp; SI &harr; Oilfield Unit Closure</h2>
+          <p>
+            Every variable in this pre-print carries explicit SI and oilfield/commercial units
+            paired with exact API/NIST conversion factors so independent reviewers can reproduce
+            every figure without hidden scaling constants.
+          </p>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Symbol</th>
+                  <th>Physical Meaning</th>
+                  <th>SI Unit</th>
+                  <th>Oilfield / Commercial</th>
+                  <th>Exact Conversion</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>\(\dot{V}_b\)</td>
+                  <td>Produced brine volumetric flow rate</td>
+                  <td>\(\text{m}^3/\text{s}\)</td>
+                  <td>\(\text{BWPD}\) (\(\text{bbl/day}\))</td>
+                  <td>\(1\text{ BWPD} = \frac{0.1589873}{86{,}400}\text{ m}^3/\text{s} = 1.84013\times 10^{-6}\text{ m}^3/\text{s}\)</td>
+                </tr>
+                <tr>
+                  <td>\(\rho_b\)</td>
+                  <td>Produced brine density (salinity-adjusted)</td>
+                  <td>\(\text{kg/m}^3\)</td>
+                  <td>\(\text{lb}_m/\text{gal}\) (\(\text{ppg}\))</td>
+                  <td>\(\sim 1{,}070\text{ kg/m}^3\) (\(\approx 8.93\text{ ppg}\)) at \(\sim 100{,}000\text{ ppm}\) TDS NaCl</td>
+                </tr>
+                <tr>
+                  <td>\(c_{p,b}\)</td>
+                  <td>Brine isobaric specific heat capacity</td>
+                  <td>\(\text{kJ/(kg}\cdot\text{K)}\)</td>
+                  <td>\(\text{BTU/(lb}_m\cdot{}^\circ\text{F)}\)</td>
+                  <td>\(3.72\text{ kJ/(kg}\cdot\text{K)} \approx 0.889\text{ BTU/(lb}_m\cdot{}^\circ\text{F)}\) (vs. \(4.184\) pure water)</td>
+                </tr>
+                <tr>
+                  <td>\(T_{\text{in}}, T_{\text{out}}, T_0\)</td>
+                  <td>Inlet, outlet, and ambient sink temperatures</td>
+                  <td>\(\text{K}\)</td>
+                  <td>\({}^\circ\text{F}\)</td>
+                  <td>\(T[\text{K}] = \frac{5}{9}(T[{}^\circ\text{F}] - 32) + 273.15\); \(\Delta T[\text{K}] = \frac{5}{9}\Delta T[{}^\circ\text{F}]\)</td>
+                </tr>
+                <tr>
+                  <td>\(\dot{Q}_{\text{th}}\)</td>
+                  <td>Extracted brine thermal head</td>
+                  <td>\(\text{kW}_{\text{th}}\) (\(\text{kJ/s}\))</td>
+                  <td>\(\text{MMBTU/hr}\)</td>
+                  <td>\(1\text{ MMBTU/hr} = 293.071\text{ kW}_{\text{th}}\)</td>
+                </tr>
+                <tr>
+                  <td>\(\dot{V}_g\)</td>
+                  <td>Optional coupled stranded associated gas flow</td>
+                  <td>\(\text{Sm}^3/\text{s}\)</td>
+                  <td>\(\text{MSCF/d}\)</td>
+                  <td>\(1\text{ MSCF/d}\) (\(1{,}000\text{ BTU/scf}\)) \(= 12.211\text{ kW}_{\text{th}}\) (LHV basis)</td>
+                </tr>
+                <tr>
+                  <td>\(\eta_{\text{Carnot}}, \eta_{\text{ORC}}\)</td>
+                  <td>Carnot ceiling &amp; practical binary ORC efficiency</td>
+                  <td>dimensionless</td>
+                  <td>\(\%\)</td>
+                  <td>\(\eta_{\text{ORC}} = f_C \cdot (1 - T_0 / T_{\text{in}})\), \(f_C \in [0.35, 0.50]\)</td>
+                </tr>
+                <tr>
+                  <td>\(\eta_{\text{inv}}, f_{\text{par}}\)</td>
+                  <td>UL 1741 SB inverter eff. &amp; parasitic load fraction</td>
+                  <td>dimensionless</td>
+                  <td>\(\%\)</td>
+                  <td>\(\eta_{\text{inv}} \in [0.96, 0.98]\), \(f_{\text{par}} \in [0.12, 0.18]\)</td>
+                </tr>
+                <tr>
+                  <td>\(P_{\text{bus}}\)</td>
+                  <td>Net busbar electrical output at PCC</td>
+                  <td>\(\text{kW}_e\)</td>
+                  <td>\(\text{kW}_e\) / \(\text{MW}_e\)</td>
+                  <td>\(1\text{ MW}_e = 1{,}000\text{ kW}_e\)</td>
+                </tr>
+                <tr>
+                  <td>\(E_{\text{net}}\)</td>
+                  <td>Annual net delivered electrical energy</td>
+                  <td>\(\text{kWh/yr}\)</td>
+                  <td>\(\text{MWh/yr}\) / \(\text{GWh/yr}\)</td>
+                  <td>\(E_{\text{net}} = P_{\text{bus}} \cdot 8{,}760 \cdot \text{CF}\)</td>
+                </tr>
+                <tr>
+                  <td>\(\text{LCOE}_{\text{net}}\)</td>
+                  <td>Net levelized cost of electricity (behind-the-meter)</td>
+                  <td>\(\$/\text{kWh}\)</td>
+                  <td>\(\$/\text{MWh}\)</td>
+                  <td>\(\$0.01/\text{kWh} = \$10/\text{MWh}\)</td>
+                </tr>
+                <tr>
+                  <td>\(\Delta t_{\text{dispatch}}\)</td>
+                  <td>Total edge micro-utility control-loop latency</td>
+                  <td>\(\text{s}\) (\(\text{ms}\))</td>
+                  <td>\(\text{ms}\) / cycles (\(60\text{ Hz}\))</td>
+                  <td>\(1\text{ cycle} = 16.67\text{ ms}\) at \(60\text{ Hz}\) (\(45.0\text{ ms} = 2.70\text{ cycles}\))</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section I: Module One -->
+    <section id="module-1">
+      <div class="container">
+        <div class="paper-col">
+          <p class="eyebrow">Module I &bull; Power Conditioning</p>
+          <h2>Coupled Thermal Head to IEEE 1547-2018 / UL 1741 SB Busbar</h2>
+
+          <div class="eq-block">
+            <div class="eq-header">
+              <span>Coupled Mass-Energy Balance &amp; Busbar Net Electrical Output</span>
+              <span class="mono">EQ. 1.1</span>
+            </div>
+            <div class="eq-math">
+              $$\dot{m}_b = \rho_b \cdot \dot{V}_b = \rho_b \left(\frac{0.1589873}{86{,}400}\right)\text{BWPD} \qquad \left[\frac{\text{kg}}{\text{s}}\right]$$
+              $$\dot{Q}_{\text{th}} = \dot{m}_b\, c_{p,b}\,(T_{\text{in}} - T_{\text{out}}) \qquad \left[\text{kW}_{\text{th}}\right]$$
+              $$P_{\text{bus}} = \eta_{\text{inv}}\left[\dot{Q}_{\text{th}}\,\eta_{\text{ORC}}\,(1 - f_{\text{par,ORC}}) + \dot{Q}_{\text{gas}}\,\eta_{\text{gen}}\,(1 - f_{\text{par,gen}})\right] \qquad \left[\text{kW}_e\right]$$
+              $$\eta_{\text{ORC}} = f_C \left(1 - \frac{T_0}{T_{\text{in}}}\right) < 1 - \frac{T_0}{T_{\text{in}}}, \qquad f_C \in [0.35,\, 0.50]$$
+            </div>
+          </div>
+
+          <div class="closure-note">
+            <strong>Dimensional Closure Check:</strong>
+            <ul>
+              <li>\(\dot{m}_b\,c_{p,b}\,\Delta T\): \([\text{kg/s}]\cdot[\text{kJ/(kg}\cdot\text{K)}]\cdot[\text{K}] = [\text{kJ/s}] = [\text{kW}_{\text{th}}]\).</li>
+              <li>\(\eta_{\text{inv}}, \eta_{\text{ORC}}, f_{\text{par}}\) are dimensionless &rArr; \(P_{\text{bus}} \in [\text{kW}_e]\); Carnot bound evaluated strictly in absolute Kelvin.</li>
+            </ul>
+          </div>
+
+          <div class="eq-block">
+            <div class="eq-header">
+              <span>IEEE 1547-2018 / UL 1741 SB Point of Common Coupling (PCC) Boundaries</span>
+              <span class="mono">EQ. 1.2</span>
+            </div>
+            <div class="eq-math">
+              $$\sqrt{P_{\text{PCC}}^2 + Q_{\text{PCC}}^2} \le S_{\text{rated}}, \qquad Q_{\text{PCC}} = Q_{\text{VV}}(V_{\text{PCC}}), \qquad P_{\text{PCC}} \le P_{\text{VW}}(V_{\text{PCC}})$$
+              $$t_{\text{island,clear}} \le 2.0\text{ s} \qquad \text{(IEEE Std 1547-2018, Clause 8.1.1)}$$
+            </div>
+          </div>
+
+          <div class="eq-block">
+            <div class="eq-header">
+              <span>Commercial Anchor &mdash; Exact Sub-24-Month Infrastructure Payback Ceiling</span>
+              <span class="mono">EQ. 1.3</span>
+            </div>
+            <div class="eq-math">
+              $$\text{PB}_{\text{mo}} = \frac{12 \cdot \text{CAPEX}_{\text{inst}}}{E_{\text{net}}\,(p_{\text{tariff}} - c_{\text{OM}})} \le 24\text{ mo} \iff \frac{\text{CAPEX}_{\text{inst}}}{P_{\text{bus}}} \le 2 \cdot 8{,}760 \cdot \text{CF} \cdot (p_{\text{tariff}} - c_{\text{OM}}) \quad \left[\frac{\$}{\text{kW}_e}\right]$$
+            </div>
+          </div>
+
+          <div class="caution-box" role="note" aria-label="Zero-Theater Clearing Boundary Cases">
+            <strong>Zero-Theater Clearing Boundary (Python Verified):</strong> At \(\text{CF} = 0.92\),
+            \(p_{\text{tariff}} = \$0.11/\text{kWh}\), and \(c_{\text{OM}} = \$0.015/\text{kWh}\)
+            (\(\$0.095/\text{kWh}\) net margin, electricity revenue alone, zero co-product offset),
+            the exact installed CAPEX ceiling for \(\le 24\text{-month}\) payback is
+            <strong>$1,531.25 / \(\text{kW}_e\)</strong>. Gross LCOE below uses \(r = 10\%\),
+            \(N = 10\text{ yr}\) (\(\text{CRF} = 0.1627\)); Carnot fraction \(f_C\) and parasitic
+            load \(f_{\text{par}}\) scale with brine inlet temperature regime.
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Benchmark Case</th>
+                  <th>Feed Conditions &amp; Installed CAPEX</th>
+                  <th>Net \(P_{\text{bus}}\)</th>
+                  <th>Gross LCOE</th>
+                  <th>Simple Payback</th>
+                  <th>Clearing Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Case A</strong><br />Single Cool Well</td>
+                  <td>1,500 BWPD (150&rarr;100 &deg;F), pure brine ORC @ $3,200/kW<sub>e</sub></td>
+                  <td class="mono">11.9 kW<sub>e</sub></td>
+                  <td class="mono">$0.0797/kWh</td>
+                  <td class="mono">50.2 mo (@ $0.11)</td>
+                  <td>Does not clear &lt;24 mo</td>
+                </tr>
+                <tr>
+                  <td><strong>Case B</strong><br />Hot SWD Node</td>
+                  <td>40,000 BWPD (225&rarr;125 &deg;F), new-build ORC @ $2,600/kW<sub>e</sub></td>
+                  <td class="mono">1,323 kW<sub>e</sub></td>
+                  <td class="mono">$0.0675/kWh</td>
+                  <td class="mono">40.8 mo (@ $0.11)</td>
+                  <td>RBL 60m clear; needs Module II or reconditioned CAPEX for &lt;24m</td>
+                </tr>
+                <tr>
+                  <td><strong>Case D</strong><br />Hybrid Pad</td>
+                  <td>15,000 BWPD (210&rarr;120 &deg;F) + 300 MCF/d stranded gas, reconditioned skid ($1,801,273 / $1,178/kW<sub>e</sub> blended)</td>
+                  <td class="mono">1,528.4 kW<sub>e</sub><br />(12.32 GWh/yr)</td>
+                  <td class="mono">$0.0388/kWh</td>
+                  <td class="mono">18.5 mo (@ $0.11)<br />16.7 mo (@ $0.12)</td>
+                  <td><strong>Clears &lt;24 mo</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="takeaway-box">
+            <p class="takeaway-kicker">Commercial Takeaway &bull; Module I</p>
+            <p>
+              Converting co-produced oilfield brine heat and stranded associated gas into
+              IEEE 1547-2018 / UL 1741 SB compliant busbar electricity clears a sub-24-month
+              infrastructure payback whenever installed capital stays at or below
+              <strong>$1,531/kW<sub>e</sub></strong> (at 92% capacity factor and $0.095/kWh net
+              margin: $0.11/kWh displaced tariff less $0.015/kWh O&amp;M). While low-temperature
+              single wells do not clear on power alone, high-volume hybrid pads&mdash;such as
+              15,000 BWPD at 210 &deg;F paired with 300 MCF/d of stranded gas on a reconditioned
+              skid ($1,178/kW<sub>e</sub> blended CAPEX)&mdash;deliver <strong>1.53 MW<sub>e</sub></strong>
+              at <strong>$0.0388/kWh</strong> gross LCOE, recovering full capital in
+              <strong>18.5 months</strong> (<strong>16.7 months</strong> at $0.12/kWh
+              behind-the-meter compute power).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section II: Module Two -->
+    <section id="module-2" class="section-alt">
+      <div class="container">
+        <div class="paper-col">
+          <p class="eyebrow">Module II &bull; Co-Product Economics</p>
+          <h2>Mineral &amp; Carbon-Credit Cost Offset (\(\text{LCOE}_{\text{net}}\))</h2>
+          <p>
+            Standard oilfield sour-gas sweetening (Claus / liquid-redox:
+            \(2\text{H}_2\text{S} + \text{O}_2 \to 2\text{S}^0 + 2\text{H}_2\text{O}\),
+            \(1\text{ mol H}_2\text{S} \to 1\text{ mol S}^0\)) and high-salinity produced-brine
+            mineral recovery establish bounded co-product mass fluxes prior to net-margin credit
+            against generation cost.
+          </p>
+
+          <div class="eq-block">
+            <div class="eq-header">
+              <span>Standard Oilfield Co-Product Mass Balance (\(\text{H}_2\text{S} \to \text{S}^0\) &amp; Brine \(\text{NaCl}\))</span>
+              <span class="mono">EQ. 2.1</span>
+            </div>
+            <div class="eq-math">
+              $$\dot{m}_{\text{S}} = \eta_{\text{S}} \cdot \frac{\dot{V}_{\text{H}_2\text{S}} \cdot 28.31685}{23.6904} \cdot M_{\text{S}} \qquad \left[\frac{\text{kg S}^0}{\text{day}}\right]$$
+              $$\dot{m}_{\text{NaCl,rec}} = \eta_{\text{NaCl}} \cdot \left(\text{BWPD} \cdot 0.1589873\right) \cdot C_{\text{NaCl}} \cdot 10^{-3} \qquad \left[\frac{\text{metric tons}}{\text{day}}\right]$$
+            </div>
+          </div>
+
+          <div class="closure-note">
+            <strong>Standard-Condition Precision Note:</strong>
+            <ul>
+              <li>\(\dot{V}_{\text{H}_2\text{S}}\) is in \(\text{MSCF/d}\) at API/U.S. standard conditions (\(60{}^\circ\text{F} = 288.71\text{ K}\), \(14.696\text{ psia} = 101.325\text{ kPa}\)), where ideal molar volume \(V_m = 23.6904\text{ m}^3/\text{kmol}\) (ISO 13443 metric \(15{}^\circ\text{C} / 59{}^\circ\text{F}\): \(23.6448\text{ m}^3/\text{kmol}\), a \(0.19\%\) basis difference); \(M_{\text{S}} = 32.06\text{ kg/kmol}\) and \(\eta_{\text{S}} \in [0.90, 0.99]\).</li>
+              <li>\(C_{\text{NaCl}}\) is dissolved \(\text{NaCl}\) concentration in \(\text{kg/m}^3\) (\(\approx 100\text{ kg/m}^3\) at \(100{,}000\text{ ppm}\) TDS); \(\eta_{\text{NaCl}}\) reflects net recovery after membrane/thermal separation energy and capital costs.</li>
+            </ul>
+          </div>
+
+          <div class="eq-block">
+            <div class="eq-header">
+              <span>Net Behind-the-Meter LCOE (\(\text{LCOE}_{\text{net}}\)) &amp; Tariff Clearing Condition</span>
+              <span class="mono">EQ. 2.2</span>
+            </div>
+            <div class="eq-math">
+              $$\text{CRF} = \frac{r(1+r)^N}{(1+r)^N - 1}, \qquad \text{LCOE}_{\text{net}} = \frac{\text{CAPEX}_{\text{inst}}\cdot \text{CRF} + \text{OPEX}_{\text{gross}} - \left(R_{\text{S}} + R_{\text{NaCl,net}} + \dot{M}_{\text{CO}_2,\text{ver}}\cdot \tau_{\text{CO}_2}\right)}{E_{\text{net}}} \quad \left[\frac{\$}{\text{kWh}}\right]$$
+              $$\text{LCOE}_{\text{net}} < p_{\text{utility,tariff}} \qquad \left[\frac{\$}{\text{kWh}}\right]$$
+            </div>
+          </div>
+
+          <div class="closure-note">
+            <strong>Dimensional Closure Check:</strong>
+            Numerator: \([\$/\text{yr}] + [\$/\text{yr}]\) minus \((\text{co-product } [\$/\text{yr}] + [\text{t/yr}]\cdot[\$/\text{t}]) = [\$/\text{yr}]\);
+            Denominator: \(E_{\text{net}} \in [\text{kWh/yr}]\); Ratio: \([\$/\text{kWh}]\).
+          </div>
+
+          <div class="caution-box" role="note" aria-label="26 U.S.C. 45Q Statutory Capture Floors">
+            <strong>Statutory Zero-Theater Boundary (26 U.S.C. &sect; 45Q):</strong> Under
+            <strong>26 U.S.C. &sect; 45Q</strong> (as in effect through Nov 2026 following Pub. L.
+            119-21), point-source geological sequestration, qualified EOR, and utilization credits
+            ($85 / metric ton \(\text{CO}_2\) with Prevailing Wage &amp; Apprenticeship; $17/t base;
+            12-year credit period) require a <strong>statutory minimum annual capture volume of
+            &ge; 12,500 metric tons \(\text{CO}_2\)/yr (industrial facility) or &ge; 18,750 metric
+            tons/yr plus &ge; 75% baseline capture design (electricity-generating facility)</strong>.
+            <ul>
+              <li>Below those statutory floors, \(\tau_{\text{CO}_2}\) represents <strong>only</strong> verified voluntary/compliance registry offsets (or <strong>zero</strong> if unverified)&mdash;never assumed &sect; 45Q tax credits on a single small wellhead.</li>
+              <li>All federal tax-credit eligibility, prevailing-wage compliance, foreign-entity restrictions, and IRS Form 8933 filings are verified solely by independent tax counsel.</li>
+            </ul>
+          </div>
+
+          <div class="takeaway-box">
+            <p class="takeaway-kicker">Commercial Takeaway &bull; Module II</p>
+            <p>
+              Where site feed chemistry and offtake support net-positive recovery, subtracting net
+              margins from \(\text{H}_2\text{S}\)-derived elemental sulfur, industrial
+              \(\text{NaCl}\) / brine-disposal avoidance, and verified carbon credits drives
+              behind-the-meter \(\text{LCOE}_{\text{net}}\) below local utility retail tariffs.
+              Statutory 26 U.S.C. &sect; 45Q tax credits are modeled strictly where aggregate
+              facility capture meets the 12,500 t/yr industrial or 18,750 t/yr power-plant
+              floors&mdash;verified by independent tax counsel&mdash;keeping standalone pad
+              economics conservative and audit-ready.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section III: Module Three -->
+    <section id="module-3">
+      <div class="container">
+        <div class="paper-col">
+          <p class="eyebrow">Module III &bull; Edge Micro-Utility Dispatch</p>
+          <h2>Deterministic Load Following &amp; Synthetic Damping (Console 2028 Nodes)</h2>
+          <p>
+            To absorb local wellhead generation transients using high-density behind-the-meter
+            compute racks without tripping feeder protection, total closed-loop latency must stay
+            strictly inside the shortest governing IEEE Std 1547-2018 abnormal clearing window
+            (\(\Delta t_{\text{trip,min}} = 0.16\text{ s} = 160\text{ ms}\) at outer default
+            frequency bands \(62.0\text{ Hz}\) / \(56.5\text{ Hz}\); \(2.0\text{ s}\) unintentional
+            islanding per Clause 8.1.1).
+          </p>
+
+          <div class="eq-block">
+            <div class="eq-header">
+              <span>Deterministic Control-Loop Latency Bound (\(\Delta t_{\text{dispatch}}\))</span>
+              <span class="mono">EQ. 3.1</span>
+            </div>
+            <div class="eq-math">
+              $$\Delta t_{\text{dispatch}} = \Delta t_{\text{sense}} + \Delta t_{\text{ctrl}} + \Delta t_{\text{act}} < \Delta t_{\text{trip,min}} - \Delta t_{\text{margin}}$$
+            </div>
+          </div>
+
+          <div class="closure-note">
+            <strong>Verified Deterministic Latency Budget (60 Hz System; 1 Cycle = 16.67 ms):</strong>
+            <ul>
+              <li>\(\Delta t_{\text{sense}} \approx 8\text{ ms}\) (\(\approx 0.5\text{ cycle}\) PLL/RMS voltage &amp; frequency measurement — sub-cycle sensing).</li>
+              <li>\(\Delta t_{\text{ctrl}} \le 12\text{ ms}\) (zero-allocation C++20 edge solver &amp; workload throttle scheduler; see <a href="spec.html#systems">spec.html#systems</a>).</li>
+              <li>\(\Delta t_{\text{act}} \approx 25\text{ ms}\) (rack PDU / GPU DVFS power-cap actuation).</li>
+              <li><strong>Total \(\Delta t_{\text{dispatch}} = 45.0\text{ ms}\) (\(2.70\text{ cycles}\), sub-3-cycle) \(&lt; 160.0\text{ ms}\)</strong> &mdash; preserving a <strong>\(115.0\text{ ms}\) hard safety margin</strong> before outer frequency trip, and \(1{,}955\text{ ms}\) below the \(2.0\text{ s}\) Clause 8.1.1 islanding limit.</li>
+            </ul>
+          </div>
+
+          <div class="eq-block">
+            <div class="eq-header">
+              <span>Synthetic Damping &amp; Compute Ramp-Absorption Condition</span>
+              <span class="mono">EQ. 3.2</span>
+            </div>
+            <div class="eq-math">
+              $$\left|\frac{dP_{\text{compute}}}{dt}\right|_{\max} \ge \left|\frac{dP_{\text{gen}}}{dt}\right|_{\max}, \qquad P_{\text{compute,min}} \le P_{\text{gen}}(t) - P_{\text{site,base}} - P_{\text{PCC,sched}} \le P_{\text{compute,max}}$$
+              $$P_{\text{gen}}(t) - P_{\text{site,base}}(t) - P_{\text{compute}}(t) = P_{\text{PCC}}(t) \in \left[P_{\text{PCC,min}},\, P_{\text{PCC,max}}\right]$$
+            </div>
+          </div>
+
+          <div class="closure-note">
+            <strong>Cluster Ramp Benchmark:</strong> Stepping a \(1\text{ MW}\) compute cluster by
+            \(20\%\) (\(200\text{ kW}\)) inside \(\Delta t_{\text{act}} = 25\text{ ms}\) produces a
+            synthetic load-following slew rate of <strong>\(8.0\text{ MW/s}\)</strong>&mdash;more
+            than an order of magnitude faster than mechanical turbine/governor inertia, dampening
+            local voltage and frequency excursions before protective relays trip.
+          </div>
+
+          <div class="takeaway-box">
+            <p class="takeaway-kicker">Commercial Takeaway &bull; Module III</p>
+            <p>
+              High-density compute racks act as an active, <strong>sub-3-cycle (45.0 ms)</strong>
+              electrical shock absorber at the wellhead edge&mdash;staying well inside IEEE
+              1547-2018&rsquo;s 160.0 ms outer frequency trip window and 2.0 s unintentional-islanding
+              limit. By modulating a 1 MW compute cluster at up to <strong>8.0 MW/s</strong>
+              (200 kW step in 25 ms), Console 2028 nodes absorb local generation transients before
+              protective relays trip, delivering stable behind-the-meter power without destabilizing
+              utility feeders.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section IV: References -->
+    <section id="references" class="section-alt">
+      <div class="container">
+        <div class="paper-col">
+          <p class="eyebrow">Section IV &bull; Verified Standards &amp; References</p>
+          <h2>Standards &amp; Engineering Literature</h2>
+          <ol class="ref-list">
+            <li>
+              <strong>IEEE Std 1547-2018:</strong> <em>IEEE Standard for Interconnection and
+              Interoperability of Distributed Energy Resources with Associated Electric Power Systems
+              Interfaces</em> (Volt-Var / Volt-Watt Category B grid support, abnormal voltage and
+              frequency ride-through Tables 11&ndash;13, outer frequency clearing \(0.16\text{ s}\)
+              at \(62.0 / 56.5\text{ Hz}\), unintentional islanding clearing \(\le 2.0\text{ s}\)
+              per Clause 8.1.1).
+            </li>
+            <li>
+              <strong>IEEE Std 1547.1-2020 &amp; UL 1741 SB (3rd Edition):</strong> <em>Conformance
+              Test Procedures for Equipment Interconnecting Distributed Energy Resources</em> and
+              <em>Standard for Inverters, Converters, Controllers and Interconnection System Equipment
+              for Use With Distributed Energy Resources (Supplement SB)</em>.
+            </li>
+            <li>
+              <strong>Thermodynamics &amp; Saline Brine Properties:</strong> Y. A. &Ccedil;engel &amp;
+              M. A. Boles, <em>Thermodynamics: An Engineering Approach</em> (First/Second Law
+              steady-flow energy balance &amp; Carnot ceiling); M. H. Sharqawy, J. H. Lienhard V,
+              &amp; S. M. Zubair (2010), <em>Thermophysical Properties of Seawater / Saline Brines</em>
+              (salinity-adjusted \(\rho_b, c_{p,b}\)); U.S. DOE / NREL Binary Organic Rankine Cycle
+              (ORC) oilfield co-produced water literature (SPE-184459-MS).
+            </li>
+            <li>
+              <strong>LCOE &amp; Carbon Sequestration Statute:</strong> NREL <em>Simple Levelized
+              Cost of Energy (LCOE)</em> annualization framework; <strong>26 U.S.C. &sect; 45Q</strong>
+              (<em>Credit for Carbon Oxide Sequestration</em>, in effect through Nov 2026: $85/t
+              point-source with PWA / $17/t base, \(12{,}500\text{ t/yr}\) industrial &amp;
+              \(18{,}750\text{ t/yr}\) power statutory minimum capture floors; IRS Form 8933).
+            </li>
+          </ol>
+
+          <p class="closure-note" style="margin-top: 1.5rem;">
+            <strong>Commercial &amp; Pilot Inquiries:</strong> For frontier-compute or
+            behind-the-meter industrial pilot architecture, route via
+            <a href="commercialization.html">Track 02 (commercialization.html)</a> or
+            <a href="mailto:desk@beachwoodquantum.com">desk@beachwoodquantum.com</a>. For
+            deterministic C++20 edge-control bounds and Open Calibration Log records, inspect
+            <a href="spec.html">SPEC-01 Rev 1.2 (spec.html)</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Beachwood Quantum</strong> &mdash; The Beachwood Helix Corporation</p>
+        <p>Annapolis, Maryland &bull; Engineering Reference Pre-Print 01 (Rev 1.0)</p>
+      </div>
+      <div>
+        <p>
+          <a href="commercialization.html">Track 02 Compute</a> &bull;
+          <a href="spec.html">Field Spec</a> &bull;
+          <a href="index.html">Track 01 Clearing</a> &bull;
+          <a href="gem.html">GEM System</a> &bull;
+          <a href="sow.html">Standalone SOW</a> &bull;
+          <a href="about.html">Corporate Lineage</a>
+        </p>
+        <p class="mono" style="font-size: 0.78rem;">
+          Machine Catalog:
+          <a href="llms.txt">llms.txt</a> &bull;
+          <a href="mandates.json">mandates.json</a> &bull;
+          <a href=".well-known/agent-card.json">agent-card.json</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const navToggle = document.getElementById("bw-nav-toggle");
+      const navLinks = document.getElementById("bw-primary-nav");
+      if (navToggle && navLinks) {
+        navToggle.addEventListener("click", function () {
+          const expanded = navToggle.getAttribute("aria-expanded") === "true";
+          navToggle.setAttribute("aria-expanded", String(!expanded));
+          navLinks.classList.toggle("is-open", !expanded);
+        });
+        navLinks.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            navToggle.setAttribute("aria-expanded", "false");
+            navLinks.classList.remove("is-open");
+          });
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        if (typeof renderMathInElement === "function") {
+          renderMathInElement(document.body, {
+            delimiters: [
+              { left: "$$", right: "$$", display: true },
+              { left: "\\[", right: "\\]", display: true },
+              { left: "\\(", right: "\\)", display: false }
+            ],
+            throwOnError: false
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

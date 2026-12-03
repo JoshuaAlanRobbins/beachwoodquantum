@@ -173,7 +173,7 @@ jobs:
               errors.append(f"sitemap.xml invalid XML: {exc}")
 
           # 3. Load HTML DOM IDs and enforce JSON-LD + alternate discovery links on all core pages
-          core_pages = ["index.html", "commercialization.html", "about.html", "gem.html", "agreement.html", "sow.html", "spec.html"]
+          core_pages = ["index.html", "commercialization.html", "about.html", "gem.html", "agreement.html", "sow.html", "spec.html", "preprint-01.html"]
           dom_ids = {}
           html_bodies = {}
           for page in core_pages:
@@ -197,7 +197,7 @@ jobs:
                   errors.append(f"{page}: missing #bw-nav-toggle mobile navigation drawer")
               if 'class="skip-link"' not in body:
                   errors.append(f"{page}: missing WCAG skip-link landmark")
-              if re.search(r'\$0\b', body):
+              if re.search(r'\$0(?:\.0+)?(?![\d.])', body):
                   errors.append(f"{page}: forbidden '$0' display token detected")
           not_found_body = open("404.html", encoding="utf-8").read()
           for page in core_pages:
@@ -318,13 +318,14 @@ jobs:
           for index_bleed in ["kagome lattice track", "kagome geometry", "gem-mining", "26 u.s.c."]:
               if index_bleed in index_html_low:
                   errors.append(f"index.html Persona A surface drift detected: '{index_bleed}' belongs on about.html or spec.html, not commercial index.html")
-          for p_gov in ["index.html", "about.html", "commercialization.html", "spec.html", "llms-full.txt", "mandates.json"]:
+          for p_gov in ["index.html", "about.html", "commercialization.html", "spec.html", "preprint-01.html", "llms-full.txt", "mandates.json"]:
               if "under the beachwood helix corporation umbrella" in open(p_gov, encoding="utf-8").read().lower():
                   errors.append(f"Non-profit governance wording drift in {p_gov}: independent non-profit must not sit under C-Corp umbrella")
           required_page_assets = [
               ("index.html", "assets/beachwood-helix-og.jpg"),
               ("index.html", "assets/bilateral-clearing-workflow.svg"),
               ("commercialization.html", "assets/beachwood-helix-og.jpg"),
+              ("preprint-01.html", "assets/beachwood-helix-og.jpg"),
               ("about.html", "assets/us-onshore-footprint-map.svg"),
               ("about.html", "assets/corporate-horizon-plate.svg"),
               ("about.html", "assets/engineering-architecture-plate.svg"),
@@ -361,7 +362,7 @@ jobs:
                   expected_anchors = len(mandates.get("entity", {}).get("authorized_signatory", {}).get("verified_public_record_urls", []))
                   if tel.get("offsite_continuity_anchors_count") != expected_anchors:
                       errors.append(f"mandates.json telemetry: offsite_continuity_anchors_count drift ({tel.get('offsite_continuity_anchors_count')} vs {expected_anchors})")
-                  expected_endpoints = 16 + len(asset_files)
+                  expected_endpoints = 17 + len(asset_files)
                   if tel.get("verified_public_endpoints_count") != expected_endpoints:
                       errors.append(f"mandates.json telemetry: verified_public_endpoints_count drift ({tel.get('verified_public_endpoints_count')} vs {expected_endpoints})")
 

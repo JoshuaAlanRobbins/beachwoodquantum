@@ -18,6 +18,7 @@
 - [Fee Agreement & Commercial Execution](https://beachwoodquantum.com/agreement.html): Published 9-section Transaction Fee Agreement governing **Track 01 Engagement 03 (Charter Strategic Advisory)** only. Includes 5-business-day Prior Relationship carve-out, strict non-agency, public-securities non-trading confidentiality covenant, and Client sole discretion.
 - [Corporate Architecture, Lineage & 2027 Build Horizon](https://beachwoodquantum.com/about.html): U.S. EIA onshore footprint (OKC to Annapolis, MD), 2022–2027 domestic C-Corp build horizon, Four-Index Epistemic Firewall, and independent non-profit stewardship.
 - [Open Field Specification (SPEC-01 Rev 1.2)](https://beachwoodquantum.com/spec.html): Formal epistemic firewall separating active commercial underwriting from unvalidated Horizon R&D (`CAL-000`–`CAL-003`), plus deterministic C++20 edge-control bounds.
+- [Engineering Reference Pre-Print 01 (Rev 1.0)](https://beachwoodquantum.com/preprint-01.html): Closed-form produced-brine ORC / stranded-gas power conditioning (IEEE 1547-2018 / UL 1741 SB), co-product net LCOE under 26 U.S.C. § 45Q floors, and sub-3-cycle (45.0 ms) Console 2028 edge compute dispatch (site-specific field validation pending; quarantined from Track 01 PDP underwriting).
 
 ## The Helix Price Guide (PV10–PV40) Clearing Standard
 - **Beta One (PV37–PV40):** ≤ 12 months Full Principal Recovery. Audited benchmark: $536,450.00 acquisition → $657,826.40 post-workover standard.

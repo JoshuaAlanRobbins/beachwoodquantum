@@ -281,19 +281,25 @@
     }
   },
   "legal_scope_firewall": {
-    "summary": "Only Engagement 03 (Charter Strategic Advisory) is governed by the 9-section Transaction Fee Agreement at agreement.html (3.0% closing fee + 12-month post-term tail). Engagements 01, 02, 04, and 05 are governed by the published Standalone Fixed-Scope Statement of Work at sow.html, which expressly disclaims any closing fee, post-term tail, broker exclusivity, or agency authority and codifies written 100% fee credits.",
+    "summary": "Only Engagement 03 (Charter Strategic Advisory) is governed by the 9-section Transaction Fee Agreement at agreement.html (3.0% closing fee on qualifying direct asset / 15 U.S.C. § 78o(b)(13) M&A transfers + 12-month post-term tail strictly on email-confirmed Interested Parties). Engagements 01, 02, 04, and 05 are governed by the published 8-section Standalone Fixed-Scope Statement of Work at sow.html, which expressly disclaims any closing fee, post-term tail, broker exclusivity, or agency authority, codifies written 100% fee credits, and includes a Tex. Occ. Code Ch. 1001 non-P.E. notice (Section 8).",
     "standalone_sow_url": "https://beachwoodquantum.com/sow.html",
     "agreement_url": "https://beachwoodquantum.com/agreement.html",
     "agreement_buyer_protections": {
-      "prior_relationship_exclusion_business_days": 5,
+      "section_2c_opt_in_written_registration": "Affirmative written email confirmation by Client prior to termination (zero silent registration)",
+      "section_3ai_and_9a_engagement_02_credit_carveout_usd": 5000,
+      "section_3ai_credit_window_calendar_days": 30,
+      "section_4a_transaction_scope": "Direct upstream/midstream asset transfers & qualifying change-of-control M&A broker transactions strictly under 15 U.S.C. § 78o(b)(13); expressly excludes passive capital raises, securities underwriting, private placements, or public solicitations",
+      "section_5a_express_non_exclusivity": true,
       "closing_fee_rate_percent": 3.0,
-      "closing_fee_trigger": "Strictly contingent on Closing; due upon or within 3 days after Closing; deferred consideration fee deferred until actual cash paid",
+      "closing_fee_trigger": "Strictly contingent on Closing; due upon or within 3 days after Closing; deferred consideration fee deferred until actual cash paid at settlement",
       "unapproved_expenses_allowed": false,
       "client_sole_discretion": true,
       "provider_agency_authority": false,
       "public_securities_non_trading_covenant": true,
       "third_party_broker_indemnification": true,
-      "post_term_tail_months": 12
+      "post_term_tail_months_email_confirmed_parties_only": 12,
+      "standalone_sow_tail_months": 0,
+      "standalone_sow_non_engineering_notice": "Tex. Occ. Code Ch. 1001 (sow.html Section 8)"
     }
   },
   "engagements": [

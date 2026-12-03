@@ -338,6 +338,8 @@ jobs:
               ("about.html", "assets/engineering-architecture-plate.svg"),
               ("gem.html", "assets/gem-clearing-og-v2.png"),
               ("gem.html", "assets/heater-treater-pid-plate.svg"),
+              ("gem.html", "assets/sample-blueprint-exhibit.pdf"),
+              ("sow.html", "assets/sample-blueprint-exhibit.pdf"),
               ("spec.html", "assets/anadarko-kagome-pilot.jpg"),
           ]
           for page, asset_path in required_page_assets:
@@ -353,8 +355,8 @@ jobs:
               tw_img = re.search(r'<meta\s+name="twitter:image"\s+content="([^"]+)"', html_bodies[page])
               if not og_img or not tw_img or og_img.group(1) != tw_img.group(1):
                   errors.append(f"{page}: twitter:image must exist and match og:image")
-          for page in ["index.html", "about.html", "gem.html", "sow.html", "agreement.html"]:
-              for req_meta in ['property="og:image:type"', 'property="og:image:width"', 'property="og:image:height"', 'property="og:image:alt"']:
+          for page in core_pages:
+              for req_meta in ['property="og:image:type"', 'property="og:image:width"', 'property="og:image:height"', 'property="og:image:alt"', 'name="twitter:image:alt"']:
                   if req_meta not in html_bodies[page]:
                       errors.append(f"{page}: missing {req_meta} for LinkedIn/social card parity")
 
@@ -388,7 +390,7 @@ jobs:
           for p in pathlib.Path(".").rglob("*"):
               if ".git" in p.parts or ".github" in p.parts or p.is_dir():
                   continue
-              if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".ico", ".woff2"}:
+              if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".ico", ".woff2", ".pdf"}:
                   continue
               raw_text = p.read_text(encoding="utf-8", errors="ignore")
               if p.suffix.lower() != ".svg":

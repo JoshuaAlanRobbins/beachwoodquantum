@@ -8,6 +8,7 @@
 **Research Lab Desk:** `qhr@beachwoodquantum.com`  
 **Foundational Stewardship Desk:** `foundation@beachwoodquantum.com`  
 **Canonical Site:** `https://beachwoodquantum.com/`  
+**Sample 3-Page Blueprint Exhibit (PDF):** `https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf`  
 **Machine Catalog (JSON):** `https://beachwoodquantum.com/mandates.json`  
 **A2A Agent Card (JSON):** `https://beachwoodquantum.com/.well-known/agent-card.json`  
 **Security Policy (RFC 9116):** `https://beachwoodquantum.com/.well-known/security.txt`  
@@ -142,10 +143,10 @@ The Gamified Energy Machine (GEM) System is a **stateless, bring-your-own-data (
 
 ### Four Anonymized Reference Archetypes Modeled Deterministically in `gem.html`
 *(Stage 1 screens flat-rate indicative payout; Stage 2 Engagement 02 runs ComboCurve decline DCF, WI/NRI split, gas/NGL shrink, and P&A/ARO to certify true SPE-PRMS `PVxx` IRR. Each archetype also verifies positive 10-yr 10%/yr decline IRR.)*
-1. **Surface Heater-Treater Plan (`heater`):** `26.0 Net BOPD`, `$82` EIA WTI, `$536K` total basis+BOM, `$14,500/mo` LOE/SWD → **`$50,313/mo` NOI**, **`10.7 mo` Stage 1 payout** (`PV38 · Beta One` | `158.2%` 10-yr decline IRR), **`+$2.48M` 60m net surplus**. *(Unmanaged stress case: `4.5 BOPD`, `0 MCFD`, `$13,500/mo` LOE → `-$2,282/mo` Negative NOI.)*
-2. **Rod & Tubing Reconnect (`permian`):** `15.0 Net BOPD` + `25 MCFD`, `$480K` basis+BOM, `$11,500/mo` LOE/SWD → **`$28,172/mo` NOI**, **`17.0 mo` Stage 1 payout** (`PV31 · Beta Two` | `70.2%` 10-yr decline IRR), **`+$1.21M` 60m net surplus**. *(Stress: `-$4,268/mo` Negative NOI.)*
-3. **Shut-In Turn-On Revival (`appalachia`):** `8.0 Net BOPD` + `15 MCFD`, `$415K` basis+BOM, `$6,500/mo` LOE/SWD → **`$14,810/mo` NOI**, **`28.0 mo` Stage 1 payout** (`PV23 · RBL Bank Grade` | `27.9%` 10-yr decline IRR), **`+$474K` 60m net surplus**. *(Stress: `-$2,461/mo` Negative NOI.)*
-4. **Immediate-Pay Producer (`gulf`):** `52.0 Net BOPD` + `85 MCFD`, `$2.20M` basis+BOM, `$35,000/mo` LOE/SWD → **`$102,378/mo` NOI**, **`21.5 mo` Stage 1 payout** (`PV27 · Beta Two` | `48.7%` 10-yr decline IRR), **`+$3.94M` 60m net surplus**. *(Stress: `-$7,072/mo` Negative NOI.)*
+1. **Surface Heater-Treater Plan (`heater`):** `26.0 Net BOPD`, `$82` EIA WTI, `$536K` total basis+BOM, `$14,500/mo` LOE/SWD → **`$50,313/mo` NOI**, **`10.7 mo` Stage 1 payout** (`Helix 38 · Beta One` | `158.2%` 10-yr decline IRR), **`+$2.48M` 60m net surplus**. *(Unmanaged stress case: `4.5 BOPD`, `0 MCFD`, `$13,500/mo` LOE → `-$2,282/mo` Negative NOI.)*
+2. **Rod & Tubing Reconnect (`permian`):** `15.0 Net BOPD` + `25 MCFD`, `$480K` basis+BOM, `$11,500/mo` LOE/SWD → **`$28,172/mo` NOI**, **`17.0 mo` Stage 1 payout** (`Helix 31 · Beta Two` | `70.2%` 10-yr decline IRR), **`+$1.21M` 60m net surplus**. *(Stress: `-$4,268/mo` Negative NOI.)*
+3. **Shut-In Turn-On Revival (`appalachia`):** `8.0 Net BOPD` + `15 MCFD`, `$415K` basis+BOM, `$6,500/mo` LOE/SWD → **`$14,810/mo` NOI**, **`28.0 mo` Stage 1 payout** (`Helix 23 · RBL Bank Grade` | `27.9%` 10-yr decline IRR), **`+$474K` 60m net surplus**. *(Stress: `-$2,461/mo` Negative NOI.)*
+4. **Immediate-Pay Producer (`gulf`):** `52.0 Net BOPD` + `85 MCFD`, `$2.20M` basis+BOM, `$35,000/mo` LOE/SWD → **`$102,378/mo` NOI**, **`21.5 mo` Stage 1 payout** (`Helix 27 · Beta Two` | `48.7%` 10-yr decline IRR), **`+$3.94M` 60m net surplus**. *(Stress: `-$7,072/mo` Negative NOI.)*
 
 ### Empirical Closed-Transaction Benchmark (`gem-archetypes.json`)
 - **50 Gross BOPD Common-Expense Clearing Calibration:** Executed purchase benchmark lists at **`$1,935,639.75`** (`$38,712.80 / gross BOPD` | `$51,617.06 / net BOPD` at `75%` NRI baseline = `37.5 Net BOPD`). Under standard expenses (`$10,000/mo` LOE + `7.1%` severance/ad valorem taxes) and a mature conventional `10%/yr` effective annual PDP decline, this clears cleanly in the **PV29.6–PV39.2** band (`53.5%–63.1%` of 10-yr PV10, `29.8–35.9 mo` decline-adjusted payback across `$70–$80` realized WTI; hyperbolic tight-rock wells are modeled separately in Stage 2 ComboCurve DCF).

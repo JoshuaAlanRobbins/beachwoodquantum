@@ -17,7 +17,7 @@
   <meta property="og:site_name" content="Beachwood Quantum | The Beachwood Helix Corporation" />
   <meta property="og:url" content="https://beachwoodquantum.com/sow.html" />
   <meta property="og:title" content="Standalone Fixed-Scope Statement of Work (Zero-Tail SOW) | The Beachwood Helix Corporation" />
-  <meta property="og:description" content="Published seven-section fixed-scope SOW governing Engagements 01, 02, 04, and 05 — zero closing fee, zero post-term tail, written 100% fee credits, and ACH/wire settlement." />
+  <meta property="og:description" content="Published eight-section fixed-scope SOW governing Engagements 01, 02, 04, and 05 — zero closing fee, zero post-term tail, written 100% fee credits, and ACH/wire settlement." />
   <meta property="og:image" content="https://beachwoodquantum.com/assets/helix-clearing-og-v3.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="2400" />
@@ -25,8 +25,9 @@
   <meta property="og:image:alt" content="The Helix Price Guide (PV10–PV40) — The Beachwood Helix Corporation Zero-Tail Standalone Fixed-Scope SOW ($2,000–$25,000)" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Standalone Fixed-Scope Statement of Work (Zero-Tail SOW) | The Beachwood Helix Corporation" />
-  <meta name="twitter:description" content="Published seven-section fixed-scope SOW governing Engagements 01, 02, 04, and 05 — zero closing fee, zero post-term tail, written 100% fee credits, and ACH/wire settlement." />
+  <meta name="twitter:description" content="Published eight-section fixed-scope SOW governing Engagements 01, 02, 04, and 05 — zero closing fee, zero post-term tail, written 100% fee credits, and ACH/wire settlement." />
   <meta name="twitter:image" content="https://beachwoodquantum.com/assets/helix-clearing-og-v3.png" />
+  <meta name="twitter:image:alt" content="The Helix Price Guide (PV10–PV40) — The Beachwood Helix Corporation Zero-Tail Standalone Fixed-Scope SOW ($2,000–$25,000)" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum A2A Agent Card" href="https://beachwoodquantum.com/.well-known/agent-card.json" />
@@ -472,6 +473,47 @@
       }
     }
 
+    @media (max-width: 640px) {
+      .table-scroll {
+        overflow-x: visible;
+      }
+      .schedule-table {
+        min-width: 0;
+        display: block;
+      }
+      .schedule-table thead {
+        display: none;
+      }
+      .schedule-table tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 0.85rem;
+      }
+      .schedule-table tr {
+        display: block;
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--accent);
+        background-color: var(--surface);
+        padding: 0.75rem 0.9rem;
+      }
+      .schedule-table td {
+        display: block;
+        border: none;
+        padding: 0.28rem 0;
+        font-size: 0.84rem;
+      }
+      .schedule-table td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 0.66rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 0.12rem;
+      }
+    }
+
     @media (max-width: 500px) {
       .summary-grid {
         grid-template-columns: 1fr;
@@ -536,7 +578,7 @@
       <p class="eyebrow">Index 01 &bull; The Beachwood Helix Corporation &bull; Fixed-Scope Commercial Terms</p>
       <h1>Standalone Fixed-Scope Statement of Work (Zero-Tail SOW)</h1>
       <p class="doc-subtitle">
-        Complete seven-section fixed-scope terms governing standalone engagements
+        Complete eight-section fixed-scope terms governing standalone engagements
         <strong>01 ($2,000 Briefing)</strong>, <strong>02 ($5,000 Single-Asset Blueprint)</strong>,
         <strong>04 ($15,000 Commercialization Architecture)</strong>, and
         <strong>05 ($25,000 Pilot Origination Mission)</strong>&mdash;published openly so principals
@@ -557,6 +599,9 @@
         <button type="button" id="bw-print-sow-btn" class="sow-btn secondary">
           Print / Save Clean PDF
         </button>
+        <a href="assets/sample-blueprint-exhibit.pdf" target="_blank" rel="noopener noreferrer" class="sow-btn secondary" style="text-decoration:none;">
+          Sample Blueprint Exhibit (PDF) &nearr;
+        </a>
         <span id="bw-sow-status" class="sow-status mono" aria-live="polite">
           Direct desk: desk@beachwoodquantum.com
         </span>
@@ -623,32 +668,32 @@
           </thead>
           <tbody>
             <tr>
-              <td class="mono">01</td>
-              <td>The Principal Deal-Math Briefing</td>
-              <td class="mono">$2,000 / seat</td>
-              <td>90-min live session</td>
-              <td>Closed live working session (10&ndash;12 seats max) + written PV10&ndash;PV40 benchmark deal dossier.</td>
+              <td class="mono" data-label="Tier">01</td>
+              <td data-label="Engagement">The Principal Deal-Math Briefing</td>
+              <td class="mono" data-label="Fixed Fee">$2,000 / seat</td>
+              <td data-label="Window">90-min live session</td>
+              <td data-label="Core Deliverables">Closed live working session (10&ndash;12 seats max) + written PV10&ndash;PV40 benchmark deal dossier.</td>
             </tr>
             <tr>
-              <td class="mono">02</td>
-              <td>The Single-Asset Strategic Blueprint</td>
-              <td class="mono">$5,000 fixed</td>
-              <td>48 hours</td>
-              <td>Includes 01 + bespoke 48-hr PV10&ndash;PV40 underwriting (decline-curve / ADD sensitivity, WI/NRI alignment, SWD/LOE &amp; P&amp;A/ARO check, first-party BOM), 90-day field validation checklist, and 60-min principal walkthrough.</td>
+              <td class="mono" data-label="Tier">02</td>
+              <td data-label="Engagement">The Single-Asset Strategic Blueprint</td>
+              <td class="mono" data-label="Fixed Fee">$5,000 fixed</td>
+              <td data-label="Window">48 hours (post-data)</td>
+              <td data-label="Core Deliverables">Includes 01 + bespoke 48-hr PV10&ndash;PV40 underwriting (decline-curve / ADD sensitivity, WI/NRI alignment, SWD/LOE &amp; P&amp;A/ARO check, regional first-party BOM cost library validated against live local vendor RFQs in Days 4&ndash;90), 90-day field validation checklist, and 60-min principal walkthrough. <a href="assets/sample-blueprint-exhibit.pdf" target="_blank" rel="noopener noreferrer">Inspect redacted 3-page specimen (PDF)&nbsp;&nearr;</a></td>
             </tr>
             <tr>
-              <td class="mono">04</td>
-              <td>Industrial Commercialization Architecture</td>
-              <td class="mono">$15,000 fixed</td>
-              <td>21 days</td>
-              <td>Written Industrial Commercialization Dossier, buyer-ready pilot pricing &amp; ROI model, P&amp;L budget-owner map, contractable pilot invoice structure, and structured architecture review.</td>
+              <td class="mono" data-label="Tier">04</td>
+              <td data-label="Engagement">Industrial Commercialization Architecture</td>
+              <td class="mono" data-label="Fixed Fee">$15,000 fixed</td>
+              <td data-label="Window">21 days</td>
+              <td data-label="Core Deliverables">Written Industrial Commercialization Dossier, buyer-ready pilot pricing &amp; ROI model, P&amp;L budget-owner map, contractable pilot invoice structure, and structured architecture review.</td>
             </tr>
             <tr>
-              <td class="mono">05</td>
-              <td>Industrial Pilot Origination &amp; Strike-Team</td>
-              <td class="mono">$25,000 / 90d</td>
-              <td>90-day finite mission</td>
-              <td>Math-anchored origination into vetted Lower 48 operators/capital sponsors for a funded pilot or JDA, with mission-scoped specialists deployed strictly for contract duration (any optional milestone/JDA success fee requires separate mutual written execution).</td>
+              <td class="mono" data-label="Tier">05</td>
+              <td data-label="Engagement">Industrial Pilot Origination &amp; Strike-Team</td>
+              <td class="mono" data-label="Fixed Fee">$25,000 / 90d</td>
+              <td data-label="Window">90-day finite mission</td>
+              <td data-label="Core Deliverables">Math-anchored origination into vetted Lower 48 operators/capital sponsors for a funded pilot or JDA, with mission-scoped specialists deployed strictly for contract duration (any optional milestone/JDA success fee requires separate mutual written execution).</td>
             </tr>
           </tbody>
         </table>
@@ -709,6 +754,19 @@
         by email confirmation or electronic counterpart by an authorized signatory of each party, with
         governing law confirmed mutually by counsel prior to invoice settlement.
       </div>
+
+      <div class="clause">
+        <span class="clause-title">8. Statutory Non-Engineering &amp; Independent Verification Notice (Tex. Occ. Code Ch. 1001).</span>
+        <strong>The Beachwood Helix Corporation</strong> is a commercial valuation and transaction
+        advisory firm and is <strong>not a Texas-registered professional engineering firm</strong>.
+        All Blueprints, decline-curve sensitivities, wellbore evaluations, BOM estimates, and
+        surface/power-conditioning technical schematics delivered under this SOW constitute
+        commercial underwriting and preliminary technical modeling&mdash;<strong>not sealed
+        professional engineering designs or SEC/SPE-PRMS third-party reserve audits</strong>. Client
+        retains sole responsibility for engaging a licensed Professional Engineer (Texas P.E.) and
+        independent legal, title, environmental, or tax counsel wherever mandated by applicable law,
+        regulatory filing, or lending covenants.
+      </div>
     </article>
   </main>
 
@@ -760,6 +818,8 @@
               "Active corporate good-standing verification (OKC founding lineage -> Annapolis, MD HQ)",
               "Direct domestic ACH / wire beneficiary instructions under The Beachwood Helix Corporation"
             ],
+            statutory_non_engineering_notice_tex_occ_code_ch_1001: true,
+            sample_blueprint_exhibit_pdf: "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf",
             confidentiality_and_non_trading_covenant: true,
             on_site_payment_data_housing: false,
             mandate_desk: "desk@beachwoodquantum.com"

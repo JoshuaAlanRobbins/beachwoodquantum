@@ -1,11 +1,11 @@
 # Beachwood Quantum — The Beachwood Helix Corporation
 
-> Independent Lower 48 upstream clearing standard (**The Helix Price Guide, PV10–PV40**), **515,000+ mapped API well files** (GEM System), bilateral 3-day / 90-day digital execution, and fixed-scope industrial commercialization for frontier compute and quantum teams. Counterparty entity: **The Beachwood Helix Corporation** (Annapolis, Maryland; 12+ years operating lineage; 100% digital/phone execution).
+> Independent Lower 48 upstream clearing standard (**The Helix Price Guide, PV10–PV40**), **515,000+ addressable Lower 48 APIs** via stateless GEM overlay, bilateral 3-day / 90-day digital execution, and fixed-scope industrial commercialization for frontier compute and quantum teams. Counterparty entity: **The Beachwood Helix Corporation** (Annapolis, Maryland; 12+ years operating lineage; 100% digital/phone execution).
 
 ## Machine-Readable Endpoints
 - [Structured Mandate & Pricing Catalog (JSON)](https://beachwoodquantum.com/mandates.json): Canonical machine-readable schema of all five commercial offers, Helix Price Guide PV10–PV40 clearing bands, legal scope boundaries, and intake routing.
-- [GEM Living API Well File Schema (JSON Schema)](https://beachwoodquantum.com/gem-schema.json): Canonical stateless B2A well-file pricing and clearing contract validated against WellDatabase (since 2018), ComboCurve, and EIA monthly strips.
-- [GEM Anonymized Reference Well Archetypes (JSON)](https://beachwoodquantum.com/gem-archetypes.json): Four counterparty-blind reference well files + 12 first-party BOM items with deterministic Stage 1 NOI, payback, and negative-value tail stress case.
+- [GEM Living API Well File Schema (JSON Schema)](https://beachwoodquantum.com/gem-schema.json): Canonical stateless B2A well-file pricing and clearing contract using WellDatabase regulatory lineage (since 2018), ComboCurve reserve workflows, and EIA monthly strips.
+- [GEM Anonymized Reference Well Archetypes (JSON)](https://beachwoodquantum.com/gem-archetypes.json): Four counterparty-blind reference well files + 12 first-party BOM items with deterministic Stage 1 NOI (oil + associated gas), payback, 10-yr 10% decline IRR, and negative-value tail stress case.
 - [A2A Agent Card (JSON)](https://beachwoodquantum.com/.well-known/agent-card.json): Standardized Agent-to-Agent discovery card declaring capabilities, human-in-the-loop governance, canonical domain binding, and zero-hidden-instruction attestation.
 - [Full Executive, Mathematical & Legal Dossier](https://beachwoodquantum.com/llms-full.txt): Complete single-fetch briefing designed for C-suite principals, CIOs, RBL credit committees, and General Counsel AI reviewers.
 - [Security & Anti-Impersonation Policy (RFC 9116)](https://beachwoodquantum.com/.well-known/security.txt): Official `@beachwoodquantum.com` verification and zero-payment-data-housing attestation.
@@ -13,7 +13,7 @@
 ## Core Pages
 - [Overview & Track 01 Clearing Desk](https://beachwoodquantum.com/): The Helix Price Guide (PV10–PV40), empirical clearing proofs, strictly buyer-aligned bilateral 3-day / 90-day clearing protocol, Track 01 (Engagements 01–03), 12-year lineage, and Mandate Desk.
 - [Track 02 — Frontier Compute & Quantum Commercialization](https://beachwoodquantum.com/commercialization.html): Dedicated commercialization desk for Engagements 04 ($15,000 / 21d) and 05 ($25,000 / 90d), cleanly separated from Track 01 upstream clearing.
-- [GEM Stateless Pricing & Clearing Architecture](https://beachwoodquantum.com/gem.html): Deterministic Stage 1 Lower 48 clearing engine (zero stale database duplication; validated via WellDatabase since 2018, ComboCurve, and EIA monthly strips) + Common-Language Translator (Unified GEM / Banking / Field & Wrench / One Signature AI Brief).
+- [GEM Stateless Pricing & Clearing Architecture](https://beachwoodquantum.com/gem.html): Deterministic Stage 1 Lower 48 clearing engine (zero stale database duplication; WellDatabase since 2018, ComboCurve reserve workflows, EIA monthly strips, and $65–$82 WTI bank-deck presets) + Common-Language Translator (Unified GEM / Banking / Field & Wrench / Executive JSON Brief).
 - [Standalone Fixed-Scope Statement of Work (Zero-Tail SOW)](https://beachwoodquantum.com/sow.html): Published 7-section fixed-scope SOW governing **Engagements 01 ($2,000), 02 ($5,000), 04 ($15,000), and 05 ($25,000)**—expressly disclaiming closing fees, post-term tails, exclusivity, and agency authority, and codifying written 100% fee credits plus W-9/good-standing verification prior to ACH/wire.
 - [Fee Agreement & Commercial Execution](https://beachwoodquantum.com/agreement.html): Published 9-section Transaction Fee Agreement governing **Track 01 Engagement 03 (Charter Strategic Advisory)** only. Includes 5-business-day Prior Relationship carve-out, strict non-agency, public-securities non-trading confidentiality covenant, and Client sole discretion.
 - [Corporate Architecture, Lineage & 2027 Build Horizon](https://beachwoodquantum.com/about.html): U.S. EIA onshore footprint (OKC to Annapolis, MD), 2022–2027 domestic C-Corp build horizon, Four-Index Epistemic Firewall, and independent non-profit stewardship.
@@ -21,11 +21,12 @@
 - [Engineering Reference Pre-Print 01 (Rev 1.0)](https://beachwoodquantum.com/preprint-01.html): Closed-form produced-brine ORC / stranded-gas power conditioning (IEEE 1547-2018 / UL 1741 SB), co-product net LCOE under 26 U.S.C. § 45Q floors, and sub-3-cycle (45.0 ms) Console 2028 edge compute dispatch (site-specific field validation pending; quarantined from Track 01 PDP underwriting).
 
 ## The Helix Price Guide (PV10–PV40) Clearing Standard
-- **Beta One (PV37–PV40):** ≤ 12 months Full Principal Recovery. Audited benchmark: $536,450.00 acquisition → $657,826.40 post-workover standard.
-- **Beta Two (PV25–PV36):** 12–24 months Full Principal Recovery. Audited benchmark: $2.2M Delaware Basin anchor achieving ~22-month recovery on a $1B+ institutional exit path.
-- **RBL / Conventional Banking (PV15–PV24):** 24–60 months Full Principal Recovery; structured for conservative borrowing-base coverage and hedged covenants.
+- **Stage 1 Payout-Speed vs. Stage 2 DCF PVxx:** Stage 1 (`Helix 10–40` payout-speed tiers) filters unencumbered flat-rate payout (`≤12m` Beta One / `12–24m` Beta Two / `24–60m` Core); Stage 2 certifies true decline-adjusted DCF `PVxx` IRR (e.g., 50 Gross BOPD mature conventional benchmark clearing true DCF `PV29.6–PV39.2` at 29.8–35.9 mo payout under 10%/yr decline, `$70–$80` WTI; `≤12 mo` Beta One workovers typically exceed 100%+ IRR).
+- **Beta One (Stage 1 Helix 37–40):** ≤ 12 months Full Principal Recovery. Benchmark: $536,450.00 acquisition → $657,826.40 post-workover standard.
+- **Beta Two (Stage 1 Helix 25–36):** 12–24 months Full Principal Recovery. Benchmark: $2.2M Delaware Basin anchor achieving ~22-month recovery on a $1B+ client platform exit path.
+- **RBL / Conventional Banking (Stage 2 PV15–PV39+):** 24–60 months Full Principal Recovery; structured for conservative borrowing-base coverage and hedged covenants.
 - **Non-Clearing Ceiling (PV10–PV14):** Beyond 60-month principal recovery ceiling; theoretical pre-RAF engineering value that does not clear.
-- **Verified Execution Benchmark:** 64-day 100% digital/phone close (May 29 – Aug 1, 2025) with 12 full post-close months of realized production and cash-flow ROI verified through August 2026.
+- **Verified Execution Benchmark:** 64-day 100% digital/phone close (May 29 – Aug 1, 2025) with 12 full post-close months tracked through August 2026 (gross lease production verified via public Texas RRC records alongside private buyer LOS/cash-flow accounting).
 
 ## Commercial Offer Menu & Legal Scope Firewall
 - **CRITICAL LEGAL BOUNDARY:** Only **Engagement 03 (Charter Strategic Advisory)** is governed by the published Transaction Fee Agreement (`agreement.html`, 3.0% Closing Fee + 12-month post-term tail). **Engagements 01, 02, 04, and 05 are governed by the published Standalone Fixed-Scope SOW (`https://beachwoodquantum.com/sow.html`), carrying ZERO closing fee, ZERO post-term tail, and written 100% fee credits.**

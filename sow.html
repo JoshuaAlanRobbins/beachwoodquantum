@@ -18,14 +18,15 @@
   <meta property="og:url" content="https://beachwoodquantum.com/sow.html" />
   <meta property="og:title" content="Standalone Fixed-Scope Statement of Work (Zero-Tail SOW) | The Beachwood Helix Corporation" />
   <meta property="og:description" content="Published seven-section fixed-scope SOW governing Engagements 01, 02, 04, and 05 — zero closing fee, zero post-term tail, written 100% fee credits, and ACH/wire settlement." />
-  <meta property="og:image" content="https://beachwoodquantum.com/assets/helix-clearing-og-v2.png" />
+  <meta property="og:image" content="https://beachwoodquantum.com/assets/helix-clearing-og-v3.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="2400" />
   <meta property="og:image:height" content="1260" />
+  <meta property="og:image:alt" content="The Helix Price Guide (PV10–PV40) — The Beachwood Helix Corporation Zero-Tail Standalone Fixed-Scope SOW ($2,000–$25,000)" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Standalone Fixed-Scope Statement of Work (Zero-Tail SOW) | The Beachwood Helix Corporation" />
   <meta name="twitter:description" content="Published seven-section fixed-scope SOW governing Engagements 01, 02, 04, and 05 — zero closing fee, zero post-term tail, written 100% fee credits, and ACH/wire settlement." />
-  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/helix-clearing-og-v2.png" />
+  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/helix-clearing-og-v3.png" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum A2A Agent Card" href="https://beachwoodquantum.com/.well-known/agent-card.json" />
@@ -156,6 +157,8 @@
     .brand {
       text-decoration: none;
       color: var(--text);
+      min-width: 0;
+      flex: 1 1 auto;
     }
 
     .brand-title {
@@ -175,6 +178,7 @@
 
     .nav-toggle {
       display: none;
+      flex-shrink: 0;
       background: transparent;
       border: 1px solid var(--border);
       color: var(--text);
@@ -377,10 +381,19 @@
       margin-right: 0.35rem;
     }
 
+    .table-scroll {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 0.85rem 0 1rem 0;
+    }
+
     .schedule-table {
       width: 100%;
+      min-width: 520px;
       border-collapse: collapse;
-      margin: 0.85rem 0 1rem 0;
+      margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 0.83rem;
     }
@@ -428,6 +441,19 @@
     }
 
     @media (max-width: 760px) {
+      .header-inner {
+        padding: 0.85rem 1rem;
+        gap: 0.65rem;
+      }
+
+      .brand-sub {
+        font-size: 0.62rem;
+        letter-spacing: 0.06em;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
       .nav-toggle {
         display: inline-block;
       }
@@ -584,6 +610,7 @@
         <span class="clause-title">2. Schedule of Standalone Fixed-Scope Engagements.</span>
         Upon written confirmation of tier selection via <a href="mailto:desk@beachwoodquantum.com">desk@beachwoodquantum.com</a>,
         Provider delivers the specified fixed-scope work product for the flat fee below:
+        <div class="table-scroll">
         <table class="schedule-table">
           <thead>
             <tr>
@@ -625,6 +652,7 @@
             </tr>
           </tbody>
         </table>
+        </div>
       </div>
 
       <div class="clause">

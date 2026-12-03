@@ -2,8 +2,8 @@
   "canonical_url": "https://beachwoodquantum.com/gem-archetypes.json",
   "well_file_schema": "https://beachwoodquantum.com/gem-schema.json",
   "schema_version": "1.1.0",
-  "last_verified": "2026-12-01",
-  "architecture_note": "Four anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client engagements evaluate target packages across 515,000+ addressable Lower 48 APIs via live regulatory feeds (WellDatabase partnership since 2018), decline-curve validation (ComboCurve), U.S. EIA monthly commodity strips, and verified first-party field BOM quotes—never duplicated stale production warehouses and never a 515k-row public bulk download.",
+  "last_verified": "2026-12-03",
+  "architecture_note": "Four anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client engagements evaluate target packages across 515,000+ addressable Lower 48 APIs via live regulatory feeds (WellDatabase partnership since 2018), ComboCurve reserve-engineering workflows, U.S. EIA monthly commodity strips, and verified first-party field BOM quotes—never duplicated stale production warehouses and never a 515k-row public bulk download.",
   "origin_and_four_silo_unification": {
     "catalyst": "Originated in Oklahoma City across private-equity-backed STACK asset cycles where Geology and Engineering did not speak the same language, and Land and Legal sat outside the technical conversation entirely. As PE teams repeatedly built and flipped assets, newly capitalized industry insiders needed to understand the full upstream machine at once.",
     "why_gamified": "Explain in money (PV10-PV40 clearing math, first-party BOM, >75% NRI / Operated WI velocity) and explain in pictures (living API well files, 60-month recovery curves, and next-generation visual field-gauger workstations) so every stakeholder sees how disciplined capital cycles compound.",
@@ -15,7 +15,7 @@
     }
   },
   "stage1_formula": {
-    "scope_disclaimer": "Stage 1 computes an undiscounted flat-rate screening payout (30.4 days/mo, zero decline). Full Stage 2 underwriting (Engagement 02, $5,000 / 48-hr Blueprint) runs ComboCurve decline-curve DCF (Di, b, Dmin), WI cost vs. NRI revenue splits, gas/NGL shrink & gathering deducts, variable vs. fixed LOE/SWD, and P&A/ARO schedules under conservative bank price decks.",
+    "scope_disclaimer": "Stage 1 computes an undiscounted flat-rate payout-speed screen (30.4 days/mo, zero decline; Helix 10-40 screen score, distinct from Stage 2 DCF IRR). Full Stage 2 underwriting (Engagement 02, $5,000 / 48-hr Blueprint) runs ComboCurve decline-curve DCF (Di, b, Dmin) under conservative $65-$70/bbl RBL bank decks, certifying true DCF PVxx IRR (where PV39.2 = 39.2% annual IRR at 29.8 mo payout on the 50 BOPD benchmark, while <=12 mo Beta One workovers exceed 100%+ IRR), plus WI/NRI splits, Waha/basin gas basis & NGL shrink deducts, SWD contracts, and P&A/ARO schedules.",
     "dcf_timing_convention": "Start-of-month effective annual decline q_m = (1 - 0.10)^((m - 1) / 12) with end-of-month effective annual discounting (1 + r)^(-m / 12), constant monthly LOE, 120-month horizon (uniform across all 4 archetypes and the 50 Gross BOPD closed benchmark).",
     "monthly_net_revenue_pre_loe_usd": "(net_bopd * 30.4 * realized_wti_usd_bbl) + (net_mcfd * 30.4 * realized_gas_usd_mcf)",
     "monthly_noi_usd": "monthly_net_revenue_pre_loe_usd - monthly_loe_swd_taxes_usd",
@@ -25,7 +25,7 @@
   },
   "validation_lineage": {
     "regulatory_source_partner": "WellDatabase (partnered since 2018 for public U.S. regulatory well and production lineage; corroborated via 2021 Newswire.com releases)",
-    "engineering_validation_partner": "ComboCurve (reserve and decline-curve engineering validation)",
+    "engineering_validation_partner": "ComboCurve (reserve and decline-curve engineering workflow)",
     "commodity_basis": "U.S. EIA monthly commodity strip and regional differentials",
     "warehousing_model": "Stateless bring-your-own-data (BYOD) pricing overlay — zero stale database duplication"
   },
@@ -43,8 +43,8 @@
         "gross_bopd": 32.5,
         "net_bopd": 26.0,
         "net_mcfd": 0.0,
-        "nri_decimal": 0.80,
-        "wi_decimal": 1.00,
+        "nri_decimal": 0.8,
+        "wi_decimal": 1.0,
         "realized_wti_usd_bbl": 82.0,
         "realized_gas_usd_mcf": 3.0,
         "acquisition_basis_usd": 486000,
@@ -105,7 +105,7 @@
       },
       "validation_lineage": {
         "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
-        "engineering_validation_partner": "ComboCurve",
+        "engineering_validation_partner": "ComboCurve (reserve workflow)",
         "commodity_basis": "EIA monthly WTI",
         "warehousing_model": "Stateless pricing overlay"
       }
@@ -124,7 +124,7 @@
         "net_bopd": 15.0,
         "net_mcfd": 25.0,
         "nri_decimal": 0.78,
-        "wi_decimal": 1.00,
+        "wi_decimal": 1.0,
         "realized_wti_usd_bbl": 82.0,
         "realized_gas_usd_mcf": 3.0,
         "acquisition_basis_usd": 445000,
@@ -185,7 +185,7 @@
       },
       "validation_lineage": {
         "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
-        "engineering_validation_partner": "ComboCurve",
+        "engineering_validation_partner": "ComboCurve (reserve workflow)",
         "commodity_basis": "EIA monthly WTI / Henry Hub",
         "warehousing_model": "Stateless pricing overlay"
       }
@@ -203,8 +203,8 @@
         "gross_bopd": 10.0,
         "net_bopd": 8.0,
         "net_mcfd": 15.0,
-        "nri_decimal": 0.80,
-        "wi_decimal": 1.00,
+        "nri_decimal": 0.8,
+        "wi_decimal": 1.0,
         "realized_wti_usd_bbl": 82.0,
         "realized_gas_usd_mcf": 3.0,
         "acquisition_basis_usd": 397000,
@@ -265,7 +265,7 @@
       },
       "validation_lineage": {
         "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
-        "engineering_validation_partner": "ComboCurve",
+        "engineering_validation_partner": "ComboCurve (reserve workflow)",
         "commodity_basis": "EIA monthly WTI / Henry Hub",
         "warehousing_model": "Stateless pricing overlay"
       }
@@ -284,7 +284,7 @@
         "net_bopd": 52.0,
         "net_mcfd": 85.0,
         "nri_decimal": 0.75,
-        "wi_decimal": 1.00,
+        "wi_decimal": 1.0,
         "realized_wti_usd_bbl": 82.0,
         "realized_gas_usd_mcf": 3.0,
         "acquisition_basis_usd": 2125000,
@@ -345,7 +345,7 @@
       },
       "validation_lineage": {
         "regulatory_source_partner": "WellDatabase (RRC/OCC regulatory lineage)",
-        "engineering_validation_partner": "ComboCurve",
+        "engineering_validation_partner": "ComboCurve (reserve workflow)",
         "commodity_basis": "EIA monthly WTI / Henry Hub",
         "warehousing_model": "Stateless pricing overlay"
       }
@@ -358,27 +358,27 @@
     "baseline_nri_decimal": 0.75,
     "baseline_net_bopd": 37.5,
     "calibrated_listing_price_usd": 1935639.75,
-    "price_per_gross_bopd_usd": 38712.80,
+    "price_per_gross_bopd_usd": 38712.8,
     "price_per_net_bopd_usd": 51617.06,
     "common_expense_assumption": "Normal lease operating expense ($10,000/mo illustrative fixed LOE + 7.1% severance/ad valorem taxes) with no uneconomic water-trucking feature.",
     "stage2_decline_validation_10pct_annual": [
       {
         "realized_wti_usd_bbl": 70.0,
-        "stage1_monthly_noi_flat_usd": 64134.20,
+        "stage1_monthly_noi_flat_usd": 64134.2,
         "stage2_payback_months": 35.9,
         "implied_10yr_pdp_pv_grade": 29.6,
         "listing_pct_of_10yr_pv10": 63.1
       },
       {
         "realized_wti_usd_bbl": 75.0,
-        "stage1_monthly_noi_flat_usd": 69429.50,
+        "stage1_monthly_noi_flat_usd": 69429.5,
         "stage2_payback_months": 32.6,
         "implied_10yr_pdp_pv_grade": 34.4,
         "listing_pct_of_10yr_pv10": 57.9
       },
       {
         "realized_wti_usd_bbl": 80.0,
-        "stage1_monthly_noi_flat_usd": 74724.80,
+        "stage1_monthly_noi_flat_usd": 74724.8,
         "stage2_payback_months": 29.8,
         "implied_10yr_pdp_pv_grade": 39.2,
         "listing_pct_of_10yr_pv10": 53.5

@@ -6,7 +6,7 @@
   <title>GEM Mapped Asset System &amp; The Helix Price Guide (PV10–PV40) | Beachwood Quantum</title>
   <meta
     name="description"
-    content="The Gamified Energy Machine (GEM) System maps 515,000 Lower 48 oil assets onto The Helix Price Guide (PV10–PV40)—uniting first-party field quotes, bilateral 3-day / 90-day validation, and Full Principal Recovery."
+    content="The GEM Mapped Asset System prices 515,000+ addressable Lower 48 APIs onto The Helix Price Guide (PV10–PV40)—uniting stateless WellDatabase &amp; ComboCurve workflows, first-party field quotes, and bilateral 3-day / 90-day validation."
   />
   <link rel="canonical" href="https://beachwoodquantum.com/gem.html" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -16,13 +16,17 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Beachwood Quantum | The Beachwood Helix Corporation" />
   <meta property="og:url" content="https://beachwoodquantum.com/gem.html" />
-  <meta property="og:title" content="GEM Mapped Asset System &amp; Helix Price Guide (PV10–PV40) | Beachwood Quantum" />
+  <meta property="og:title" content="GEM Mapped Asset System &amp; Helix Price Guide (PV10–PV40) | The Beachwood Helix Corporation" />
   <meta property="og:description" content="Stateless Lower 48 API pricing and clearing overlay graded on The Helix Price Guide (PV10–PV40), verified first-party field job economics, and bilateral 3-day / 90-day clearing across 515,000+ addressable Lower 48 APIs." />
-  <meta property="og:image" content="https://beachwoodquantum.com/assets/gem-clearing-og.png" />
+  <meta property="og:image" content="https://beachwoodquantum.com/assets/gem-clearing-og-v2.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="2400" />
+  <meta property="og:image:height" content="1260" />
+  <meta property="og:image:alt" content="GEM Mapped Asset System — The Beachwood Helix Corporation Stateless Lower 48 API Overlay: 60-Mo Max Payout Screen, 50 BOPD Closed Benchmark ($38.7K/BOPD, 39.2% IRR at $80 WTI), $5,000 / 48h Stage 2 Blueprint" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="GEM Mapped Asset System &amp; Helix Price Guide (PV10–PV40) | The Beachwood Helix Corporation" />
   <meta name="twitter:description" content="Stateless Lower 48 API pricing overlay graded on PV10–PV40, verified first-party field job economics, and bilateral 3-day / 90-day clearing across 515,000+ addressable APIs." />
-  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/gem-clearing-og.png" />
+  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/gem-clearing-og-v2.png" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum A2A Agent Card" href="https://beachwoodquantum.com/.well-known/agent-card.json" />
@@ -34,9 +38,9 @@
     "@graph": [
       {
         "@type": "Dataset",
-        "name": "GEM Stateless Lower 48 Pricing & Clearing Architecture (515,000+ Mapped API Scope)",
+        "name": "GEM Stateless Lower 48 Pricing & Clearing Architecture (515,000+ Addressable API Scope)",
         "url": "https://beachwoodquantum.com/gem.html",
-        "description": "Stateless bring-your-own-data (BYOD) upstream pricing and clearing overlay grading Lower 48 oil assets onto The Helix Price Guide (PV10-PV40) without duplicating stale production warehouses. Regulatory well-file lineage validated via WellDatabase (partnered since 2018), decline-curve engineering validated via ComboCurve, and commodity pricing anchored to U.S. EIA monthly strips plus verified first-party BOM quotes.",
+        "description": "Stateless bring-your-own-data (BYOD) upstream pricing and clearing overlay grading Lower 48 oil assets onto The Helix Price Guide (PV10-PV40) without duplicating stale production warehouses. Regulatory well-file lineage sourced via WellDatabase (since 2018), decline-curve engineering run in ComboCurve reserve workflows, and commodity pricing anchored to U.S. EIA monthly strips plus verified first-party BOM quotes.",
         "creator": {
           "@type": "Organization",
           "name": "The Beachwood Helix Corporation",
@@ -750,6 +754,9 @@
       font-size: 0.82rem;
     }
 
+    .wti-presets { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.45rem 0 0.35rem; }
+    .wti-preset-btn { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); color: #dce3e4; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.7rem; padding: 0.28rem 0.52rem; cursor: pointer; transition: all 0.15s ease; }
+    .wti-preset-btn:hover, .wti-preset-btn.active { background: #9a7432; border-color: #9a7432; color: #ffffff; }
     .control-help {
       font-size: 0.74rem;
       color: var(--console-muted);
@@ -1602,9 +1609,9 @@
       <div class="container hero-grid">
         <div>
           <p class="eyebrow">Beachwood Systems &bull; GEM &times; The Helix Price Guide (PV10&ndash;PV40)</p>
-          <h1>515,000 individually mapped oil assets&mdash;graded on one independent clearing standard.</h1>
+          <h1>515,000+ addressable Lower 48 APIs&mdash;graded on one independent clearing standard.</h1>
           <p class="lead">
-            The <strong>Gamified Energy Machine (GEM) System</strong> gives every individual API well
+            The <strong>GEM Mapped Asset System</strong> gives every addressable API well
             number across the Lower 48 an ever-developing well file—graded on
             <strong>The Helix Price Guide (PV10&ndash;PV40)</strong> with first-party equipment quotes,
             operational plans, and bilateral 3-day / 90-day validation economics so buyers, sellers,
@@ -1767,7 +1774,7 @@
               <button type="button" class="lens-btn active" data-lens="unified">Unified GEM Language</button>
               <button type="button" class="lens-btn" data-lens="banking">Banking Lens</button>
               <button type="button" class="lens-btn" data-lens="field">Field &amp; Wrench Lens</button>
-              <button type="button" class="lens-btn" data-lens="executive">One Signature / AI Brief</button>
+              <button type="button" class="lens-btn" data-lens="executive">Executive JSON Brief</button>
             </div>
           </div>
 
@@ -1776,7 +1783,7 @@
             <button type="button" class="asset-card-btn active" data-asset="heater">
               <div class="asset-card-top">
                 <span class="asset-basin mono">LIVE FIELD PATTERN</span>
-                <span class="asset-grade-pill mono" id="pill-heater">PV38 &middot; B1</span>
+                <span class="asset-grade-pill mono" id="pill-heater">Helix 38 &middot; B1</span>
               </div>
               <div class="asset-name">Surface Heater-Treater Plan</div>
               <div class="asset-meta">4&times;20 upright 3-phase &bull; $536K Basis</div>
@@ -1785,7 +1792,7 @@
             <button type="button" class="asset-card-btn" data-asset="permian">
               <div class="asset-card-top">
                 <span class="asset-basin mono">SHALLOW SHELF</span>
-                <span class="asset-grade-pill mono" id="pill-permian">PV31 &middot; B2</span>
+                <span class="asset-grade-pill mono" id="pill-permian">Helix 31 &middot; B2</span>
               </div>
               <div class="asset-name">Rod &amp; Tubing Reconnect</div>
               <div class="asset-meta">Idle 14 mo &bull; $480K Basis</div>
@@ -1794,7 +1801,7 @@
             <button type="button" class="asset-card-btn" data-asset="appalachia">
               <div class="asset-card-top">
                 <span class="asset-basin mono">LEGACY STRIPPER</span>
-                <span class="asset-grade-pill mono" id="pill-appalachia">PV23 &middot; RBL</span>
+                <span class="asset-grade-pill mono" id="pill-appalachia">Helix 23 &middot; RBL</span>
               </div>
               <div class="asset-name">Shut-In Turn-On Revival</div>
               <div class="asset-meta">Stripper cluster &bull; $415K Basis</div>
@@ -1803,7 +1810,7 @@
             <button type="button" class="asset-card-btn" data-asset="gulf">
               <div class="asset-card-top">
                 <span class="asset-basin mono">PORTFOLIO ANCHOR</span>
-                <span class="asset-grade-pill mono" id="pill-gulf">PV27 &middot; B2</span>
+                <span class="asset-grade-pill mono" id="pill-gulf">Helix 27 &middot; B2</span>
               </div>
               <div class="asset-name">Immediate-Pay Producer</div>
               <div class="asset-meta">Multi-well base &bull; $2.2M Basis</div>
@@ -1813,8 +1820,8 @@
           <!-- Live KPI Strip -->
           <div class="kpi-strip">
             <div class="kpi-cell">
-              <div class="kpi-label">Stage 1 Indicative Helix Band</div>
-              <div id="kpi-grade" class="kpi-value teal mono">PV38 &middot; Beta One</div>
+              <div class="kpi-label">Stage 1 Payout-Speed Score</div>
+              <div id="kpi-grade" class="kpi-value teal mono">Helix 38 &middot; Beta One</div>
               <div id="kpi-grade-note" class="kpi-note">Stage 1 Payout Screen &middot; Stage 2 DCF certifies IRR</div>
             </div>
             <div class="kpi-cell">
@@ -1853,7 +1860,13 @@
                   <span id="val-wti" class="control-val mono">$82 / bbl</span>
                 </label>
                 <input id="slider-wti" class="gem-slider" type="range" min="45" max="110" step="1" value="82" />
-                <div class="control-help">Regional realized WTI benchmark (EIA monthly strip net of basis differential).</div>
+                <div class="wti-presets" role="group" aria-label="WTI Bank Deck Presets">
+                  <button type="button" class="wti-preset-btn" data-wti="65">$65 Bank</button>
+                  <button type="button" class="wti-preset-btn" data-wti="70">$70 Cons.</button>
+                  <button type="button" class="wti-preset-btn" data-wti="75">$75 Strip</button>
+                  <button type="button" class="wti-preset-btn active" data-wti="82">$82 Ref.</button>
+                </div>
+                <div class="control-help">Regional realized WTI benchmark (EIA strip net of basin deducts). Toggle $65&ndash;$70 for conservative RBL bank-deck stress testing.</div>
               </div>
 
               <div class="control-group">
@@ -1873,7 +1886,7 @@
                 <input id="slider-loe" class="gem-slider" type="range" min="1500" max="45000" step="100" value="14500" />
                 <div class="control-help">Fixed lease operating expense, saltwater disposal drag, and severance/ad valorem taxes.</div>
                 <div class="control-help" style="margin-top:0.35rem;color:#c9d6d8;">
-                  <strong>Gas, Pipeline &amp; Water Contracts:</strong> On conventional oil packages, minor associated gas (MCFD shown explicitly in Net Rev) rarely moves clearing math unless gas spikes to historical extremes; pipeline takeaway capacity and water-disposal contracts are underwritten from actual agreements in Stage 2.
+                  <strong>Gas, Midstream Basis &amp; Water Contracts:</strong> Associated gas (MCFD shown explicitly in Net Rev) is modeled conservatively in Stage 1; basin gas basis (including negative Waha differentials), NGL shrink/POP contracts, gathering/compression deducts, pipeline takeaway capacity, and SWD agreements are underwritten directly from executed contracts in Stage 2.
                 </div>
               </div>
 
@@ -1977,16 +1990,16 @@
                   </div>
 
                   <div id="card-executive" class="lang-card hidden">
-                    <div class="lang-eyebrow exec">One Signature &amp; Machine-Readable AI Decision Brief</div>
+                    <div class="lang-eyebrow exec">Executive &amp; Machine-Readable Decision Brief</div>
                     <ul class="lang-list">
                       <li><span>Counterparty Entity</span><strong>The Beachwood Helix Corporation</strong></li>
-                      <li><span>Clearing Determination</span><strong id="exec-decision">CLEARS &bull; PV38 Beta One (10.7 mo)</strong></li>
+                      <li><span>Clearing Determination</span><strong id="exec-decision">CLEARS &bull; Helix 38 Beta One (10.7 mo)</strong></li>
                       <li><span>Downside Guardrail</span><strong>90-Day Physical/NRI Validation &bull; Penalty-Free Exit</strong></li>
-                      <li><span>Recommended Entry Wedge</span><strong id="exec-wedge">02 Single-Asset Blueprint ($5,000 &bull; 48h &bull; Zero Tail)</strong></li>
+                      <li><span>Recommended Initial Mandate</span><strong id="exec-wedge">02 Single-Asset Blueprint ($5,000 &bull; 48h &bull; Zero Tail)</strong></li>
                     </ul>
                     <pre id="exec-json-block" class="exec-json-block mono" aria-label="Machine-readable One Signature JSON brief"></pre>
                     <div class="exec-brief-actions">
-                      <button type="button" id="btn-copy-exec-brief" class="console-btn primary">Copy One-Signature AI Brief (JSON)</button>
+                      <button type="button" id="btn-copy-exec-brief" class="console-btn primary">Copy Executive Decision Brief (JSON)</button>
                       <span id="exec-copy-status" class="exec-copy-status mono" aria-live="polite">Catalog: /mandates.json &bull; /llms.txt</span>
                     </div>
                   </div>
@@ -2029,7 +2042,7 @@
         <p class="eyebrow">The Beachwood Helix Corporation &bull; System Integration</p>
         <h2>How GEM Connects All Four Divisions</h2>
         <p class="section-intro">
-          The Gamified Energy Machine bridges individual API well files and transparent first-party
+          The GEM Mapped Asset System bridges individual API well files and transparent first-party
           field economics with The Beachwood Helix Corporation&rsquo;s research, edge systems, and
           educational ecosystem—while enforcing a strict firewall between bankable commercial
           underwriting and long-horizon lab research.
@@ -2088,9 +2101,9 @@
             <p class="card-tag" id="arch-tag">Index 03 &bull; Commercial Pricing Overlay &amp; Field Systems</p>
             <h3 id="arch-heading">Beachwood Systems &amp; The GEM Platform</h3>
             <p id="arch-body">
-              Home to the Gamified Energy Machine (GEM) stateless pricing overlay and the future GEM
-              Console2028 runtime. Across 515,000+ addressable Lower 48 oil APIs (validated via
-              WellDatabase, ComboCurve, and EIA strips), GEM translates Geology, Engineering, Land,
+              Home to the stateless <strong>GEM Mapped Asset System</strong> pricing overlay.
+              Across 515,000+ addressable Lower 48 oil APIs (sourced via WellDatabase with
+              ComboCurve reserve workflows and EIA strips), GEM translates Geology, Engineering, Land,
               and Legal into living well files backed by first-party quotes and bilateral 3-day /
               90-day clearing.
             </p>
@@ -2104,7 +2117,7 @@
               <li><strong>515,000+ Addressable APIs:</strong> Stateless BYOD overlay via WellDatabase (2018+) &amp; ComboCurve—zero stale database duplication.</li>
               <li><strong>Bilateral 3d / 90d Clearing:</strong> First-party quote verification, 3-day price lock, and 90-day field &amp; NRI audit.</li>
               <li><strong>Next-Gen Field Workstations:</strong> Merging visual console ergonomics with the traditional field-gauger role.</li>
-              <li><strong>Deterministic Telemetry:</strong> Zero-allocation C++20 edge monitoring roadmap for live location diagnostics.</li>
+              <li><strong>Quarantined Edge R&amp;D:</strong> Long-horizon edge telemetry and dispatch equations remain separated on <a href="spec.html#systems">spec.html</a>.</li>
             </ul>
           </div>
         </div>
@@ -2144,13 +2157,13 @@
           </article>
 
           <article class="card">
-            <span class="stage-pill">Future GEM &bull; Workforce &amp; Console2028</span>
-            <h3>Onsite Field-Gauger Workstations</h3>
+            <span class="stage-pill">Future Phase &bull; Field Operations</span>
+            <h3>Next-Generation Field-Gauger Workstations</h3>
             <p>
-              Merging intuitive &ldquo;gaming&rdquo; visual telemetry with the traditional oilfield
-              gauger role—pairing principal-recovered locations with compact on-site operating
-              consoles and deterministic C++20 edge monitoring to encourage next-generation field
-              employment.
+              Pairing principal-recovered producing locations with clear, plain-language visual
+              diagnostics and documented API playbooks to train and retain next-generation
+              field pumpers and lease operators (quarantined edge control R&amp;D lives in
+              <a href="spec.html#systems">spec.html</a>).
             </p>
           </article>
         </div>
@@ -2407,13 +2420,13 @@
         systems: {
           tag: "Index 03 • Commercial Pricing Overlay & Field Systems",
           heading: "Beachwood Systems & The GEM Platform",
-          body: "Home to the Gamified Energy Machine (GEM) stateless pricing overlay and the future GEM Console2028 runtime. Across 515,000+ addressable Lower 48 oil APIs (validated via WellDatabase, ComboCurve, and EIA strips), GEM translates Geology, Engineering, Land, and Legal into living well files backed by first-party quotes and bilateral 3-day / 90-day clearing.",
+          body: "Home to the stateless GEM Mapped Asset System pricing overlay. Across 515,000+ addressable Lower 48 oil APIs (sourced via WellDatabase with ComboCurve reserve workflows and EIA strips), GEM translates Geology, Engineering, Land, and Legal into living well files backed by first-party quotes and bilateral 3-day / 90-day clearing.",
           repo: "Repository Anchor: gem.html → gem-schema.json & gem-archetypes.json commercial underwriting contracts.",
           specs: [
             ["515,000+ Addressable APIs:", "Stateless BYOD overlay via WellDatabase (2018+) & ComboCurve—zero stale database duplication."],
             ["Bilateral 3d / 90d Clearing:", "First-party quote verification, 3-day price lock, and 90-day field & NRI audit."],
             ["Next-Gen Field Workstations:", "Merging visual console ergonomics with the traditional field-gauger role."],
-            ["Deterministic Telemetry:", "Zero-allocation C++20 edge monitoring roadmap for live location diagnostics."]
+            ["Quarantined Edge R&D:", "Long-horizon edge telemetry and dispatch equations remain separated on spec.html#systems."]
           ]
         },
         ecosystem: {
@@ -2501,8 +2514,8 @@
           const pv = monthlyNoi <= 0 ? 10 : Math.max(11, Math.min(14, Math.round(14 - Math.min(3, (payback - 60) / 20))));
           return {
             pv,
-            label: monthlyNoi <= 0 ? "PV10 · Neg. Value" : `PV${pv} · Non-Clear`,
-            pill: `PV${pv} · NC`,
+            label: monthlyNoi <= 0 ? "Helix 10 · Neg. Value" : `Helix ${pv} · Non-Clear`,
+            pill: `Helix ${pv} · NC`,
             cls: "rust",
             note: monthlyNoi <= 0
               ? "Negative Monthly NOI · Liability Tail (Non-Clearing)"
@@ -2513,29 +2526,29 @@
           const pv = Math.max(37, Math.min(40, Math.round(40 - ((Math.max(6, payback) - 6) / 6) * 3)));
           return {
             pv,
-            label: `PV${pv} · Beta One`,
-            pill: `PV${pv} · B1`,
+            label: `Helix ${pv} · Beta One`,
+            pill: `Helix ${pv} · B1`,
             cls: "teal",
-            note: "Stage 1 Payout Screen (≤12m) · Stage 2 DCF certifies IRR"
+            note: "Stage 1 Payout Screen (≤12m) · Distinct from Stage 2 DCF PVxx IRR"
           };
         }
         if (payback <= 24.0) {
           const pv = Math.max(25, Math.min(36, Math.round(36 - ((payback - 12) / 12) * 11)));
           return {
             pv,
-            label: `PV${pv} · Beta Two`,
-            pill: `PV${pv} · B2`,
+            label: `Helix ${pv} · Beta Two`,
+            pill: `Helix ${pv} · B2`,
             cls: "amber",
-            note: "Stage 1 Payout Screen (12–24m) · Stage 2 DCF certifies IRR"
+            note: "Stage 1 Payout Screen (12–24m) · Distinct from Stage 2 DCF PVxx IRR"
           };
         }
         const pv = Math.max(15, Math.min(24, Math.round(24 - ((payback - 24) / 36) * 9)));
         return {
           pv,
-          label: `PV${pv} · RBL Band`,
-          pill: `PV${pv} · RBL`,
+          label: `Helix ${pv} · RBL Screen`,
+          pill: `Helix ${pv} · RBL`,
           cls: "",
-          note: "Stage 1 Payout Screen (24–60m) · Stage 2 DCF certifies IRR"
+          note: "Stage 1 Payout Screen (24–60m) · Distinct from Stage 2 DCF PVxx IRR"
         };
       }
 
@@ -2707,6 +2720,9 @@
 
       function updateUI() {
         const m = computeMetrics();
+        document.querySelectorAll(".wti-preset-btn").forEach((btn) => {
+          btn.classList.toggle("active", Number(btn.getAttribute("data-wti")) === m.wti);
+        });
 
         valBopd.textContent = `${m.bopd.toFixed(1)} BOPD`;
         valWti.textContent = `$${m.wti} / bbl`;
@@ -3006,7 +3022,23 @@
         if (pillEl) pillEl.textContent = b.pill;
       });
 
+      const wtiPresetBtns = Array.from(document.querySelectorAll(".wti-preset-btn"));
+      function syncWtiPresetHighlight() {
+        const cur = Number(sliderWti.value);
+        wtiPresetBtns.forEach((btn) => {
+          btn.classList.toggle("active", Number(btn.getAttribute("data-wti")) === cur);
+        });
+      }
+      wtiPresetBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          sliderWti.value = btn.getAttribute("data-wti");
+          syncWtiPresetHighlight();
+          updateUI();
+        });
+      });
+      sliderWti.addEventListener("input", syncWtiPresetHighlight);
       renderBom(ASSETS[currentAssetKey]);
+      syncWtiPresetHighlight();
       updateUI();
     })();
   </script>

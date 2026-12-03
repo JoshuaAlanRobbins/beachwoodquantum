@@ -326,17 +326,17 @@ jobs:
               if "under the beachwood helix corporation umbrella" in open(p_gov, encoding="utf-8").read().lower():
                   errors.append(f"Non-profit governance wording drift in {p_gov}: independent non-profit must not sit under C-Corp umbrella")
           required_page_assets = [
-              ("index.html", "assets/helix-clearing-og-v2.png"),
+              ("index.html", "assets/helix-clearing-og-v3.png"),
               ("index.html", "assets/bilateral-clearing-workflow.svg"),
-              ("about.html", "assets/helix-clearing-og-v2.png"),
-              ("sow.html", "assets/helix-clearing-og-v2.png"),
-              ("agreement.html", "assets/helix-clearing-og-v2.png"),
+              ("about.html", "assets/helix-clearing-og-v3.png"),
+              ("sow.html", "assets/helix-clearing-og-v3.png"),
+              ("agreement.html", "assets/helix-clearing-og-v3.png"),
               ("commercialization.html", "assets/beachwood-helix-og.jpg"),
               ("preprint-01.html", "assets/beachwood-helix-og.jpg"),
               ("about.html", "assets/us-onshore-footprint-map.svg"),
               ("about.html", "assets/corporate-horizon-plate.svg"),
               ("about.html", "assets/engineering-architecture-plate.svg"),
-              ("gem.html", "assets/gem-clearing-og.png"),
+              ("gem.html", "assets/gem-clearing-og-v2.png"),
               ("gem.html", "assets/heater-treater-pid-plate.svg"),
               ("spec.html", "assets/anadarko-kagome-pilot.jpg"),
           ]
@@ -353,6 +353,10 @@ jobs:
               tw_img = re.search(r'<meta\s+name="twitter:image"\s+content="([^"]+)"', html_bodies[page])
               if not og_img or not tw_img or og_img.group(1) != tw_img.group(1):
                   errors.append(f"{page}: twitter:image must exist and match og:image")
+          for page in ["index.html", "about.html", "gem.html", "sow.html", "agreement.html"]:
+              for req_meta in ['property="og:image:type"', 'property="og:image:width"', 'property="og:image:height"', 'property="og:image:alt"']:
+                  if req_meta not in html_bodies[page]:
+                      errors.append(f"{page}: missing {req_meta} for LinkedIn/social card parity")
 
           # 5c. Enforce Public B2A Verification Telemetry parity in mandates.json
           if mandates and gem_archetypes:

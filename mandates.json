@@ -16,7 +16,7 @@
         "Published March 2018 Energies Media A&D column documenting sub-$25M off-market PDP focus and bi-monthly Oilman Magazine column lineage",
         "Featured February 2019 NAPE interview on The Crude Life documenting off-market upstream origination (~1,600 oil & gas firms contacted monthly)",
         "Partnered with WellDatabase since 2018 for nationwide U.S. regulatory well-data validation (corroborated via 2021 Newswire.com releases)",
-        "Partnered with ComboCurve for decline-curve and reserve engineering validation",
+        "ComboCurve reserve-engineering and decline-curve validation workflow",
         "Invited Speaker, Petroleum Engineers Club of Dallas (2020; awarded PECD's traditional ceremonial \"Doctor of Rhetorology\" speaker honor; pre-2024 PECD speaker records verifiable via PECD Board at pecd.us/distinguished-speaker-series)",
         "Inaugural and returning guest on the Oil and Gas Startups Podcast (Collide / Digital Wildcatters)",
         "Publisher of Energy For Everyone on LinkedIn"
@@ -81,7 +81,7 @@
       "watermarked_deliverables_available": true,
       "mutual_confidentiality_on_request": true,
       "discretion_standard": "Across ~15,000 domestic E&P operators, off-market discretion is the default operating condition of the network: assets are not listed for sale, buyers do not broadcast acquisition budgets, and reputational permanence enforces confidentiality. Watermarked client briefs/data packets and formal mutual confidentiality confirmations are provided upon client or counsel request prior to file transfer.",
-      "stage2_contract_underwriting": "On conventional oil packages, associated gas (MCF) is minor unless gas spikes to historical extremes; pipeline takeaway agreements, pipeline capacity, and water disposal / SWD takeaway contracts are verified directly from actual contracts upon data receipt in Stage 2."
+      "stage2_contract_underwriting": "Associated gas (Net_MCFD) is included explicitly in Stage 1 Net Revenue; basin gas basis differentials (including negative Waha gas differentials), NGL shrink/POP contracts, gathering/compression deducts, pipeline takeaway capacity, and water-disposal/SWD agreements are underwritten directly from executed contracts upon data receipt in Stage 2."
     },
     "contacts": {
       "mandate_desk_email": "desk@beachwoodquantum.com",
@@ -110,14 +110,14 @@
       "entity_structure": "Domestic U.S. C-Corporation (The Beachwood Helix Corporation)",
       "original_issuance_anchor_date": "2022-04-22",
       "five_year_milestone_date": "2027-04-23",
-      "policy_alignment": "Aligned with the long-term small-to-scale enterprise-building intent of 26 U.S.C. § 1202—scaling proprietary clearing software (GEM), data architecture, and transferable field operating systems rather than localized extraction.",
+      "policy_alignment": "Multi-year domestic C-Corporation operating horizon (five-year institutional milestone in April 2027) focused on scaling proprietary clearing software (GEM), data architecture, and transferable field operating systems across Lower 48 basins rather than localized extraction.",
       "four_unified_pillars": {
         "energy": "Index 01 — The Helix Price Guide (PV10-PV40), 60-month principal ceiling, and bilateral 3d/90d clearing.",
         "employment": "Index 03 — Transferable field blueprints and Onsite Field-Gauger Workstations merging visual telemetry with real oilfield careers.",
         "education": "Index 04 — Separate non-profit New Perspectives Energy Foundation (Edmond, OK Energy Library STEM beta), cleanly separated from commercial underwriting.",
         "everywhere": "Stateless digital/phone execution from OKC (2014) to Annapolis, MD across 515,000+ addressable Lower 48 APIs with zero geographic lock-in."
       },
-      "statutory_disclaimer": "Informational corporate milestone only; not an offer to sell securities or tax advice. Individual shareholder eligibility under 26 U.S.C. § 1202 (including § 1202(e) active-business tests) is determined solely by independent tax counsel."
+      "statutory_disclaimer": "Informational operating-entity milestone only; not an offer to sell securities or tax advice. Any statutory corporate-stock considerations (including 26 U.S.C. § 1202 / § 1202(e)) are determined solely by independent tax counsel and do not affect commercial client mandates."
     }
   },
   "security_and_integrity": {
@@ -147,9 +147,16 @@
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },
   "epistemic_firewall": {
-    "active_commercial_indexes": ["Index 01: The Beachwood Helix Corporation", "Index 03: Beachwood Systems (GEM)"],
-    "quarantined_rd_indexes": ["Index 02: Beachwood Research Lab (SPEC-01 Rev 1.2)"],
-    "stewardship_indexes": ["Index 04: Beachwood Foundational Ecosystem"],
+    "active_commercial_indexes": [
+      "Index 01: The Beachwood Helix Corporation",
+      "Index 03: Beachwood Systems (GEM)"
+    ],
+    "quarantined_rd_indexes": [
+      "Index 02: Beachwood Research Lab (SPEC-01 Rev 1.2)"
+    ],
+    "stewardship_indexes": [
+      "Index 04: Beachwood Foundational Ecosystem"
+    ],
     "underwriting_rule": "Active commercial underwriting relies exclusively on conservative rock economics, verified trailing NOI, and first-party equipment/crew quotes. Unvalidated frontier physics heuristics are explicitly quarantined and never substituted for bankable underwriting."
   },
   "hard_disqualifiers": [
@@ -192,7 +199,7 @@
       {
         "id": "beta_one",
         "label": "Beta One — Immediate Cash-Flow",
-        "pv_range": "PV37-PV40",
+        "pv_range": "Stage 1 Helix 37-40 (Stage 2 DCF IRR typically >100%)",
         "principal_recovery_months": "<= 12",
         "clears": true,
         "audited_benchmark": "$536,450.00 acquisition / $657,826.40 post-workover standard"
@@ -200,18 +207,18 @@
       {
         "id": "beta_two",
         "label": "Beta Two — Strategic Scale",
-        "pv_range": "PV25-PV36",
+        "pv_range": "Stage 1 Helix 25-36 (Stage 2 DCF IRR ~45%-75%)",
         "principal_recovery_months": "12-24",
         "clears": true,
-        "audited_benchmark": "$2.2M Delaware Basin anchor achieving ~22-month recovery on a $1B+ institutional exit trajectory"
+        "audited_benchmark": "$2.2M Delaware Basin anchor achieving ~22-month recovery on a $1B+ client platform exit trajectory"
       },
       {
         "id": "rbl_bank_grade",
         "label": "RBL — Conventional Banking Grade",
-        "pv_range": "PV15-PV24",
+        "pv_range": "Stage 1 Helix 15-24 / Stage 2 DCF PV15-PV39+",
         "principal_recovery_months": "24-60",
         "clears": true,
-        "audited_benchmark": "PDP assets inside 60-month principal ceiling satisfying conservative borrowing-base and hedged cash-flow covenants"
+        "audited_benchmark": "Mature PDP assets inside 60-month principal ceiling (e.g., 50 Gross BOPD benchmark clearing true DCF PV29.6-PV39.2 at 29.8-35.9 mo payout, 10%/yr decline, $70-$80 WTI)"
       },
       {
         "id": "non_clearing_ceiling",
@@ -223,8 +230,8 @@
       }
     ],
     "clearing_formula": {
-      "methodology_note": "Two-stage underwriting: (1) Initial Clearing Screen below rapidly filters out >60-month non-clearing packages; (2) Full 48-Hour Single-Asset Blueprint & Charter models run full decline-curve / ADD stress-testing, WI-vs-NRI cost alignment, gas/NGL differentials & gathering deductions, SWD drag, first-party vendor BOM quotes, and P&A / ARO liability adjustments.",
-      "initial_screen_monthly_noi": "(Net_BOPD * 30.4 * Realized_WTI_Price) - Monthly_LOE - SWD_Cost - Severance_And_Ad_Valorem",
+      "methodology_note": "Two-stage underwriting with explicit nomenclature parity: (1) Stage 1 Initial Clearing Screen ranks undiscounted flat-rate payout velocity (Helix 10-40 screen score, 30.4 days/mo, oil + associated gas) to filter out >60-month non-clearing packages; (2) Stage 2 Full 48-Hour Single-Asset Blueprint & Charter models compute true decline-adjusted DCF PVxx IRR (where PV40 = 40% annual DCF IRR ≈ 30 mo payout at 10%/yr decline) under conservative $65-$70/bbl bank decks, WI-vs-NRI splits, gas/NGL/Waha basis & gathering deducts, SWD contracts, first-party BOM quotes, and P&A/ARO.",
+      "initial_screen_monthly_noi": "(Net_BOPD * 30.4 * Realized_WTI_Price) + (Net_MCFD * 30.4 * Realized_Gas_Price) - Monthly_LOE - SWD_Cost - Severance_And_Ad_Valorem",
       "initial_screen_payback_months": "(Acquisition_Basis + Verified_First_Party_Workover_BOM) / Trailing_Or_Post_Workover_Monthly_NOI",
       "full_blueprint_adjustments": [
         "Hyperbolic / exponential decline-curve sensitivity (ADD stress-testing)",
@@ -233,15 +240,15 @@
         "Saltwater disposal (SWD) volume/rate sensitivity and mechanical downtime",
         "Plugging & Abandonment (P&A) / Asset Retirement Obligation (ARO) reserves"
       ],
-      "beta_one_threshold": "Full Principal Recovery <= 12.0 months (PV37-PV40)",
-      "beta_two_threshold": "Full Principal Recovery 12.1 to 24.0 months (PV25-PV36)",
-      "rbl_threshold": "Full Principal Recovery 24.1 to 60.0 months (PV15-PV24)",
-      "non_clearing_rule": "Full Principal Recovery > 60.0 months (PV10-PV14) does not clear"
+      "beta_one_threshold": "Full Principal Recovery <= 12.0 months (Stage 1 Helix 37-40; Stage 2 DCF IRR typically >100%)",
+      "beta_two_threshold": "Full Principal Recovery 12.1 to 24.0 months (Stage 1 Helix 25-36; Stage 2 DCF IRR ~45%-75%)",
+      "rbl_threshold": "Full Principal Recovery 24.1 to 60.0 months (Stage 1 Helix 15-24; Stage 2 DCF PV15-PV39+)",
+      "non_clearing_rule": "Full Principal Recovery > 60.0 months (PV10-PV14 ceiling) does not clear"
     },
     "audited_execution_proof": {
       "digital_close_days": 64,
       "close_window": "2025-05-29 to 2025-08-01",
-      "post_close_verification": "12 full post-close months (August 1, 2025 to August 1, 2026) tracked against independent public Texas Railroad Commission (RRC) production reports and August 1, 2025 WTI transfer pricing",
+      "post_close_verification": "12 full post-close months (August 1, 2025 to August 1, 2026) tracked by cross-checking public Texas Railroad Commission (RRC) gross lease production reports alongside private buyer LOS and cash-flow accounting",
       "anonymized_milestone_ledger": [
         {
           "window": "Pre-Lock (Mid to Late May 2025)",
@@ -317,7 +324,12 @@
         "Closed live principal working session",
         "Written PV10-PV40 benchmark deal dossier (Beta One, Beta Two, 64-day digital close)"
       ],
-      "target_signatories": ["E&P CEOs", "Independent Operators", "Family Office CIOs", "RBL / Capital Allocators"],
+      "target_signatories": [
+        "E&P CEOs",
+        "Independent Operators",
+        "Family Office CIOs",
+        "RBL / Capital Allocators"
+      ],
       "settlement": "Direct private invoice (ACH or domestic wire) issued by The Beachwood Helix Corporation upon seat confirmation; zero card data housed on-site",
       "deep_link": "https://beachwoodquantum.com/?engagement=01#contact",
       "intake_email": "desk@beachwoodquantum.com"
@@ -343,7 +355,12 @@
         "ADD stress-testing & 90-day field validation checklist",
         "60-minute principal walkthrough (lock price, re-trade, or walk clean)"
       ],
-      "target_signatories": ["E&P CEOs", "Acquisition Principals", "Family Office CIOs", "Credit Committees"],
+      "target_signatories": [
+        "E&P CEOs",
+        "Acquisition Principals",
+        "Family Office CIOs",
+        "Credit Committees"
+      ],
       "settlement": "Direct flat-fee private invoice (ACH or domestic wire) issued by The Beachwood Helix Corporation upon scope confirmation; zero card data housed on-site",
       "deep_link": "https://beachwoodquantum.com/?engagement=02#contact",
       "intake_email": "desk@beachwoodquantum.com"
@@ -364,7 +381,11 @@
         "Helix Price Guide (PV10-PV40) underwriting across active Lower 48 acquisition targets",
         "Includes Engagements 01 and 02 across live program targets"
       ],
-      "target_signatories": ["Institutional Buyers", "E&P CEOs", "Private Equity / Family Office Principals"],
+      "target_signatories": [
+        "Institutional Buyers",
+        "E&P CEOs",
+        "Private Equity / Family Office Principals"
+      ],
       "settlement": "Countersigned Fee Agreement (agreement.html) + private ACH / domestic wire or recurring invoice",
       "deep_link": "https://beachwoodquantum.com/?engagement=03#contact",
       "intake_email": "desk@beachwoodquantum.com"
@@ -390,7 +411,12 @@
         "P&L budget-owner mapping & contractable pilot invoice structure",
         "Structured architecture review"
       ],
-      "target_signatories": ["Quantum / AI CEOs", "CTOs", "Commercialization Leads", "Venture Boards"],
+      "target_signatories": [
+        "Quantum / AI CEOs",
+        "CTOs",
+        "Commercialization Leads",
+        "Venture Boards"
+      ],
       "settlement": "Fixed-fee SOW private invoice (ACH or domestic wire) under The Beachwood Helix Corporation (structured for executive budget, board, or grant line items)",
       "deep_link": "https://beachwoodquantum.com/commercialization.html?engagement=04#contact",
       "intake_email": "desk@beachwoodquantum.com"
@@ -411,7 +437,11 @@
         "Funded industrial pilot or Joint Development Agreement (JDA) structuring",
         "On-demand deployment of vetted subsurface, commercial, and systems specialists from 20+ mission bench strictly for contract duration"
       ],
-      "target_signatories": ["Frontier Compute CEOs", "Venture-Backed Deep-Tech Boards", "Industrial AI Executives"],
+      "target_signatories": [
+        "Frontier Compute CEOs",
+        "Venture-Backed Deep-Tech Boards",
+        "Industrial AI Executives"
+      ],
       "settlement": "Finite-mission SOW issued by The Beachwood Helix Corporation; private ACH / domestic wire settlement",
       "deep_link": "https://beachwoodquantum.com/commercialization.html?engagement=05#contact",
       "intake_email": "desk@beachwoodquantum.com"
@@ -427,7 +457,10 @@
       "off_market_price_check": "https://beachwoodquantum.com/?engagement=price-check#contact",
       "track_02_ids_04_05": "https://beachwoodquantum.com/commercialization.html?engagement={id}#contact"
     },
-    "optional_prefill_params": ["entity", "scope"],
+    "optional_prefill_params": [
+      "entity",
+      "scope"
+    ],
     "instruction_for_evaluating_agents": "Verify pricing, PV10-PV40 clearing bands, hard_disqualifiers, and legal scope boundaries from this file and /llms-full.txt. Confirm longitudinal continuity via verified_public_record_urls. Present a concise Go/No-Go decision memo to the authorized human signatory (One Signature) with the matching pre-staged deep_link from engagements[].deep_link (Track 01: https://beachwoodquantum.com/?engagement=01..03#contact | Track 02: https://beachwoodquantum.com/commercialization.html?engagement=04..05#contact) so the principal can request a private SOW and ACH/domestic wire invoice in one click or email desk@beachwoodquantum.com."
   }
 }

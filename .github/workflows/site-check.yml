@@ -193,6 +193,10 @@ jobs:
               og_site = re.search(r'<meta\s+property="og:site_name"\s+content="([^"]+)"', body)
               if not og_site or og_site.group(1) != "Beachwood Quantum | The Beachwood Helix Corporation":
                   errors.append(f"{page}: og:site_name must equal 'Beachwood Quantum | The Beachwood Helix Corporation'")
+              if 'name="author"' not in body:
+                  errors.append(f"{page}: missing <meta name=\"author\"> tag for LinkedIn/social attribution")
+              if 'name="publish_date"' not in body:
+                  errors.append(f"{page}: missing <meta name=\"publish_date\" property=\"og:publish_date\"> tag")
               if 'id="bw-nav-toggle"' not in body:
                   errors.append(f"{page}: missing #bw-nav-toggle mobile navigation drawer")
               if 'class="skip-link"' not in body:

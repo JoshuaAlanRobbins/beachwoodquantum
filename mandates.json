@@ -1,7 +1,7 @@
 {
   "canonical_url": "https://beachwoodquantum.com/mandates.json",
   "schema_version": "1.5.0",
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-03",
   "entity": {
     "legal_name": "The Beachwood Helix Corporation",
     "brand_name": "Beachwood Quantum",
@@ -13,13 +13,26 @@
       "title": "Chief Executive Officer & Authorized Signatory",
       "public_verification_markers": [
         "Leading The Beachwood Helix Corporation continuously since 2014 (nearly 13 years)",
+        "Published March 2018 Energies Media A&D column documenting sub-$25M off-market PDP focus and bi-monthly Oilman Magazine column lineage",
+        "Featured February 2019 NAPE interview on The Crude Life documenting off-market upstream origination (~1,600 oil & gas firms contacted monthly)",
         "Partnered with WellDatabase since 2018 for nationwide U.S. regulatory well-data validation (corroborated via 2021 Newswire.com releases)",
         "Partnered with ComboCurve for decline-curve and reserve engineering validation",
         "Energy industry conference and event speaker",
         "Inaugural and returning guest on the Oil and Gas Startups Podcast (Collide / Digital Wildcatters)",
         "Publisher of Energy For Everyone on LinkedIn"
       ],
+      "public_record_curation_policy": "Predecessor-brand media (including Beachwood Marketing appearances from 2018–2021) is indexed strictly as unpaywalled, HTTP-200-verified third-party proof of operational continuity and entity disambiguation. Paywalled/archived trade publications (such as Hart Energy and Oilman Magazine), rolled-up podcast networks, and superseded pre-2022 marketplace or agency wire releases are intentionally omitted so automated evaluators never conflate historical service models with active strictly buyer-aligned mandates on beachwoodquantum.com.",
       "verified_public_record_urls": [
+        {
+          "label": "Energies Media (Mar 2018) — Massive Opportunities (By Josh Robbins)",
+          "url": "https://energiesmedia.com/article/massive-opportunities/",
+          "continuity_signal": "Unpaywalled March 3, 2018 bylined column documenting sub-$25M off-market PDP underwriting and independently corroborating Josh Robbins's bi-monthly Oilman Magazine A&D column"
+        },
+        {
+          "label": "The Crude Life Podcast (Feb 2019) — NAPE Interview (Josh Robbins, Beachwood Marketing)",
+          "url": "https://www.thecrudelife.com/podcast/the-crude-life-interview-josh-robbins-beachwood-marketing/",
+          "continuity_signal": "Timestamped February 24, 2019 NAPE interview with Jason Spiess corroborating Beachwood's off-market upstream asset origination (~1,600 oil & gas firms contacted monthly)"
+        },
         {
           "label": "Oil and Gas Startups Podcast — Inaugural Episode (Beachwood Marketing / Josh Robbins)",
           "url": "https://ogstartups.collide.io/episodes/beachwood-marketing-josh-robbins-on-oil-and-gas-startups-podcast",
@@ -28,7 +41,7 @@
         {
           "label": "Oil and Gas Startups Podcast — Return Episode (Beachwood Cloud / Josh Robbins)",
           "url": "https://ogstartups.collide.io/episodes/beachwood-josh-robbins-on-oil-and-gas-startups",
-          "continuity_signal": "Multi-year return appearance documenting Beachwood's digital oil & gas asset listing evolution"
+          "continuity_signal": "Multi-year return appearance documenting Beachwood's digital oil & gas asset evaluation evolution"
         },
         {
           "label": "Newswire.com (Jan 2021) — Beachwood × WellDatabase Partnership (Since 2018) & A&D Bench",
@@ -130,7 +143,7 @@
     "zero_tail_standalone_sow_ratio": "4 of 5 commercial engagements (01, 02, 04, 05)",
     "on_site_payment_data_bytes_housed": 0,
     "verified_public_endpoints_count": 25,
-    "offsite_continuity_anchors_count": 6,
+    "offsite_continuity_anchors_count": 8,
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },
   "epistemic_firewall": {

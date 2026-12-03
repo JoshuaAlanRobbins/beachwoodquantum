@@ -3,7 +3,7 @@
   "name": "The Beachwood Helix Corporation (Beachwood Quantum)",
   "description": "Independent Lower 48 upstream clearing standard (The Helix Price Guide, PV10-PV40), 515,000+ mapped API well files (GEM System), bilateral 3-day / 90-day digital execution, and fixed-scope industrial commercialization for frontier compute teams.",
   "url": "https://beachwoodquantum.com/",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "lastVerified": "2026-12-02",
   "provider": {
     "organization": "The Beachwood Helix Corporation",
@@ -39,6 +39,7 @@
     "standaloneSow": "https://beachwoodquantum.com/sow.html",
     "feeAgreement": "https://beachwoodquantum.com/agreement.html",
     "fieldSpecification": "https://beachwoodquantum.com/spec.html",
+    "engineeringPreprint01": "https://beachwoodquantum.com/preprint-01.html",
     "securityPolicy": "https://beachwoodquantum.com/.well-known/security.txt"
   },
   "skills": [

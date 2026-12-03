@@ -1,6 +1,6 @@
 {
   "canonical_url": "https://beachwoodquantum.com/mandates.json",
-  "schema_version": "1.4.0",
+  "schema_version": "1.5.0",
   "last_verified": "2026-12-02",
   "entity": {
     "legal_name": "The Beachwood Helix Corporation",
@@ -86,6 +86,7 @@
       "standalone_sow": "https://beachwoodquantum.com/sow.html",
       "fee_agreement": "https://beachwoodquantum.com/agreement.html",
       "field_spec": "https://beachwoodquantum.com/spec.html",
+      "engineering_preprint_01": "https://beachwoodquantum.com/preprint-01.html",
       "llms_index": "https://beachwoodquantum.com/llms.txt",
       "llms_full": "https://beachwoodquantum.com/llms-full.txt",
       "agent_card": "https://beachwoodquantum.com/.well-known/agent-card.json",
@@ -128,7 +129,7 @@
     "commercial_epistemic_bleed_hits": 0,
     "zero_tail_standalone_sow_ratio": "4 of 5 commercial engagements (01, 02, 04, 05)",
     "on_site_payment_data_bytes_housed": 0,
-    "verified_public_endpoints_count": 24,
+    "verified_public_endpoints_count": 25,
     "offsite_continuity_anchors_count": 6,
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },

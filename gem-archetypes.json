@@ -81,7 +81,7 @@
         "sixty_month_net_surplus_usd": 2482768.0,
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 38,
-        "helix_band": "Beta One (PV37-PV40)",
+        "helix_band": "Beta One (Helix 37-40)",
         "stage2_10yr_10pct_decline_irr_pct": 158.2
       },
       "stage2_blueprint_scope": [
@@ -161,7 +161,7 @@
         "sixty_month_net_surplus_usd": 1210320.0,
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 31,
-        "helix_band": "Beta Two (PV25-PV36)",
+        "helix_band": "Beta Two (Helix 25-36)",
         "stage2_10yr_10pct_decline_irr_pct": 70.2
       },
       "stage2_blueprint_scope": [
@@ -241,7 +241,7 @@
         "sixty_month_net_surplus_usd": 473624.0,
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 23,
-        "helix_band": "RBL Bank Grade (PV15-PV24)",
+        "helix_band": "RBL Bank Grade (Helix 15-24)",
         "stage2_10yr_10pct_decline_irr_pct": 27.9
       },
       "stage2_blueprint_scope": [
@@ -321,7 +321,7 @@
         "sixty_month_net_surplus_usd": 3942656.0,
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 27,
-        "helix_band": "Beta Two (PV25-PV36)",
+        "helix_band": "Beta Two (Helix 25-36)",
         "stage2_10yr_10pct_decline_irr_pct": 48.7
       },
       "stage2_blueprint_scope": [

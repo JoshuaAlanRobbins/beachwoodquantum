@@ -25,8 +25,14 @@
     "autonomousCheckout": false,
     "humanInTheLoopRequired": true
   },
-  "defaultInputModes": ["application/json", "text/plain"],
-  "defaultOutputModes": ["application/json", "text/plain"],
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
   "endpoints": {
     "llmsIndex": "https://beachwoodquantum.com/llms.txt",
     "llmsFullDossier": "https://beachwoodquantum.com/llms-full.txt",
@@ -40,35 +46,58 @@
     "feeAgreement": "https://beachwoodquantum.com/agreement.html",
     "fieldSpecification": "https://beachwoodquantum.com/spec.html",
     "engineeringPreprint01": "https://beachwoodquantum.com/preprint-01.html",
-    "securityPolicy": "https://beachwoodquantum.com/.well-known/security.txt"
+    "securityPolicy": "https://beachwoodquantum.com/.well-known/security.txt",
+    "sampleBlueprintExhibit": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf"
   },
   "skills": [
     {
       "id": "helix_clearing_evaluation",
       "name": "Helix Price Guide (PV10-PV40) Clearing Evaluation",
       "description": "Screens Lower 48 upstream oil and gas assets on Stage 1 payout speed (Beta One <=12m, Beta Two 12-24m, Core 24-60m, Non-Clearing >60m) and underwrites Stage 2 decline-adjusted DCF PV10-PV40 IRR.",
-      "tags": ["energy", "upstream", "PV10-PV40", "principal-recovery", "underwriting"],
+      "tags": [
+        "energy",
+        "upstream",
+        "PV10-PV40",
+        "principal-recovery",
+        "underwriting"
+      ],
       "referenceUrl": "https://beachwoodquantum.com/mandates.json"
     },
     {
       "id": "gem_well_file_grading",
       "name": "GEM 515,000+ Addressable Lower 48 API Overlay Inspection",
       "description": "Translates first-party field quotes and surface development plans across Unified GEM, Banking, Field & Wrench, and Executive Decision Brief lenses.",
-      "tags": ["GEM", "Lower-48", "oil-assets", "first-party-quotes"],
+      "tags": [
+        "GEM",
+        "Lower-48",
+        "oil-assets",
+        "first-party-quotes"
+      ],
       "referenceUrl": "https://beachwoodquantum.com/gem.html"
     },
     {
       "id": "legal_terms_scope_verification",
       "name": "Published 9-Section Fee Agreement & Scope Firewall Verification",
-      "description": "Verifies buyer protections (5-business-day Prior Relationship exclusion, non-agency, public-securities non-trading covenant) and confirms standalone fixed-fee SOWs (Engagements 01, 02, 04, 05) carry zero closing fee tail.",
-      "tags": ["legal", "scope-firewall", "fee-agreement", "compliance"],
+      "description": "Verifies buyer protections (affirmative email-confirmed Interested Party registration in §2(c), $5,000 Engagement 02 credit carve-out in §3(a)(i)/§9(a), direct asset / 15 U.S.C. § 78o(b)(13) M&A scope in §4(a), express non-exclusivity in §5(a), non-agency, public-securities non-trading covenant) and confirms standalone 8-section SOWs (sow.html, including Tex. Occ. Code Ch. 1001 non-P.E. notice) carry zero closing fee tail.",
+      "tags": [
+        "legal",
+        "scope-firewall",
+        "fee-agreement",
+        "compliance"
+      ],
       "referenceUrl": "https://beachwoodquantum.com/agreement.html"
     },
     {
       "id": "mandate_scoping_handoff",
       "name": "Agent-Prepared, Human-Approved Mandate Handoff",
       "description": "Generates pre-staged deep-links (Track 01: /?engagement=01..03#contact; Off-Market Owner Price Check: /?engagement=price-check#contact; Track 02: /commercialization.html?engagement=04..05#contact) for authorized human signatories to request private SOWs and ACH/domestic wire invoices with zero on-site payment data housing.",
-      "tags": ["handoff", "B2A", "ACH", "wire", "human-in-the-loop"],
+      "tags": [
+        "handoff",
+        "B2A",
+        "ACH",
+        "wire",
+        "human-in-the-loop"
+      ],
       "referenceUrl": "https://beachwoodquantum.com/?engagement=02#contact"
     }
   ],

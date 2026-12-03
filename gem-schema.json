@@ -130,7 +130,7 @@
         "stage1_indicative_pv_band_score": { "type": "integer", "minimum": 10, "maximum": 40, "description": "Stage 1 undiscounted payout-velocity screen score (PV10-PV40 band mapping); true discounted cash-flow IRR is certified in Stage 2 ComboCurve DCF." },
         "helix_band": {
           "type": "string",
-          "enum": ["Beta One (PV37-PV40)", "Beta Two (PV25-PV36)", "RBL Bank Grade (PV15-PV24)", "Non-Clearing Ceiling (PV10-PV14)"]
+          "enum": ["Beta One (Helix 37-40)", "Beta Two (Helix 25-36)", "RBL Bank Grade (Helix 15-24)", "Non-Clearing Ceiling (Helix 10-14)"]
         },
         "stage2_10yr_10pct_decline_irr_pct": { "type": "number", "description": "Illustrative 10-year 10%/yr effective annual decline DCF IRR check confirming bankable positive return under decline." }
       }

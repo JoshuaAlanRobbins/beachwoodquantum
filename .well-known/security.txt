@@ -9,3 +9,6 @@ Expires: 2027-11-30T23:59:59.000Z
 Preferred-Languages: en
 Canonical: https://beachwoodquantum.com/.well-known/security.txt
 Policy: https://beachwoodquantum.com/agreement.html
+# Intake Form Relay Disclosure: Optional web intake forms on index.html and commercialization.html
+# transmit non-confidential scoping summaries via api.web3forms.com solely to initiate correspondence.
+# Never submit confidential APIs, LOS, or proprietary files via web forms; send directly to desk@beachwoodquantum.com.

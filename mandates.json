@@ -104,7 +104,8 @@
       "llms_full": "https://beachwoodquantum.com/llms-full.txt",
       "agent_card": "https://beachwoodquantum.com/.well-known/agent-card.json",
       "security_txt": "https://beachwoodquantum.com/.well-known/security.txt",
-      "linkedin_newsletter": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+      "linkedin_newsletter": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416",
+      "sample_blueprint_exhibit_pdf": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf"
     },
     "corporate_build_horizon": {
       "entity_structure": "Domestic U.S. C-Corporation (The Beachwood Helix Corporation)",
@@ -142,7 +143,7 @@
     "commercial_epistemic_bleed_hits": 0,
     "zero_tail_standalone_sow_ratio": "4 of 5 commercial engagements (01, 02, 04, 05)",
     "on_site_payment_data_bytes_housed": 0,
-    "verified_public_endpoints_count": 26,
+    "verified_public_endpoints_count": 27,
     "offsite_continuity_anchors_count": 8,
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },

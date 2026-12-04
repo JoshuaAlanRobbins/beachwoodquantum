@@ -292,6 +292,11 @@
       "section_4a_transaction_scope": "Direct upstream/midstream asset transfers & qualifying change-of-control M&A broker transactions strictly under 15 U.S.C. § 78o(b)(13); expressly excludes passive capital raises, securities underwriting, private placements, or public solicitations",
       "section_5a_express_non_exclusivity": true,
       "closing_fee_rate_percent": 3.0,
+      "closing_fee_tiers_percent": [
+        { "tier": "first_10m", "up_to_usd": 10000000, "rate_percent": 3.0 },
+        { "tier": "10m_to_25m", "above_usd": 10000000, "up_to_usd": 25000000, "rate_percent": 2.0 },
+        { "tier": "above_25m", "above_usd": 25000000, "rate_percent": 1.5 }
+      ],
       "closing_fee_trigger": "Strictly contingent on Closing; payable within 5 business days after Closing via domestic wire; deferred consideration fee deferred until actual cash paid at settlement (Section 3(c))",
       "unapproved_expenses_allowed": false,
       "client_sole_discretion": true,
@@ -399,6 +404,11 @@
       "turnaround_or_schedule": "90-day initial commitment; 2-3 active slots",
       "governed_by_agreement_html": true,
       "closing_fee_percent": 3.0,
+      "closing_fee_tiers_percent": [
+        { "tier": "first_10m", "up_to_usd": 10000000, "rate_percent": 3.0 },
+        { "tier": "10m_to_25m", "above_usd": 10000000, "up_to_usd": 25000000, "rate_percent": 2.0 },
+        { "tier": "above_25m", "above_usd": 25000000, "rate_percent": 1.5 }
+      ],
       "post_term_tail_months": 12,
       "fee_credit": null,
       "deliverables": [

@@ -392,7 +392,7 @@
       }
     ],
     "ownership_and_governance_rule": "At a fixed gross well acquisition price ($/gross BOPD seller basis), NRI above 75% yields ~2.0x-2.14x linear operating leverage on 60-month net surplus because 100% WI absorbs fixed LOE; at constant $/net BOPD pricing, pure fixed-LOE operating leverage is ~1.27x. In both pricing regimes, pairing >75% NRI with Operated WI control removes non-technical outside AFE/ballot approval lag—an illustrative frictionless reinvestment model shows shortening cycles from 38.6 mo (75% NRI + 6m lag) to 27.5 mo (85% NRI + 0m lag) compounds theoretical 60-month velocity from 2.94x to 4.53x (pre-tax, pre-G&A).",
-    "uneconomic_feature_disqualifier": "Extreme non-productive operating drag—such as 20,000+ bbl/month trucked saltwater ($50,000-$70,000/mo at $2.50-$3.50/bbl)—erases 67%-94% of Monthly NOI at $80 WTI (and >100% at $70-$75 WTI) and flags the asset non-clearing."
+    "uneconomic_feature_disqualifier": "Extreme non-productive operating drag—such as 20,000+ bbl/month trucked saltwater ($50,000-$70,000/mo at $2.50-$3.50/bbl)—erases 72%-101% of Monthly NOI at $75 WTI (67%-94% at $80 WTI; 78%-109% at $70 WTI) and flags the asset non-clearing."
   },
   "commercial_handoff": {
     "standalone_sow_url": "https://beachwoodquantum.com/sow.html",

@@ -78,7 +78,7 @@
     {
       "id": "legal_terms_scope_verification",
       "name": "Published 9-Section Fee Agreement & Scope Firewall Verification",
-      "description": "Verifies buyer protections in agreement.html (opt-in email-confirmed registration §2(c), $5,000 credit carve-out §3(a)(i)/§9(a), Days 1-90 for-cause termination extinguishing tail §3(a)(iii)/§5, 100% retainer credit on >$10M Closings §3(b), net-adjusted cash Consideration excluding P&A/ARO §3(d), 15 U.S.C. § 78o(b)(13) asset/M&A scope §4(a), express non-exclusivity §5(a), TX Ch. 1101 & Ch. 1001 statutory reps §6(b), 10-day data destruction §7) and standalone 8-section sow.html (zero tail, 48-hr SLA refund cure §2, fees-paid liability cap §5, 10-day data destruction §6, RBL lender/advisor sharing §7, Tex. Occ. Code Ch. 1001 §8).",
+      "description": "Verifies buyer protections in agreement.html (opt-in email-confirmed registration §2(c), $5,000 credit carve-out §3(a)(i)/§9(a), full-Term for-cause termination with pro-rata retainer refund & tail extinguishment §3(a)(iii)/§5, tiered 3.0%/2.0%/1.5% net-adjusted cash Closing Fee with 100% retainer credit >$10M & 5-business-day wire §3(b)-(d), 15 U.S.C. § 78o(b)(13) asset/M&A scope §4(a), express non-exclusivity §5(a), TX Ch. 1101 & Ch. 1001 statutory reps §6(b), 10-day data destruction + RBL sharing & bench NDA/zero public-LLM flow-down §7) and standalone 8-section sow.html (zero tail, 48-hr SLA 12-hr cure/100% refund §2, fees-paid liability cap §5, 10-day data destruction & bench NDA/zero public-LLM flow-down §6, RBL lender/advisor sharing §7, Tex. Occ. Code Ch. 1001 §8).",
       "tags": [
         "legal",
         "scope-firewall",

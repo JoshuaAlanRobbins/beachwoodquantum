@@ -282,7 +282,7 @@
     }
   },
   "legal_scope_firewall": {
-    "summary": "Only Engagement 03 (Charter Strategic Advisory) is governed by the 9-section Transaction Fee Agreement at agreement.html (3.0% closing fee on qualifying direct asset / 15 U.S.C. § 78o(b)(13) M&A transfers + 12-month post-term tail strictly on email-confirmed Interested Parties). Engagements 01, 02, 04, and 05 are governed by the published 8-section Standalone Fixed-Scope Statement of Work at sow.html, which expressly disclaims any closing fee, post-term tail, broker exclusivity, or agency authority, codifies written 100% fee credits, and includes a Tex. Occ. Code Ch. 1001 non-P.E. notice (Section 8).",
+    "summary": "Only Engagement 03 (Charter Strategic Advisory) is governed by the 9-section Transaction Fee Agreement at agreement.html (tiered 3.0% ≤$10M / 2.0% $10M-$25M / 1.5% >$25M net-adjusted cash closing fee with 100% retainer credit >$10M on qualifying direct asset / 15 U.S.C. § 78o(b)(13) M&A transfers + 12-month post-term tail strictly on email-confirmed Interested Parties). Engagements 01, 02, 04, and 05 are governed by the published 8-section Standalone Fixed-Scope Statement of Work at sow.html, which expressly disclaims any closing fee, post-term tail, broker exclusivity, or agency authority, codifies written 100% fee credits, external-bench NDA flow-down & zero public-LLM input covenants, and a Tex. Occ. Code Ch. 1001 non-P.E. notice (Section 8).",
     "standalone_sow_url": "https://beachwoodquantum.com/sow.html",
     "agreement_url": "https://beachwoodquantum.com/agreement.html",
     "agreement_buyer_protections": {
@@ -292,7 +292,7 @@
       "section_4a_transaction_scope": "Direct upstream/midstream asset transfers & qualifying change-of-control M&A broker transactions strictly under 15 U.S.C. § 78o(b)(13); expressly excludes passive capital raises, securities underwriting, private placements, or public solicitations",
       "section_5a_express_non_exclusivity": true,
       "closing_fee_rate_percent": 3.0,
-      "closing_fee_trigger": "Strictly contingent on Closing; due upon or within 3 days after Closing; deferred consideration fee deferred until actual cash paid at settlement",
+      "closing_fee_trigger": "Strictly contingent on Closing; payable within 5 business days after Closing via domestic wire; deferred consideration fee deferred until actual cash paid at settlement (Section 3(c))",
       "unapproved_expenses_allowed": false,
       "client_sole_discretion": true,
       "provider_agency_authority": false,
@@ -301,8 +301,7 @@
       "post_term_tail_months_email_confirmed_parties_only": 12,
       "standalone_sow_tail_months": 0,
       "standalone_sow_non_engineering_notice": "Tex. Occ. Code Ch. 1001 (sow.html Section 8)",
-      "section_3aiii_and_5a_for_cause_termination_days_1_90": "Immediate termination for uncured material breach (10-day cure) during Days 1-90 expressly extinguishing the 12-month post-term tail",
-      "section_3b_retainer_credit_above_10m_closing": "100% of cumulative paid Retainer Fees credited dollar-for-dollar against the 3.0% Provider's Fee on any single Closing > $10,000,000",
+      "section_3b_retainer_credit_above_10m_closing": "100% of cumulative paid Retainer Fees credited dollar-for-dollar against the tiered Provider's Fee on any single Closing > $10,000,000",
       "section_3d_consideration_basis": "Net-adjusted cash purchase price actually paid or received at Closing (reflecting PSA effective-date adjustments, title/environmental defect reductions, and suspense adjustments; expressly excluding assumed P&A/ARO liabilities and unreleased escrows)",
       "section_6b_texas_statutory_reps": "Not a licensed Texas real-estate broker (Tex. Occ. Code Ch. 1101; real-property conveyances handled by Client's TX counsel) and not a TX-registered P.E. firm (Tex. Occ. Code Ch. 1001)",
       "section_7_data_return_destruction_business_days": 10,
@@ -313,8 +312,12 @@
         "data_return_or_destruction_business_days": 10,
         "compelled_disclosure_prior_notice": true,
         "rbl_lender_and_advisor_sharing_authorized": true,
-        "texas_non_pe_notice": "Tex. Occ. Code Ch. 1001 (sow.html Section 8)"
-      }
+        "texas_non_pe_notice": "Tex. Occ. Code Ch. 1001 (sow.html Section 8)",
+        "external_bench_nda_flowdown_and_zero_public_llm_input": "Prior written Client consent + protective NDA flow-down prohibiting public or third-party-trained LLM input (sow.html Section 6)"
+      },
+      "closing_fee_tiered_schedule": "3.0% up to $10,000,000; 2.0% above $10,000,000 up to $25,000,000; 1.5% exceeding $25,000,000 (Section 3(b))",
+      "section_3aiii_and_5_full_term_for_cause_termination": "At any time during Term (including Days 1-90 and any renewal), Client immediate termination for uncured material breach (10-day cure) triggers pro-rata daily refund of unearned initial 90-day Retainer Fee and immediately extinguishes all Section 5(b) post-term fee/tail obligations",
+      "section_7b_deliverable_ownership_rbl_sharing_and_bench_nda": "Client owns bespoke deliverables with express RBL lender/credit-syndicate/advisor sharing; external bench specialists require prior written consent + protective NDA flow-down prohibiting public or third-party-trained LLM input"
     }
   },
   "engagements": [
@@ -410,7 +413,8 @@
       ],
       "settlement": "Countersigned Fee Agreement (agreement.html) + private ACH / domestic wire or recurring invoice",
       "deep_link": "https://beachwoodquantum.com/?engagement=03#contact",
-      "intake_email": "desk@beachwoodquantum.com"
+      "intake_email": "desk@beachwoodquantum.com",
+      "closing_fee_schedule": "Tiered on net-adjusted cash Consideration: 3.0% ≤$10M; 2.0% $10M–$25M; 1.5% >$25M (100% cumulative retainer credit on single Closings >$10M; 5 business days domestic wire)"
     },
     {
       "id": "04",

@@ -12,9 +12,9 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content="#1d3c45" />
   <meta name="author" content="Joshua Alan Robbins, The Beachwood Helix Corporation" />
-  <meta name="publish_date" property="og:publish_date" content="2026-12-03T12:00:00-0600" />
+  <meta name="publish_date" property="og:publish_date" content="2026-12-11T09:00:00-0500" />
   <meta property="og:type" content="article" />
-  <meta property="article:published_time" content="2026-12-03T12:00:00-0600" />
+  <meta property="article:published_time" content="2026-12-11T09:00:00-0500" />
   <meta property="og:site_name" content="Beachwood Quantum | The Beachwood Helix Corporation" />
   <meta property="og:url" content="https://beachwoodquantum.com/preprint-01.html" />
   <meta property="og:title" content="Pre-Print 01: Wellhead Power Conditioning, Co-Product LCOE &amp; Edge Dispatch" />
@@ -620,13 +620,23 @@
 
           <div class="eq-block">
             <div class="eq-header">
-              <span>IEEE 1547-2018 / UL 1741 SB Point of Common Coupling (PCC) Boundaries</span>
+              <span>Voluntary Consensus Reference Envelope: IEEE 1547-2018 / UL 1741 SB (Grid-Tied PCC Only)</span>
               <span class="mono">EQ. 1.2</span>
             </div>
             <div class="eq-math">
               $$\sqrt{P_{\text{PCC}}^2 + Q_{\text{PCC}}^2} \le S_{\text{rated}}, \qquad Q_{\text{PCC}} = Q_{\text{VV}}(V_{\text{PCC}}), \qquad P_{\text{PCC}} \le P_{\text{VW}}(V_{\text{PCC}})$$
-              $$t_{\text{island,clear}} \le 2.0\text{ s} \qquad \text{(IEEE Std 1547-2018, Clause 8.1.1)}$$
+              $$t_{\text{island,clear}} \le 2.0\text{ s} \qquad \text{(IEEE Std 1547-2018, Clause 8.1.1 &mdash; Voluntary Design Reference)}$$
             </div>
+          </div>
+
+          <div class="closure-note" role="note" aria-label="IEEE 1547-2018 Voluntary Consensus Scope Boundary">
+            <strong>Regulatory &amp; Interconnection Scope Boundary (Site-Specific Field Validation Pending):</strong>
+            IEEE Std 1547-2018 is cited strictly as a <strong>voluntary consensus engineering design-envelope
+            reference</strong>&mdash;it becomes legally binding only where adopted by the interconnecting
+            electric utility&rsquo;s tariff or state public utility commission. Purely <strong>islanded
+            behind-the-meter microgrids</strong> operating without a utility Point of Common Coupling (PCC)
+            fall outside IEEE 1547-2018 scope and are governed by site-specific electrical codes and
+            equipment protection settings.
           </div>
 
           <div class="eq-block">
@@ -869,10 +879,12 @@
           <h2>Standards &amp; Engineering Literature</h2>
           <ol class="ref-list">
             <li>
-              <strong>IEEE Std 1547-2018:</strong> <em>IEEE Standard for Interconnection and
-              Interoperability of Distributed Energy Resources with Associated Electric Power Systems
-              Interfaces</em> (Volt-Var / Volt-Watt Category B grid support, abnormal voltage and
-              frequency ride-through Tables 11&ndash;13, outer frequency clearing \(0.16\text{ s}\)
+              <strong>IEEE Std 1547-2018 (Voluntary Consensus Reference):</strong> <em>IEEE Standard
+              for Interconnection and Interoperability of Distributed Energy Resources with Associated
+              Electric Power Systems Interfaces</em> (used here as a design-envelope benchmark for
+              grid-tied PCC deployments; binding only via utility tariff adoption, with purely islanded
+              microgrids outside standard scope; Volt-Var / Volt-Watt Category B grid support, abnormal
+              voltage/frequency ride-through Tables 11&ndash;13, outer frequency clearing \(0.16\text{ s}\)
               at \(62.0 / 56.5\text{ Hz}\), unintentional islanding clearing \(\le 2.0\text{ s}\)
               per Clause 8.1.1).
             </li>

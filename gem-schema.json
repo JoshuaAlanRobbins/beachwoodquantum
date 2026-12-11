@@ -22,11 +22,13 @@
   "properties": {
     "schema_version": {
       "type": "string",
-      "const": "1.1.0"
+      "const": "1.6.0"
     },
     "epistemic_tier": {
       "type": "string",
-      "enum": ["commercial_bankable"],
+      "enum": [
+        "commercial_bankable"
+      ],
       "description": "Strict epistemic boundary: all GEM well files used in client underwriting rest exclusively on physical rock economics, regulatory filings, and first-party vendor BOM quotes—never on unvalidated Horizon R&D (spec.html)."
     },
     "asset_id": {
@@ -38,7 +40,10 @@
       "description": "Human-readable name of the operational development plan or well package."
     },
     "helix_deal_id": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "description": "Internal clearing desk reference number for The Beachwood Helix Corporation."
     },
     "basin_or_region": {
@@ -47,15 +52,31 @@
     },
     "well_profile": {
       "type": "string",
-      "enum": ["vertical_conventional", "shallow_shelf", "legacy_stripper", "horizontal_anchor", "multi_well_package"]
+      "enum": [
+        "vertical_conventional",
+        "shallow_shelf",
+        "legacy_stripper",
+        "horizontal_anchor",
+        "multi_well_package"
+      ]
     },
     "production_type": {
       "type": "string",
-      "enum": ["oil_weighted", "oil_and_associated_gas", "gas_weighted"]
+      "enum": [
+        "oil_weighted",
+        "oil_and_associated_gas",
+        "gas_weighted"
+      ]
     },
     "opportunity_status": {
       "type": "string",
-      "enum": ["market_priced", "price_locked_3d", "field_validation_90d", "cleared", "non_clearing_negative_value"]
+      "enum": [
+        "market_priced",
+        "price_locked_3d",
+        "field_validation_90d",
+        "cleared",
+        "non_clearing_negative_value"
+      ]
     },
     "stage1_inputs": {
       "type": "object",
@@ -70,16 +91,53 @@
         "monthly_loe_swd_taxes_usd"
       ],
       "properties": {
-        "gross_bopd": { "type": "number", "minimum": 0, "description": "Gross 8/8ths daily oil production prior to NRI decimal adjustment." },
-        "net_bopd": { "type": "number", "minimum": 0, "description": "NRI-adjusted net daily oil production." },
-        "net_mcfd": { "type": "number", "minimum": 0, "description": "NRI-adjusted net daily gas production." },
-        "nri_decimal": { "type": "number", "minimum": 0, "maximum": 1, "description": "Net Revenue Interest decimal (used in Stage 2 WI/NRI split)." },
-        "wi_decimal": { "type": "number", "minimum": 0, "maximum": 1, "description": "Working Interest decimal governing cost share and JOA operating authority." },
-        "realized_wti_usd_bbl": { "type": "number", "minimum": 0 },
-        "realized_gas_usd_mcf": { "type": "number", "minimum": 0 },
-        "acquisition_basis_usd": { "type": "number", "minimum": 0 },
-        "first_party_workover_bom_usd": { "type": "number", "minimum": 0 },
-        "monthly_loe_swd_taxes_usd": { "type": "number", "minimum": 0 }
+        "gross_bopd": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Gross 8/8ths daily oil production prior to NRI decimal adjustment."
+        },
+        "net_bopd": {
+          "type": "number",
+          "minimum": 0,
+          "description": "NRI-adjusted net daily oil production."
+        },
+        "net_mcfd": {
+          "type": "number",
+          "minimum": 0,
+          "description": "NRI-adjusted net daily gas production."
+        },
+        "nri_decimal": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Net Revenue Interest decimal (used in Stage 2 WI/NRI split)."
+        },
+        "wi_decimal": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Working Interest decimal governing cost share and JOA operating authority."
+        },
+        "realized_wti_usd_bbl": {
+          "type": "number",
+          "minimum": 0
+        },
+        "realized_gas_usd_mcf": {
+          "type": "number",
+          "minimum": 0
+        },
+        "acquisition_basis_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "first_party_workover_bom_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "monthly_loe_swd_taxes_usd": {
+          "type": "number",
+          "minimum": 0
+        }
       }
     },
     "ownership_and_governance": {
@@ -87,9 +145,15 @@
       "additionalProperties": false,
       "description": "Separates NRI revenue leverage (>75% NRI baseline) from Operated WI field execution authority (eliminating non-technical outside AFE/ballot approval lag) and screens hard uneconomic features such as high-volume trucked water.",
       "properties": {
-        "operated_control": { "type": "boolean" },
-        "nri_above_75_leverage_rule": { "type": "string" },
-        "uneconomic_feature_screen": { "type": "string" }
+        "operated_control": {
+          "type": "boolean"
+        },
+        "nri_above_75_leverage_rule": {
+          "type": "string"
+        },
+        "uneconomic_feature_screen": {
+          "type": "string"
+        }
       }
     },
     "first_party_bom": {
@@ -98,18 +162,28 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["category", "specification", "quote_source"],
+        "required": [
+          "category",
+          "specification",
+          "quote_source"
+        ],
         "properties": {
-          "category": { "type": "string" },
-          "specification": { "type": "string" },
-          "quote_source": { "type": "string" }
+          "category": {
+            "type": "string"
+          },
+          "specification": {
+            "type": "string"
+          },
+          "quote_source": {
+            "type": "string"
+          }
         }
       }
     },
     "stage1_outputs": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Stage 1 flat-rate indicative payout screen (30.4 days/mo, zero decline). Stage 2 (Engagement 02, 48-hr Blueprint) executes full ComboCurve decline-curve DCF, WI/NRI split, gas/NGL shrink, and P&A/ARO to certify true SPE-PRMS PVxx IRR.",
+      "description": "Stage 1 flat-rate indicative payout screen (30.4 days/mo, zero decline) mapped onto internal commercial payout-velocity bands HX-12 (<=12m), HX-24 (12-24m), HX-60 (24-60m Core / RBL-Paced Window), and HX-NC (>60m or negative NOI). Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories—not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications. Stage 2 (Engagement 02, 48-hr Blueprint) executes full ComboCurve decline-curve DCF, WI/NRI split, gas/NGL shrink, and P&A/ARO.",
       "required": [
         "total_capital_basis_usd",
         "monthly_net_revenue_pre_loe_usd",
@@ -121,59 +195,165 @@
         "helix_band"
       ],
       "properties": {
-        "total_capital_basis_usd": { "type": "number" },
-        "monthly_net_revenue_pre_loe_usd": { "type": "number", "description": "NRI-netted monthly wellhead revenue prior to LOE, SWD, and taxes." },
-        "monthly_noi_usd": { "type": "number" },
-        "payback_months": { "type": ["number", "null"] },
-        "sixty_month_net_surplus_usd": { "type": "number" },
-        "clears_60m_ceiling": { "type": "boolean" },
-        "stage1_indicative_pv_band_score": { "type": "integer", "minimum": 10, "maximum": 40, "description": "Stage 1 undiscounted payout-velocity screen score (PV10-PV40 band mapping); true discounted cash-flow IRR is certified in Stage 2 ComboCurve DCF." },
+        "total_capital_basis_usd": {
+          "type": "number"
+        },
+        "monthly_net_revenue_pre_loe_usd": {
+          "type": "number",
+          "description": "NRI-netted monthly wellhead revenue prior to LOE, SWD, and taxes."
+        },
+        "monthly_noi_usd": {
+          "type": "number"
+        },
+        "payback_months": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "sixty_month_net_surplus_usd": {
+          "type": "number"
+        },
+        "clears_60m_ceiling": {
+          "type": "boolean"
+        },
+        "stage1_indicative_pv_band_score": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 40,
+          "description": "Stage 1 undiscounted payout-velocity screen score (PV10-PV40 band mapping); true discounted cash-flow IRR is certified in Stage 2 ComboCurve DCF."
+        },
         "helix_band": {
           "type": "string",
-          "enum": ["Beta One (Helix 37-40)", "Beta Two (Helix 25-36)", "RBL Bank Grade (Helix 15-24)", "Non-Clearing Ceiling (Helix 10-14)"]
+          "enum": [
+            "HX-12 (Helix 37-40)",
+            "HX-24 (Helix 25-36)",
+            "HX-60 (Helix 15-24)",
+            "HX-NC (Helix 10-14)"
+          ],
+          "description": "Primary internal commercial payout-velocity screening category (HX-12 <=12m; HX-24 12-24m; HX-60 24-60m; HX-NC >60m or negative NOI)."
         },
-        "stage2_10yr_10pct_decline_irr_pct": { "type": "number", "description": "Illustrative 10-year 10%/yr effective annual decline DCF IRR check confirming bankable positive return under decline." }
+        "stage2_10yr_10pct_decline_irr_pct": {
+          "type": "number",
+          "description": "Illustrative 10-year 10%/yr effective annual decline DCF IRR check confirming bankable positive return under decline."
+        },
+        "legacy_label": {
+          "type": "string",
+          "enum": [
+            "Beta One (Helix 37-40)",
+            "Beta Two (Helix 25-36)",
+            "RBL Bank Grade (Helix 15-24)",
+            "Non-Clearing Ceiling (Helix 10-14)"
+          ],
+          "description": "Deprecated v1.1-v1.5 legacy alias preserved strictly for backward-compatible agent parsing."
+        }
       }
     },
     "unmanaged_stress_case": {
       "type": "object",
       "additionalProperties": false,
       "description": "Negative-NOI / non-clearing stress scenario illustrating deferred maintenance or shut-in gas sales.",
-      "required": ["net_bopd", "net_mcfd", "monthly_loe_swd_taxes_usd", "monthly_noi_usd", "sixty_month_net_surplus_usd", "opportunity_status"],
+      "required": [
+        "net_bopd",
+        "net_mcfd",
+        "monthly_loe_swd_taxes_usd",
+        "monthly_noi_usd",
+        "sixty_month_net_surplus_usd",
+        "opportunity_status"
+      ],
       "properties": {
-        "net_bopd": { "type": "number", "minimum": 0 },
-        "net_mcfd": { "type": "number", "minimum": 0 },
-        "monthly_loe_swd_taxes_usd": { "type": "number", "minimum": 0 },
-        "monthly_noi_usd": { "type": "number" },
-        "sixty_month_net_surplus_usd": { "type": "number" },
-        "opportunity_status": { "type": "string", "enum": ["non_clearing_negative_value"] },
-        "note": { "type": "string" }
+        "net_bopd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "net_mcfd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "monthly_loe_swd_taxes_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "monthly_noi_usd": {
+          "type": "number"
+        },
+        "sixty_month_net_surplus_usd": {
+          "type": "number"
+        },
+        "opportunity_status": {
+          "type": "string",
+          "enum": [
+            "non_clearing_negative_value"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
       }
     },
     "stage2_blueprint_scope": {
       "type": "array",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "description": "Full decline-curve/ADD, WI/NRI, gas/NGL gathering, SWD, and P&A/ARO adjustments executed in Engagement 02 ($5,000 / 48-hr Single-Asset Blueprint)."
     },
     "clearing_gates": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["gate_01_3d_price_lock", "gate_02_90d_field_nri_psa", "gate_03_clearing_close"],
+      "required": [
+        "gate_01_3d_price_lock",
+        "gate_02_90d_field_nri_psa",
+        "gate_03_clearing_close"
+      ],
       "properties": {
-        "gate_01_3d_price_lock": { "type": "string", "enum": ["VERIFIED", "PENDING", "BLOCKED"] },
-        "gate_02_90d_field_nri_psa": { "type": "string", "enum": ["VERIFIED", "PENDING", "BLOCKED"] },
-        "gate_03_clearing_close": { "type": "string", "enum": ["VERIFIED", "PENDING", "BLOCKED"] }
+        "gate_01_3d_price_lock": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "PENDING",
+            "BLOCKED"
+          ]
+        },
+        "gate_02_90d_field_nri_psa": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "PENDING",
+            "BLOCKED"
+          ]
+        },
+        "gate_03_clearing_close": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "PENDING",
+            "BLOCKED"
+          ]
+        }
       }
     },
     "validation_lineage": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["regulatory_source_partner", "engineering_validation_partner", "commodity_basis"],
+      "required": [
+        "regulatory_source_partner",
+        "engineering_validation_partner",
+        "commodity_basis"
+      ],
       "properties": {
-        "regulatory_source_partner": { "type": "string" },
-        "engineering_validation_partner": { "type": "string" },
-        "commodity_basis": { "type": "string" },
-        "warehousing_model": { "type": "string" }
+        "regulatory_source_partner": {
+          "type": "string"
+        },
+        "engineering_validation_partner": {
+          "type": "string"
+        },
+        "commodity_basis": {
+          "type": "string"
+        },
+        "warehousing_model": {
+          "type": "string"
+        }
       }
     }
   }

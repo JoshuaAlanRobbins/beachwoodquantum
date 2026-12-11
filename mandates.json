@@ -1,7 +1,7 @@
 {
   "canonical_url": "https://beachwoodquantum.com/mandates.json",
-  "schema_version": "1.5.0",
-  "last_verified": "2026-12-03",
+  "schema_version": "1.6.0",
+  "last_verified": "2026-12-11",
   "entity": {
     "legal_name": "The Beachwood Helix Corporation",
     "brand_name": "Beachwood Quantum",
@@ -199,40 +199,61 @@
     },
     "bands": [
       {
-        "id": "beta_one",
-        "label": "Beta One — Immediate Cash-Flow",
-        "pv_range": "Stage 1 Helix 37-40 (Stage 2 DCF IRR typically >100%)",
+        "id": "hx_12",
+        "code": "HX-12",
+        "label": "HX-12 — Immediate Cash-Flow (<=12 Mo)",
+        "legacy_aliases": [
+          "Beta One",
+          "Beta One (Helix 37-40)"
+        ],
+        "pv_range": "Stage 1 HX-12 / Helix 37-40 (Stage 2 DCF IRR typically >100%)",
         "principal_recovery_months": "<= 12",
         "clears": true,
         "audited_benchmark": "$536,450.00 acquisition / $657,826.40 post-workover standard"
       },
       {
-        "id": "beta_two",
-        "label": "Beta Two — Strategic Scale",
-        "pv_range": "Stage 1 Helix 25-36 (Stage 2 DCF IRR ~45%-75%)",
+        "id": "hx_24",
+        "code": "HX-24",
+        "label": "HX-24 — Strategic Scale (12-24 Mo)",
+        "legacy_aliases": [
+          "Beta Two",
+          "Beta Two (Helix 25-36)"
+        ],
+        "pv_range": "Stage 1 HX-24 / Helix 25-36 (Stage 2 DCF IRR ~45%-75%)",
         "principal_recovery_months": "12-24",
         "clears": true,
         "audited_benchmark": "$2.2M Delaware Basin anchor achieving ~22-month recovery on a $1B+ client platform exit trajectory"
       },
       {
-        "id": "rbl_bank_grade",
-        "label": "RBL — Conventional Banking Grade",
-        "pv_range": "Stage 1 Helix 15-24 / Stage 2 DCF PV15-PV39+",
+        "id": "hx_60",
+        "code": "HX-60",
+        "label": "HX-60 — Core / RBL-Paced Window (24-60 Mo)",
+        "legacy_aliases": [
+          "RBL Bank Grade",
+          "RBL Bank Grade (Helix 15-24)",
+          "RBL — Conventional Banking Grade"
+        ],
+        "pv_range": "Stage 1 HX-60 / Helix 15-24 / Stage 2 DCF PV15-PV39+",
         "principal_recovery_months": "24-60",
         "clears": true,
         "audited_benchmark": "Mature PDP assets inside 60-month principal ceiling (e.g., 50 Gross BOPD benchmark clearing true DCF PV24.9-PV39.2 at 29.8-40.1 mo payout, 10%/yr decline, $65 bank deck through $80 WTI)"
       },
       {
-        "id": "non_clearing_ceiling",
-        "label": "Non-Clearing Ceiling — Pre-RAF Engineering",
-        "pv_range": "PV10-PV14",
-        "principal_recovery_months": "> 60",
+        "id": "hx_nc",
+        "code": "HX-NC",
+        "label": "HX-NC — Non-Clearing (>60 Mo or Negative NOI)",
+        "legacy_aliases": [
+          "Non-Clearing Ceiling",
+          "Non-Clearing Ceiling (Helix 10-14)"
+        ],
+        "pv_range": "Stage 1 HX-NC / Helix 10-14 (PV10-PV14 Ceiling)",
+        "principal_recovery_months": "> 60 or Negative NOI",
         "clears": false,
         "audited_benchmark": "Theoretical engineering value prior to RAFs, saltwater disposal drag, downtime, and buyer cost of capital"
       }
     ],
     "clearing_formula": {
-      "methodology_note": "Two-stage underwriting with explicit nomenclature parity: (1) Stage 1 Initial Clearing Screen ranks undiscounted flat-rate payout velocity (Helix 10-40 screen score, 30.4 days/mo, oil + associated gas) to filter out >60-month non-clearing packages; (2) Stage 2 Full 48-Hour Single-Asset Blueprint & Charter models compute true decline-adjusted DCF PVxx IRR (where PV40 = 40% annual DCF IRR ≈ 30 mo payout at 10%/yr decline) under conservative $65-$70/bbl bank decks, WI-vs-NRI splits, gas/NGL/Waha basis & gathering deducts, SWD contracts, first-party BOM quotes, and P&A/ARO.",
+      "methodology_note": "Two-stage underwriting with explicit nomenclature parity: (1) Stage 1 Initial Clearing Screen ranks undiscounted flat-rate payout velocity onto internal commercial bands HX-12 (<=12m), HX-24 (12-24m), HX-60 (24-60m Core / RBL-Paced Window), and HX-NC (>60m or negative NOI) (30.4 days/mo, oil + associated gas) to filter out >60-month non-clearing packages; (2) Stage 2 Full 48-Hour Single-Asset Blueprint & Charter models compute true decline-adjusted DCF PVxx IRR (where PV40 = 40% annual DCF IRR ≈ 30 mo payout at 10%/yr decline) under conservative $65-$70/bbl bank decks, WI-vs-NRI splits, gas/NGL/Waha basis & gathering deducts, SWD contracts, first-party BOM quotes, and P&A/ARO. Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories—not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications.",
       "initial_screen_monthly_noi": "(Net_BOPD * 30.4 * Realized_WTI_Price) + (Net_MCFD * 30.4 * Realized_Gas_Price) - Monthly_LOE - SWD_Cost - Severance_And_Ad_Valorem",
       "initial_screen_payback_months": "(Acquisition_Basis + Verified_First_Party_Workover_BOM) / Trailing_Or_Post_Workover_Monthly_NOI",
       "full_blueprint_adjustments": [
@@ -242,10 +263,10 @@
         "Saltwater disposal (SWD) volume/rate sensitivity and mechanical downtime",
         "Plugging & Abandonment (P&A) / Asset Retirement Obligation (ARO) reserves"
       ],
-      "beta_one_threshold": "Full Principal Recovery <= 12.0 months (Stage 1 Helix 37-40; Stage 2 DCF IRR typically >100%)",
-      "beta_two_threshold": "Full Principal Recovery 12.1 to 24.0 months (Stage 1 Helix 25-36; Stage 2 DCF IRR ~45%-75%)",
-      "rbl_threshold": "Full Principal Recovery 24.1 to 60.0 months (Stage 1 Helix 15-24; Stage 2 DCF PV15-PV39+)",
-      "non_clearing_rule": "Full Principal Recovery > 60.0 months (PV10-PV14 ceiling) does not clear"
+      "hx_12_threshold": "Full Principal Recovery <= 12.0 months (Stage 1 HX-12 / Helix 37-40; legacy alias: Beta One; Stage 2 DCF IRR typically >100%)",
+      "hx_24_threshold": "Full Principal Recovery 12.1 to 24.0 months (Stage 1 HX-24 / Helix 25-36; legacy alias: Beta Two; Stage 2 DCF IRR ~45%-75%)",
+      "hx_60_threshold": "Full Principal Recovery 24.1 to 60.0 months (Stage 1 HX-60 / Helix 15-24; legacy alias: RBL Bank Grade; Stage 2 DCF PV15-PV39+)",
+      "hx_nc_rule": "Full Principal Recovery > 60.0 months or Negative Monthly NOI (Stage 1 HX-NC / Helix 10-14; legacy alias: Non-Clearing Ceiling) does not clear"
     },
     "audited_execution_proof": {
       "digital_close_days": 64,
@@ -279,7 +300,8 @@
         }
       ],
       "privacy_and_verification_policy": "Counterparty identities, specific lease APIs, and private PSA transfer values (recorded in seller tax documentation) are strictly withheld from the public web to protect client confidentiality. Anonymized underwriting workbooks and RRC production verification methodology are reviewed directly inside Engagement 01 (Principal Deal-Math Briefing) and Engagement 02 (Single-Asset Strategic Blueprint)."
-    }
+    },
+    "regulatory_guardrail_layer3": "Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories—not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications."
   },
   "legal_scope_firewall": {
     "summary": "Only Engagement 03 (Charter Strategic Advisory) is governed by the 9-section Transaction Fee Agreement at agreement.html (tiered 3.0% ≤$10M / 2.0% $10M-$25M / 1.5% >$25M net-adjusted cash closing fee with 100% retainer credit >$10M on qualifying direct asset / 15 U.S.C. § 78o(b)(13) M&A transfers + 12-month post-term tail strictly on email-confirmed Interested Parties). Engagements 01, 02, 04, and 05 are governed by the published 8-section Standalone Fixed-Scope Statement of Work at sow.html, which expressly disclaims any closing fee, post-term tail, broker exclusivity, or agency authority, codifies written 100% fee credits, external-bench NDA flow-down & zero public-LLM input covenants, and a Tex. Occ. Code Ch. 1001 non-P.E. notice (Section 8).",
@@ -293,9 +315,22 @@
       "section_5a_express_non_exclusivity": true,
       "closing_fee_rate_percent": 3.0,
       "closing_fee_tiers_percent": [
-        { "tier": "first_10m", "up_to_usd": 10000000, "rate_percent": 3.0 },
-        { "tier": "10m_to_25m", "above_usd": 10000000, "up_to_usd": 25000000, "rate_percent": 2.0 },
-        { "tier": "above_25m", "above_usd": 25000000, "rate_percent": 1.5 }
+        {
+          "tier": "first_10m",
+          "up_to_usd": 10000000,
+          "rate_percent": 3.0
+        },
+        {
+          "tier": "10m_to_25m",
+          "above_usd": 10000000,
+          "up_to_usd": 25000000,
+          "rate_percent": 2.0
+        },
+        {
+          "tier": "above_25m",
+          "above_usd": 25000000,
+          "rate_percent": 1.5
+        }
       ],
       "closing_fee_trigger": "Strictly contingent on Closing; payable within 5 business days after Closing via domestic wire; deferred consideration fee deferred until actual cash paid at settlement (Section 3(c))",
       "unapproved_expenses_allowed": false,
@@ -335,14 +370,14 @@
       "turnaround_or_schedule": "Monthly closed live working session (10-12 seats max; 1:00-2:30 PM ET)",
       "scheduled_sessions": [
         {
-          "date": "2026-12-10",
-          "window": "1:00-2:30 PM ET",
-          "cutoff_iso": "2026-12-10T14:30:00-05:00"
-        },
-        {
           "date": "2027-01-07",
           "window": "1:00-2:30 PM ET",
           "cutoff_iso": "2027-01-07T14:30:00-05:00"
+        },
+        {
+          "date": "2027-02-11",
+          "window": "1:00-2:30 PM ET",
+          "cutoff_iso": "2027-02-11T14:30:00-05:00"
         }
       ],
       "rolling_cadence": "Monthly live sessions (1:00-2:30 PM ET); next available date confirmed automatically upon inquiry",
@@ -352,7 +387,7 @@
       "fee_credit": null,
       "deliverables": [
         "Closed live principal working session",
-        "Written PV10-PV40 benchmark deal dossier (Beta One, Beta Two, 64-day digital close)"
+        "Written PV10-PV40 benchmark deal dossier (HX-12, HX-24, HX-60, 64-day digital close)"
       ],
       "target_signatories": [
         "E&P CEOs",
@@ -405,9 +440,22 @@
       "governed_by_agreement_html": true,
       "closing_fee_percent": 3.0,
       "closing_fee_tiers_percent": [
-        { "tier": "first_10m", "up_to_usd": 10000000, "rate_percent": 3.0 },
-        { "tier": "10m_to_25m", "above_usd": 10000000, "up_to_usd": 25000000, "rate_percent": 2.0 },
-        { "tier": "above_25m", "above_usd": 25000000, "rate_percent": 1.5 }
+        {
+          "tier": "first_10m",
+          "up_to_usd": 10000000,
+          "rate_percent": 3.0
+        },
+        {
+          "tier": "10m_to_25m",
+          "above_usd": 10000000,
+          "up_to_usd": 25000000,
+          "rate_percent": 2.0
+        },
+        {
+          "tier": "above_25m",
+          "above_usd": 25000000,
+          "rate_percent": 1.5
+        }
       ],
       "post_term_tail_months": 12,
       "fee_credit": null,

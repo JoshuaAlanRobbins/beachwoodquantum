@@ -326,17 +326,17 @@ jobs:
               if "under the beachwood helix corporation umbrella" in open(p_gov, encoding="utf-8").read().lower():
                   errors.append(f"Non-profit governance wording drift in {p_gov}: independent non-profit must not sit under C-Corp umbrella")
           required_page_assets = [
-              ("index.html", "assets/helix-clearing-og-v3.png"),
+              ("index.html", "assets/helix-clearing-og-v4.png"),
               ("index.html", "assets/bilateral-clearing-workflow.svg"),
-              ("about.html", "assets/helix-clearing-og-v3.png"),
-              ("sow.html", "assets/helix-clearing-og-v3.png"),
-              ("agreement.html", "assets/helix-clearing-og-v3.png"),
+              ("about.html", "assets/helix-clearing-og-v4.png"),
+              ("sow.html", "assets/helix-clearing-og-v4.png"),
+              ("agreement.html", "assets/helix-clearing-og-v4.png"),
               ("commercialization.html", "assets/beachwood-helix-og.jpg"),
               ("preprint-01.html", "assets/beachwood-helix-og.jpg"),
               ("about.html", "assets/us-onshore-footprint-map.svg"),
               ("about.html", "assets/corporate-horizon-plate.svg"),
               ("about.html", "assets/engineering-architecture-plate.svg"),
-              ("gem.html", "assets/gem-clearing-og-v2.png"),
+              ("gem.html", "assets/gem-clearing-og-v3.png"),
               ("gem.html", "assets/heater-treater-pid-plate.svg"),
               ("gem.html", "assets/sample-blueprint-exhibit.pdf"),
               ("sow.html", "assets/sample-blueprint-exhibit.pdf"),
@@ -407,5 +407,5 @@ jobs:
                   print(" -", e)
               raise SystemExit(1)
 
-          print("B2A INTEGRITY & PARITY CHECK PASSED (Exemplary standard verified)")
+          print("B2A INTEGRITY & PARITY CHECK: PASS")
           EOF

@@ -1,8 +1,8 @@
 {
   "canonical_url": "https://beachwoodquantum.com/gem-archetypes.json",
   "well_file_schema": "https://beachwoodquantum.com/gem-schema.json",
-  "schema_version": "1.1.0",
-  "last_verified": "2026-12-03",
+  "schema_version": "1.6.0",
+  "last_verified": "2026-12-11",
   "architecture_note": "Four anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client engagements evaluate target packages across 515,000+ addressable Lower 48 APIs via live regulatory feeds (WellDatabase partnership since 2018), ComboCurve reserve-engineering workflows, U.S. EIA monthly commodity strips, and verified first-party field BOM quotes—never duplicated stale production warehouses and never a 515k-row public bulk download.",
   "origin_and_four_silo_unification": {
     "catalyst": "Originated in Oklahoma City across private-equity-backed STACK asset cycles where Geology and Engineering did not speak the same language, and Land and Legal sat outside the technical conversation entirely. As PE teams repeatedly built and flipped assets, newly capitalized industry insiders needed to understand the full upstream machine at once.",
@@ -15,7 +15,7 @@
     }
   },
   "stage1_formula": {
-    "scope_disclaimer": "Stage 1 computes an undiscounted flat-rate payout-speed screen (30.4 days/mo, zero decline; Helix 10-40 screen score, distinct from Stage 2 DCF IRR). Full Stage 2 underwriting (Engagement 02, $5,000 / 48-hr Blueprint) runs ComboCurve decline-curve DCF (Di, b, Dmin) under conservative $65-$70/bbl RBL bank decks, certifying true DCF PVxx IRR (where PV39.2 = 39.2% annual IRR at 29.8 mo payout on the 50 BOPD benchmark, while <=12 mo Beta One workovers exceed 100%+ IRR), plus WI/NRI splits, Waha/basin gas basis & NGL shrink deducts, SWD contracts, and P&A/ARO schedules.",
+    "scope_disclaimer": "Stage 1 computes an undiscounted flat-rate payout-speed screen (30.4 days/mo, zero decline; HX-12 <=12m / HX-24 12-24m / HX-60 24-60m Core / RBL-Paced Window / HX-NC >60m or negative NOI, distinct from Stage 2 DCF IRR). Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories—not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications. Full Stage 2 underwriting (Engagement 02, $5,000 / 48-hr Blueprint) runs ComboCurve decline-curve DCF (Di, b, Dmin) under conservative $65-$70/bbl RBL bank decks, certifying true DCF PVxx IRR (where PV39.2 = 39.2% annual IRR at 29.8 mo payout on the 50 BOPD benchmark, while <=12 mo HX-12 workovers exceed 100%+ IRR), plus WI/NRI splits, Waha/basin gas basis & NGL shrink deducts, SWD contracts, and P&A/ARO schedules.",
     "dcf_timing_convention": "Start-of-month effective annual decline q_m = (1 - 0.10)^((m - 1) / 12) with end-of-month effective annual discounting (1 + r)^(-m / 12), constant monthly LOE, 120-month horizon (uniform across all 4 archetypes and the 50 Gross BOPD closed benchmark).",
     "monthly_net_revenue_pre_loe_usd": "(net_bopd * 30.4 * realized_wti_usd_bbl) + (net_mcfd * 30.4 * realized_gas_usd_mcf)",
     "monthly_noi_usd": "monthly_net_revenue_pre_loe_usd - monthly_loe_swd_taxes_usd",
@@ -31,7 +31,7 @@
   },
   "archetypes": [
     {
-      "schema_version": "1.1.0",
+      "schema_version": "1.6.0",
       "epistemic_tier": "commercial_bankable",
       "asset_id": "heater",
       "name": "Surface Heater-Treater Development Plan",
@@ -81,8 +81,9 @@
         "sixty_month_net_surplus_usd": 2482768.0,
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 38,
-        "helix_band": "Beta One (Helix 37-40)",
-        "stage2_10yr_10pct_decline_irr_pct": 158.2
+        "helix_band": "HX-12 (Helix 37-40)",
+        "stage2_10yr_10pct_decline_irr_pct": 158.2,
+        "legacy_label": "Beta One (Helix 37-40)"
       },
       "stage2_blueprint_scope": [
         "ComboCurve decline-curve DCF (Di, b, Dmin) & economic limit audit",
@@ -111,7 +112,7 @@
       }
     },
     {
-      "schema_version": "1.1.0",
+      "schema_version": "1.6.0",
       "epistemic_tier": "commercial_bankable",
       "asset_id": "permian",
       "name": "Shallow Shelf Rod & Tubing Reconnect",
@@ -161,8 +162,9 @@
         "sixty_month_net_surplus_usd": 1210320.0,
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 31,
-        "helix_band": "Beta Two (Helix 25-36)",
-        "stage2_10yr_10pct_decline_irr_pct": 70.2
+        "helix_band": "HX-24 (Helix 25-36)",
+        "stage2_10yr_10pct_decline_irr_pct": 70.2,
+        "legacy_label": "Beta Two (Helix 25-36)"
       },
       "stage2_blueprint_scope": [
         "ComboCurve decline-curve DCF & post-workover flush-production normalization",
@@ -191,7 +193,7 @@
       }
     },
     {
-      "schema_version": "1.1.0",
+      "schema_version": "1.6.0",
       "epistemic_tier": "commercial_bankable",
       "asset_id": "appalachia",
       "name": "Legacy Stripper Turn-On Revival",
@@ -241,8 +243,9 @@
         "sixty_month_net_surplus_usd": 473624.0,
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 23,
-        "helix_band": "RBL Bank Grade (Helix 15-24)",
-        "stage2_10yr_10pct_decline_irr_pct": 27.9
+        "helix_band": "HX-60 (Helix 15-24)",
+        "stage2_10yr_10pct_decline_irr_pct": 27.9,
+        "legacy_label": "RBL Bank Grade (Helix 15-24)"
       },
       "stage2_blueprint_scope": [
         "ComboCurve terminal decline & economic-limit audit across full stripper cluster",
@@ -271,7 +274,7 @@
       }
     },
     {
-      "schema_version": "1.1.0",
+      "schema_version": "1.6.0",
       "epistemic_tier": "commercial_bankable",
       "asset_id": "gulf",
       "name": "Immediate-Pay Portfolio Anchor",
@@ -321,8 +324,9 @@
         "sixty_month_net_surplus_usd": 3942656.0,
         "clears_60m_ceiling": true,
         "stage1_indicative_pv_band_score": 27,
-        "helix_band": "Beta Two (Helix 25-36)",
-        "stage2_10yr_10pct_decline_irr_pct": 48.7
+        "helix_band": "HX-24 (Helix 25-36)",
+        "stage2_10yr_10pct_decline_irr_pct": 48.7,
+        "legacy_label": "Beta Two (Helix 25-36)"
       },
       "stage2_blueprint_scope": [
         "ComboCurve hyperbolic/exponential decline DCF under conservative $65-$70 RBL bank strip",

@@ -12,13 +12,13 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content="#1d3c45" />
   <meta name="author" content="Joshua Alan Robbins, The Beachwood Helix Corporation" />
-  <meta name="publish_date" property="og:publish_date" content="2026-12-03T12:00:00-0600" />
+  <meta name="publish_date" property="og:publish_date" content="2026-12-11T09:00:00-0500" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Beachwood Quantum | The Beachwood Helix Corporation" />
   <meta property="og:url" content="https://beachwoodquantum.com/gem.html" />
   <meta property="og:title" content="GEM Mapped Asset System &amp; Helix Price Guide (PV10–PV40) | The Beachwood Helix Corporation" />
   <meta property="og:description" content="Stateless Lower 48 API pricing and clearing overlay graded on The Helix Price Guide (PV10–PV40), verified first-party field job economics, and bilateral 3-day / 90-day clearing across 515,000+ addressable Lower 48 APIs." />
-  <meta property="og:image" content="https://beachwoodquantum.com/assets/gem-clearing-og-v2.png" />
+  <meta property="og:image" content="https://beachwoodquantum.com/assets/gem-clearing-og-v3.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="2400" />
   <meta property="og:image:height" content="1260" />
@@ -26,7 +26,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="GEM Mapped Asset System &amp; Helix Price Guide (PV10–PV40) | The Beachwood Helix Corporation" />
   <meta name="twitter:description" content="Stateless Lower 48 API pricing overlay graded on PV10–PV40, verified first-party field job economics, and bilateral 3-day / 90-day clearing across 515,000+ addressable APIs." />
-  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/gem-clearing-og-v2.png" />
+  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/gem-clearing-og-v3.png" />
   <meta name="twitter:image:alt" content="GEM Mapped Asset System — The Beachwood Helix Corporation Stateless Lower 48 API Overlay" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
@@ -1664,8 +1664,11 @@
           <p class="visual-caption">
             <strong>Built as an independent valuation authority, backed by field iron:</strong> Every API file
             organizes historical data, logs, designs, graphs, and first-party job quotes—assigning each
-            well a live <code>PV10&ndash;PV40</code> clearing band across Beta One, Beta Two, RBL, and
-            Non-Clearing tiers.
+            well a live Stage 1 payout-velocity band across <code>HX-12</code> (&le;12m),
+            <code>HX-24</code> (12&ndash;24m), <code>HX-60</code> (24&ndash;60m), and
+            <code>HX-NC</code> (&gt;60m or negative NOI)&mdash;internal commercial screening
+            categories, not NRSRO credit ratings, securities ratings, RBL borrowing-base
+            determinations, or Texas P.E. / SPE-PRMS reserve certifications.
           </p>
         </aside>
       </div>
@@ -1786,7 +1789,7 @@
             <button type="button" class="asset-card-btn active" data-asset="heater">
               <div class="asset-card-top">
                 <span class="asset-basin mono">LIVE FIELD PATTERN</span>
-                <span class="asset-grade-pill mono" id="pill-heater">Helix 38 &middot; B1</span>
+                <span class="asset-grade-pill mono" id="pill-heater">HX-12 &middot; 38</span>
               </div>
               <div class="asset-name">Surface Heater-Treater Plan</div>
               <div class="asset-meta">4&times;20 upright 3-phase &bull; $536K Basis</div>
@@ -1795,7 +1798,7 @@
             <button type="button" class="asset-card-btn" data-asset="permian">
               <div class="asset-card-top">
                 <span class="asset-basin mono">SHALLOW SHELF</span>
-                <span class="asset-grade-pill mono" id="pill-permian">Helix 31 &middot; B2</span>
+                <span class="asset-grade-pill mono" id="pill-permian">HX-24 &middot; 31</span>
               </div>
               <div class="asset-name">Rod &amp; Tubing Reconnect</div>
               <div class="asset-meta">Idle 14 mo &bull; $480K Basis</div>
@@ -1804,7 +1807,7 @@
             <button type="button" class="asset-card-btn" data-asset="appalachia">
               <div class="asset-card-top">
                 <span class="asset-basin mono">LEGACY STRIPPER</span>
-                <span class="asset-grade-pill mono" id="pill-appalachia">Helix 23 &middot; RBL</span>
+                <span class="asset-grade-pill mono" id="pill-appalachia">HX-60 &middot; 23</span>
               </div>
               <div class="asset-name">Shut-In Turn-On Revival</div>
               <div class="asset-meta">Stripper cluster &bull; $415K Basis</div>
@@ -1813,7 +1816,7 @@
             <button type="button" class="asset-card-btn" data-asset="gulf">
               <div class="asset-card-top">
                 <span class="asset-basin mono">PORTFOLIO ANCHOR</span>
-                <span class="asset-grade-pill mono" id="pill-gulf">Helix 27 &middot; B2</span>
+                <span class="asset-grade-pill mono" id="pill-gulf">HX-24 &middot; 27</span>
               </div>
               <div class="asset-name">Immediate-Pay Producer</div>
               <div class="asset-meta">Multi-well base &bull; $2.2M Basis</div>
@@ -1824,7 +1827,7 @@
           <div class="kpi-strip">
             <div class="kpi-cell">
               <div class="kpi-label">Stage 1 Payout-Speed Score</div>
-              <div id="kpi-grade" class="kpi-value teal mono">Helix 38 &middot; Beta One</div>
+              <div id="kpi-grade" class="kpi-value teal mono">HX-12 &middot; Helix 38</div>
               <div id="kpi-grade-note" class="kpi-note">Stage 1 Payout Screen &middot; Stage 2 DCF certifies IRR</div>
             </div>
             <div class="kpi-cell">
@@ -1996,7 +1999,7 @@
                     <div class="lang-eyebrow exec">Executive &amp; Machine-Readable Decision Brief</div>
                     <ul class="lang-list">
                       <li><span>Counterparty Entity</span><strong>The Beachwood Helix Corporation</strong></li>
-                      <li><span>Clearing Determination</span><strong id="exec-decision">CLEARS &bull; Helix 38 Beta One (10.7 mo)</strong></li>
+                      <li><span>Clearing Determination</span><strong id="exec-decision">CLEARS &bull; HX-12 / Helix 38 (10.7 mo)</strong></li>
                       <li><span>Downside Guardrail</span><strong>90-Day Physical/NRI Validation &bull; Penalty-Free Exit</strong></li>
                       <li><span>Recommended Initial Mandate</span><strong id="exec-wedge">02 Single-Asset Blueprint ($5,000 &bull; 48h &bull; Zero Tail)</strong></li>
                     </ul>
@@ -2069,7 +2072,7 @@
           <figcaption class="bridge-plate-caption">
             <span class="bridge-plate-text">
               <strong>Field Execution Schematic &mdash; &ldquo;The Physical Wrench&rdquo; (HT-101):</strong>
-              Modeled directly on our Beta One Surface Heater-Treater well file: Class 1500 wellhead,
+              Modeled directly on our HX-12 Surface Heater-Treater well file: Class 1500 wellhead,
               2&Prime; SCH 80 surface iron, 4&prime;&times;20&prime; upright 3-phase vessel on a
               15&prime;&times;20&prime; concrete pad, PSV-101 / PCV-101 / LCV-101 / LCV-102 valves,
               and RTU-100 telemetry unifying surface hardware with bankable cash flow.
@@ -2400,10 +2403,10 @@
         helix: {
           tag: "Index 01 • Corporate & Capital Logic",
           heading: "The Beachwood Helix Corporation",
-          body: "Publishes The Helix Price Guide (PV10–PV40) and the Bilateral 3-Day Price Lock / 90-Day Field & NRI Validation Protocol that keep GEM grounded in reproducible functional math. Assets clear across Beta One (≤12 mo), Beta Two (12–24 mo), and RBL (24–60 mo) bands so remaining reserves operate free of capital drag.",
+          body: "Publishes The Helix Price Guide (PV10–PV40) and the Bilateral 3-Day Price Lock / 90-Day Field & NRI Validation Protocol that keep GEM grounded in reproducible functional math. Assets clear across HX-12 (≤12 mo), HX-24 (12–24 mo), and HX-60 (24–60 mo Core / RBL-Paced Window) bands so remaining reserves operate free of capital drag.",
           repo: "Repository Anchor: index.html → The Helix Price Guide (PV10–PV40) & bilateral clearing protocol.",
           specs: [
-            ["The Helix Price Guide:", "PV10–PV40 clearing bands from Beta One (≤12 mo) to 60-month ceiling."],
+            ["The Helix Price Guide:", "Stage 1 HX-12 / HX-24 / HX-60 / HX-NC commercial screening bands to 60-month ceiling."],
             ["Bilateral 3d / 90d Clearing:", "3-day objective price lock paired with 90-day field & NRI validation."],
             ["Portfolio Staging:", "Combining immediate-pay anchors with high-probability field revivals."],
             ["Energy For Everyone:", "Clear public commentary demystifying energy finance and M&A."]
@@ -2518,20 +2521,26 @@
           const pv = monthlyNoi <= 0 ? 10 : Math.max(11, Math.min(14, Math.round(14 - Math.min(3, (payback - 60) / 20))));
           return {
             pv,
-            label: monthlyNoi <= 0 ? "Helix 10 · Neg. Value" : `Helix ${pv} · Non-Clear`,
-            pill: `Helix ${pv} · NC`,
+            code: "HX-NC",
+            schemaBand: "HX-NC (Helix 10-14)",
+            legacyLabel: "Non-Clearing Ceiling (Helix 10-14)",
+            label: monthlyNoi <= 0 ? "HX-NC · Neg. NOI" : `HX-NC · Helix ${pv}`,
+            pill: `HX-NC · ${pv}`,
             cls: "rust",
             note: monthlyNoi <= 0
-              ? "Negative Monthly NOI · Liability Tail (Non-Clearing)"
-              : "Exceeds 60m Principal Ceiling (Stage 1 Non-Clear)"
+              ? "Negative Monthly NOI · Liability Tail (HX-NC)"
+              : "Exceeds 60m Principal Ceiling (HX-NC)"
           };
         }
         if (payback <= 12.0) {
           const pv = Math.max(37, Math.min(40, Math.round(40 - ((Math.max(6, payback) - 6) / 6) * 3)));
           return {
             pv,
-            label: `Helix ${pv} · Beta One`,
-            pill: `Helix ${pv} · B1`,
+            code: "HX-12",
+            schemaBand: "HX-12 (Helix 37-40)",
+            legacyLabel: "Beta One (Helix 37-40)",
+            label: `HX-12 · Helix ${pv}`,
+            pill: `HX-12 · ${pv}`,
             cls: "teal",
             note: "Stage 1 Payout Screen (≤12m) · Distinct from Stage 2 DCF PVxx IRR"
           };
@@ -2540,8 +2549,11 @@
           const pv = Math.max(25, Math.min(36, Math.round(36 - ((payback - 12) / 12) * 11)));
           return {
             pv,
-            label: `Helix ${pv} · Beta Two`,
-            pill: `Helix ${pv} · B2`,
+            code: "HX-24",
+            schemaBand: "HX-24 (Helix 25-36)",
+            legacyLabel: "Beta Two (Helix 25-36)",
+            label: `HX-24 · Helix ${pv}`,
+            pill: `HX-24 · ${pv}`,
             cls: "amber",
             note: "Stage 1 Payout Screen (12–24m) · Distinct from Stage 2 DCF PVxx IRR"
           };
@@ -2549,10 +2561,13 @@
         const pv = Math.max(15, Math.min(24, Math.round(24 - ((payback - 24) / 36) * 9)));
         return {
           pv,
-          label: `Helix ${pv} · RBL Screen`,
-          pill: `Helix ${pv} · RBL`,
+          code: "HX-60",
+          schemaBand: "HX-60 (Helix 15-24)",
+          legacyLabel: "RBL Bank Grade (Helix 15-24)",
+          label: `HX-60 · Helix ${pv}`,
+          pill: `HX-60 · ${pv}`,
           cls: "",
-          note: "Stage 1 Payout Screen (24–60m) · Distinct from Stage 2 DCF PVxx IRR"
+          note: "Stage 1 Payout Screen (24–60m Core / RBL-Paced) · Distinct from Stage 2 DCF PVxx IRR"
         };
       }
 
@@ -2760,7 +2775,7 @@
           kpiPayback.textContent = `${m.payback.toFixed(1)} mo`;
           kpiPayback.className = "kpi-value mono rust";
           kpiPaybackNote.textContent = `${(m.payback - 60).toFixed(1)} mo beyond 60m ceiling`;
-          bankPayback.textContent = `${m.payback.toFixed(1)} Months (Non-Clearing)`;
+          bankPayback.textContent = `${m.payback.toFixed(1)} Months (HX-NC)`;
         } else {
           kpiPayback.textContent = `${m.payback.toFixed(1)} mo`;
           kpiPayback.className = "kpi-value mono " + (m.payback <= 12 ? "teal" : "amber");
@@ -2812,7 +2827,7 @@
           const execPayload = {
             brief_type: "executive_decision_summary",
             well_file_schema: "https://beachwoodquantum.com/gem-schema.json",
-            schema_version: "1.1.0",
+            schema_version: "1.6.0",
             counterparty: "The Beachwood Helix Corporation",
             epistemic_tier: "commercial_bankable",
             validation_lineage: "WellDatabase (2018+ regulatory) | ComboCurve (engineering) | U.S. EIA monthly strip",
@@ -2832,7 +2847,8 @@
               sixty_month_net_surplus_usd: Number(m.sixtyMonthSurplus.toFixed(2)),
               clears_60m_ceiling: m.clearsCeiling,
               stage1_indicative_pv_band_score: m.helixBand.pv,
-              helix_band: m.helixBand.label,
+              helix_band: m.helixBand.schemaBand,
+              legacy_label: m.helixBand.legacyLabel,
               high_loe_decline_warning: m.highLoeWarning
             },
             clearing_gates: {

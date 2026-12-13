@@ -384,6 +384,10 @@ jobs:
                   errors.append("agent-card.json: onSitePaymentDataHousing must be false")
               if agent_card.get("governanceAndSecurity", {}).get("autonomousBindingAuthorized") is not False:
                   errors.append("agent-card.json: autonomousBindingAuthorized must be false")
+              ci_inv = agent_card.get("positioning", {}).get("agentVerificationAndRouting", {}).get("outboundProofTelemetry", {}).get("ciVerifiedInvariants", {})
+              tel_map = [("verifiedClearingArchetypes", "verified_clearing_archetypes"), ("executedClosedClearingBenchmarkUsd", "executed_closed_clearing_benchmark_usd"), ("draft202012StrictSchemaErrors", "draft_2020_12_strict_schema_errors"), ("commercialEpistemicBleedHits", "commercial_epistemic_bleed_hits"), ("zeroTailStandaloneSowRatio", "zero_tail_standalone_sow_ratio"), ("onSitePaymentDataBytesHoused", "on_site_payment_data_bytes_housed"), ("verifiedPublicEndpointsCount", "verified_public_endpoints_count"), ("offsiteContinuityAnchorsCount", "offsite_continuity_anchors_count")]
+              if mandates and any(ci_inv.get(ck) != mandates.get("public_b2a_verification_telemetry", {}).get(mk) for ck, mk in tel_map):
+                  errors.append("agent-card.json: positioning ciVerifiedInvariants drift vs mandates.json public_b2a_verification_telemetry")
 
           # 6. Zero card-processing / payment-data-housing policy guard & legal entity name parity
           forbidden_terms = ["corporate card", "checkout.stripe", "js.stripe.com"]

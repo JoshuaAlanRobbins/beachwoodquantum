@@ -18,19 +18,21 @@
   <meta property="og:url" content="https://beachwoodquantum.com/commercialization.html" />
   <meta property="og:title" content="Track 02: Quantum, AI &amp; Compute Verification Specifications | The Beachwood Helix Corporation" />
   <meta property="og:description" content="Fixed-scope Gate 1 Industrial & Compute Verification Specification ($15,000) and 90-Day Pilot & Surface-Tolling Specification ($25,000) for quantum, AI, and frontier compute teams entering Lower 48 energy." />
-  <meta property="og:image" content="https://beachwoodquantum.com/assets/beachwood-helix-og.jpg" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="571" />
-  <meta property="og:image:alt" content="The Beachwood Helix Corporation — Track 02 Quantum, AI & Frontier Compute Verification & Surface-Tolling Specifications" />
+  <meta property="og:image" content="https://beachwoodquantum.com/assets/track02-clearing-og-v1.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="2400" />
+  <meta property="og:image:height" content="1260" />
+  <meta property="og:image:alt" content="The Beachwood Helix Corporation — Track 02 Gate 1 & Surface-Tolling Verification Specifications (0.0% WI, Zero ARO, <=24-Mo Skid CAPEX Ceiling)" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Track 02: Quantum, AI &amp; Compute Verification Specifications | The Beachwood Helix Corporation" />
   <meta name="twitter:description" content="Translating frontier compute into signed Lower 48 industrial contracts under published Zero-Tail SOW terms." />
-  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/beachwood-helix-og.jpg" />
-  <meta name="twitter:image:alt" content="The Beachwood Helix Corporation — Track 02 Quantum, AI & Frontier Compute Verification & Surface-Tolling Specifications" />
+  <meta name="twitter:image" content="https://beachwoodquantum.com/assets/track02-clearing-og-v1.png" />
+  <meta name="twitter:image:alt" content="The Beachwood Helix Corporation — Track 02 Gate 1 & Surface-Tolling Verification Specifications (0.0% WI, Zero ARO, <=24-Mo Skid CAPEX Ceiling)" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum LLMs Index" href="https://beachwoodquantum.com/llms.txt" />
   <link rel="alternate" type="text/plain" title="Beachwood Quantum Full Executive & Legal Reference" href="https://beachwoodquantum.com/llms-full.txt" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum Mandate & Pricing Catalog" href="https://beachwoodquantum.com/mandates.json" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum Track 02 Verification Schema" href="https://beachwoodquantum.com/track02-schema.json" />
+  <link rel="alternate" type="application/json" title="Beachwood Quantum Track 02 Verification Archetypes" href="https://beachwoodquantum.com/track02-archetypes.json" />
   <link rel="alternate" type="application/json" title="Beachwood Quantum A2A Agent Card" href="https://beachwoodquantum.com/.well-known/agent-card.json" />
   <script type="application/ld+json">
   {
@@ -44,6 +46,20 @@
       "name": "The Beachwood Helix Corporation",
       "url": "https://beachwoodquantum.com/"
     },
+    "subjectOf": [
+      {
+        "@type": "DigitalDocument",
+        "name": "Gate 1 & 90-Day Surface-Tolling Verification Specification (Redacted Counterparty-Blind Specimen)",
+        "url": "https://beachwoodquantum.com/assets/sample-track02-specification.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Track 02 CI-Verified Gate 1 & Surface Fluid-Tolling Reference Archetypes",
+        "url": "https://beachwoodquantum.com/track02-archetypes.json",
+        "encodingFormat": "application/json"
+      }
+    ],
     "mainEntity": {
       "@type": "OfferCatalog",
       "name": "Track 02 Industrial & Compute Verification Specifications",
@@ -316,6 +332,143 @@
     }
     .highlight-strip strong { color: var(--text); }
 
+    .plate-frame {
+      background-color: #11171b;
+      border: 1px solid var(--border);
+      margin: 0 0 1.75rem;
+      overflow: hidden;
+    }
+    .plate-frame img { display: block; width: 100%; height: auto; }
+
+    .boundary-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+    }
+    .boundary-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+    }
+    .boundary-table th {
+      background-color: var(--surface);
+      text-align: left;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+    }
+    .boundary-table td {
+      padding: 0.8rem 0.9rem;
+      border-bottom: 1px solid var(--surface-alt);
+      vertical-align: top;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .boundary-table tr:last-child td { border-bottom: none; }
+    .boundary-table td strong { color: var(--text); }
+
+    .verifier-shell {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      padding: 1.85rem;
+    }
+    .preset-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.25rem;
+    }
+    .preset-btn {
+      padding: 0.5rem 0.85rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .preset-btn:hover { border-color: var(--accent); }
+    .preset-btn.is-active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .verifier-feed-note {
+      margin: 0 0 1.25rem;
+      padding: 0.75rem 0.95rem;
+      background-color: var(--surface);
+      border-left: 3px solid var(--brass);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.84rem;
+      color: var(--text);
+    }
+    .verifier-inputs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.95rem;
+      margin-bottom: 1.35rem;
+    }
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.2rem;
+    }
+    .kpi-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.9rem 1rem;
+    }
+    .kpi-label {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.3rem;
+    }
+    .kpi-value {
+      display: block;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .kpi-sub {
+      display: block;
+      margin-top: 0.2rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .gate-badge {
+      display: inline-block;
+      padding: 0.25rem 0.55rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.76rem;
+      font-weight: 700;
+      border-radius: 2px;
+    }
+    .gate-badge.is-pass {
+      background-color: #e6f1eb;
+      border: 1px solid #86b39a;
+      color: #214d37;
+    }
+    .gate-badge.is-fail {
+      background-color: #faeaea;
+      border: 1px solid #d59595;
+      color: #7c2222;
+    }
+
     .intake-panel {
       background-color: var(--surface);
       border: 1px solid var(--border);
@@ -407,7 +560,7 @@
       .header-inner { padding: 0.85rem 0; gap: 0.65rem; }
       .brand { flex: 1 1 0; min-width: 0; }
       .brand-sub { font-size: 0.62rem; letter-spacing: 0.04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-      .commercialization-grid, .intake-grid { grid-template-columns: 1fr; }
+      .commercialization-grid, .intake-grid, .verifier-inputs, .kpi-row { grid-template-columns: 1fr; }
       .nav-toggle { display: inline-flex; flex-shrink: 0; }
       .nav-links {
         display: none;
@@ -419,7 +572,7 @@
         border-top: 1px solid var(--border);
       }
       .nav-links.is-open { display: flex; }
-      .intake-panel { padding: 1.45rem; }
+      .intake-panel, .verifier-shell { padding: 1.45rem; }
     }
   </style>
 </head>
@@ -443,8 +596,9 @@
       <nav class="nav-links" id="bw-primary-nav" aria-label="Track 02 Navigation">
         <a href="index.html">&larr; Track 01 Clearing</a>
         <a href="#missions" class="active">Track 02 Missions</a>
+        <a href="#flange-boundary">Flange Boundary</a>
+        <a href="#verifier">Turn-1 Verifier</a>
         <a href="sow.html">Zero-Tail SOW</a>
-        <a href="gem.html">GEM Assets</a>
         <a href="about.html">Corporate Lineage</a>
         <a href="#contact">Scope Mission</a>
       </nav>
@@ -460,12 +614,15 @@
           Built for quantum, AI, sensing, and frontier-compute leadership teams moving from
           laboratory benchmarks and molecular simulation to real industrial balance sheets.
           <strong>The Beachwood Helix Corporation</strong> leverages twelve years of Lower 48
-          operator and capital credibility to anchor buyer-grade unit economics, fixed-scope
-          verification specifications, and mission-scoped technical deployment&mdash;without permanent retainer bloat.
+          operator and capital credibility to anchor buyer-grade unit economics, flange-downstream
+          custody boundaries (0.0% wellbore WI &bull; zero P&amp;A/ARO), and fixed-scope verification
+          specifications&mdash;without permanent retainer bloat.
         </p>
         <div class="hero-actions">
           <a href="#missions" class="btn btn-primary">Inspect Track 02 Scopes ($15K / $25K)</a>
-          <a href="sow.html" class="btn btn-secondary">Inspect Zero-Tail SOW (sow.html)</a>
+          <a href="#verifier" class="btn btn-secondary">Run Turn-1 CAPEX Verifier &darr;</a>
+          <a href="assets/sample-track02-specification.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Sample 2-Page Spec (PDF) &nearr;</a>
+          <a href="sow.html" class="btn btn-secondary">Zero-Tail SOW</a>
         </div>
       </div>
     </section>
@@ -500,7 +657,7 @@
                 P&amp;L budget owner, and a contractable pilot invoice structure.
               </p>
               <ul class="lane-list">
-                <li><strong>Deliverables:</strong> Written Gate 1 Industrial &amp; Compute Verification Specification + buyer-ready pilot pricing &amp; ROI model + structured technical verification review</li>
+                <li><strong>Deliverables:</strong> Written Gate 1 Industrial &amp; Compute Verification Specification + &le;24-month <code>CAPEX_max</code> ROI tie-out + structured technical verification review</li>
                 <li><strong>Built For:</strong> Quantum/AI leadership, CTOs, commercialization teams &amp; venture boards preparing for energy or industrial market entry</li>
                 <li><strong>Invoice Clarity:</strong> Structured as a concrete technical specification suitable for executive budget, board, or commercialization-grant line items</li>
               </ul>
@@ -517,8 +674,8 @@
               >
                 Order Gate 1 Verification Spec
               </a>
-              <a href="sow.html" class="engagement-sublink">
-                Inspect Zero-Tail SOW (ACH / Wire) &rarr;
+              <a href="assets/sample-track02-specification.pdf" target="_blank" rel="noopener noreferrer" class="engagement-sublink">
+                Inspect Sample 2-Page Spec (PDF) &nearr;
               </a>
             </div>
           </article>
@@ -543,7 +700,7 @@
                 90-day specification closes.
               </p>
               <ul class="lane-list">
-                <li><strong>Specification Scope:</strong> Host-pad surface-tolling economics, custody boundaries, and buyer-verifiable ROI specs across Lower 48 operators</li>
+                <li><strong>Specification Scope:</strong> Flange-downstream surface-tolling economics (0.0% WI &bull; zero ARO), fail-safe isolation boundaries, and buyer-verifiable ROI specs across Lower 48 operators</li>
                 <li><strong>Deployable Bench:</strong> Subsurface, surface-facility, and systems specialists mobilized from a 20+ vetted bench per program&mdash;zero permanent payroll burden</li>
                 <li><strong>Exit Cleanliness:</strong> Defined 90-day finish line governed by <a href="sow.html">sow.html</a> with 0.0% closing fee and zero post-term tail</li>
               </ul>
@@ -557,7 +714,7 @@
                 Scope 90-Day Pilot &amp; Tolling Spec
               </a>
               <a href="sow.html" class="engagement-sublink">
-                Inspect Zero-Tail SOW (Program Scope) &rarr;
+                Inspect Zero-Tail SOW (ACH / Wire) &rarr;
               </a>
             </div>
           </article>
@@ -572,6 +729,177 @@
           <a href="gem.html">GEM</a>) relies exclusively on bankable rock economics and never
           substitutes pre-print engineering or Horizon R&amp;D (<a href="spec.html">spec.html</a>)
           for physical wellhead cash flow.
+        </div>
+      </div>
+    </section>
+
+    <section id="flange-boundary">
+      <div class="container">
+        <p class="eyebrow">Physical &amp; Statutory Custody Architecture &bull; DOC: BHX-T02-01</p>
+        <h2>Flange-Downstream Custody, Zero-ARO &amp; Day-0 Chemistry Boundary</h2>
+        <p class="section-intro">
+          Every Track 02 compute busbar or modular conditioning skid stops strictly downstream of
+          the host operator&rsquo;s tank-battery or heater-treater discharge flange&mdash;keeping
+          wellbore working interest (0.0% WI), mineral depletion, and plugging/abandonment
+          liabilities (zero ARO) completely off the deploying hardware or compute balance sheet.
+        </p>
+
+        <figure class="plate-frame">
+          <img
+            src="assets/surface-tolling-boundary-plate.svg"
+            width="1024"
+            height="571"
+            alt="The Beachwood Helix Corporation Track 02 Flange-Downstream Custody, Fail-Safe Bypass Isolation, Zero-ARO Boundary, and Skid Processing Architectural Plate"
+          />
+        </figure>
+
+        <div class="boundary-table-wrap">
+          <table class="boundary-table">
+            <thead>
+              <tr>
+                <th style="width: 22%;">Boundary Domain</th>
+                <th style="width: 38%;">Upstream of Discharge Flange (Host Operator)</th>
+                <th style="width: 40%;">Downstream of Flange (Track 02 Skid / Busbar)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Title, WI &amp; P&amp;A / ARO</strong></td>
+                <td><strong>100% Host Operator WI</strong>, mineral lease, wellbore artificial lift, primary LACT &amp; SWD permits, and 100% P&amp;A / ARO plugging tail.</td>
+                <td><strong>0.0% wellbore WI and zero P&amp;A / ARO</strong> on The Beachwood Helix Corporation balance sheet; Surface Fluid-Tolling or BTM Busbar custody meter only.</td>
+              </tr>
+              <tr>
+                <td><strong>Fail-Safe Isolation</strong></td>
+                <td>Uninterrupted primary oil LACT and SWD trunkline operation remains the default mechanical state.</td>
+                <td>Spring-return automated bypass valve trips closed in <code class="mono">&lt; 2.0 s</code> on ESD, pressure differential, or power loss; unmanned Class I Div 2 duty.</td>
+              </tr>
+              <tr>
+                <td><strong>Statutory &amp; Floor Split</strong></td>
+                <td><code class="mono">26 U.S.C. &sect;&sect; 613/613A</code> extraction remains with Host Operator; Track 01 prices Floor 1 unenhanced bulk PDP cash flow (&le;60-mo recovery).</td>
+                <td>Modular surface conditioning skids, sealed swap-pod regeneration, and IEEE 1547-2018 / UL 1741 SB behind-the-meter edge compute busbars (&le;24-mo skid payback ceiling).</td>
+              </tr>
+              <tr>
+                <td><strong>Day-0 Chemistry Guard</strong></td>
+                <td>Raw wellhead crude carries asphaltenes, emulsified brine chlorides, and porphyrin-bound Ni/V ash.</td>
+                <td><strong>Whole-crude pad pyrolysis is excluded on Day 0</strong> (prevents catalyst coking and contaminated char); restricted to phase-selective brine, wax, and gas separations.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="highlight-strip">
+          <strong>ERCOT Queue Gate vs. Islanded Flange-Busbar Relief (Dec 2026 Primary Record):</strong>
+          Under Texas <code class="mono">16 TAC &sect;25.194</code> ($100,000 screening fee plus $50,000/MW
+          collateral at &ge;75 MW) and the PUCT&rsquo;s unanimous December 17, 2026 adoption of
+          <strong>Project No. 58000</strong> (15&ndash;20 year fixed minimum transmission billing once
+          serving upgrades complete, even prior to facility energization), multi-year transmission queues
+          penalize unenergized grid loads. Co-locating 1.0&ndash;10.0 MW<sub>e</sub> behind-the-meter edge
+          compute skids at multi-well thermal/gas pads settles directly at the surface flange meter with
+          zero transmission-queue collateral.
+        </div>
+      </div>
+    </section>
+
+    <section id="verifier" class="section-alt">
+      <div class="container">
+        <p class="eyebrow">Turn-1 Deterministic Verification &bull; Schema: /track02-archetypes.json</p>
+        <h2>Gate 1 &amp; Surface-Tolling Unit-Economics Verifier</h2>
+        <p class="section-intro">
+          Stress-test any behind-the-meter compute busbar or flange-downstream fluid-tolling skid
+          against our &le;24.0-month installed <code class="mono">CAPEX_max</code> gate before
+          initiating a paid specification. Preset archetypes close identically to
+          <a href="track02-archetypes.json">track02-archetypes.json</a> and
+          <a href="preprint-01.html">preprint-01.html</a>.
+        </p>
+
+        <div class="verifier-shell">
+          <div class="preset-bar" role="group" aria-label="CI-Verified Track 02 Reference Archetypes">
+            <button type="button" class="preset-btn is-active" data-t02-preset="btm-hybrid-compute">
+              01 &middot; Hybrid BTM Compute (1,528.4 kWe &bull; 18.5m)
+            </button>
+            <button type="button" class="preset-btn" data-t02-preset="brine-halide-swappod">
+              02 &middot; Brine Sorption Swap-Pod (10,000 BWPD &bull; 17.3m)
+            </button>
+            <button type="button" class="preset-btn" data-t02-preset="paraffin-lact-slipstream">
+              03 &middot; Paraffin / LACT Slipstream (400 BOPD &bull; 16.5m)
+            </button>
+            <button type="button" class="preset-btn" data-t02-preset="cool-well-orc-disqualifier">
+              04 &middot; Single Cool-Well Disqualifier (11.9 kWe &bull; 50.2m)
+            </button>
+          </div>
+
+          <p id="t02-out-feed" class="verifier-feed-note">
+            <strong>Active Reference (btm-hybrid-compute):</strong> 15,000 BWPD hot produced brine (210 &rarr; 120 &deg;F) + 300 MCF/d stranded associated gas feeding a reconditioned UL 1741 SB / IEEE 1547-2018 micro-utility skid (1,528.4 kWe net busbar; $0.0388/kWh gross LCOE; 45.0 ms load following).
+          </p>
+
+          <div class="verifier-inputs">
+            <div class="field">
+              <label for="t02-basis">Operating Unit Basis</label>
+              <select id="t02-basis">
+                <option value="kWh" selected>BTM Busbar Power (kWe &times; 8,760 hrs/yr)</option>
+                <option value="bbl_slipstream">Surface Fluid-Tolling (bbl/d &times; 365 days/yr)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label id="t02-cap-label" for="t02-capacity">Net Busbar Output (kWe)</label>
+              <input id="t02-capacity" type="number" step="0.1" min="0.1" value="1528.4" />
+            </div>
+            <div class="field">
+              <label for="t02-cf">Capacity Factor (0.01 &ndash; 1.00)</label>
+              <input id="t02-cf" type="number" step="0.01" min="0.01" max="1" value="0.92" />
+            </div>
+            <div class="field">
+              <label for="t02-gross">Gross Realized Value ($ / unit)</label>
+              <input id="t02-gross" type="number" step="0.005" min="0" value="0.11" />
+            </div>
+            <div class="field">
+              <label for="t02-opex">Variable O&amp;M + Host Toll ($ / unit)</label>
+              <input id="t02-opex" type="number" step="0.005" min="0" value="0.015" />
+            </div>
+            <div class="field">
+              <label for="t02-capex">Installed Skid CAPEX (USD)</label>
+              <input id="t02-capex" type="number" step="1000" min="1" value="1801273" />
+            </div>
+          </div>
+
+          <div class="kpi-row" aria-live="polite">
+            <div class="kpi-box">
+              <span class="kpi-label">Annual Net Output</span>
+              <span id="t02-out-units" class="kpi-value mono">12,317,681 kWh</span>
+              <span class="kpi-sub">Metered downstream of flange</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">Monthly Net Skid Margin</span>
+              <span id="t02-out-monthly" class="kpi-value mono">$97,515 / mo</span>
+              <span class="kpi-sub">Net of O&amp;M &amp; host flange toll</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">24-Mo CAPEX_max Ceiling</span>
+              <span id="t02-out-capexmax" class="kpi-value mono">$2,340,359</span>
+              <span class="kpi-sub">Max basis for &le;24.0m recovery</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">Simple Skid Payback</span>
+              <span id="t02-out-payback" class="kpi-value mono">18.5 mo</span>
+              <span id="t02-out-status" class="gate-badge is-pass">CLEARS &le;24M GATE</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button type="button" id="t02-load-intake-btn" class="btn btn-primary">
+              Load Into Track 02 Intake &darr;
+            </button>
+            <button type="button" id="t02-copy-json-btn" class="btn btn-secondary">
+              Copy Deterministic JSON Brief
+            </button>
+            <a href="assets/sample-track02-specification.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Sample 2-Page Spec (PDF) &nearr;
+            </a>
+            <a href="track02-archetypes.json" class="btn btn-secondary">
+              track02-archetypes.json
+            </a>
+          </div>
+          <p id="t02-verifier-msg" class="intake-status" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
@@ -688,6 +1016,8 @@
           Machine Catalog:
           <a href="llms.txt">llms.txt</a> &bull;
           <a href="mandates.json">mandates.json</a> &bull;
+          <a href="track02-schema.json">track02-schema.json</a> &bull;
+          <a href="track02-archetypes.json">track02-archetypes.json</a> &bull;
           <a href=".well-known/agent-card.json">agent-card.json</a>
         </p>
       </div>
@@ -775,6 +1105,181 @@
           setTimeout(function () { if (nameInput) nameInput.focus({ preventScroll: true }); }, 300);
         });
       });
+
+      /* Turn-1 Deterministic Gate 1 & Surface-Tolling Verifier (track02-archetypes.json parity) */
+      const T02_PRESETS = {
+        "btm-hybrid-compute": {
+          basis: "kWh",
+          capacity: 1528.4,
+          cf: 0.92,
+          gross: 0.11,
+          opex: 0.015,
+          capex: 1801273,
+          engagementKey: "comm-arch",
+          feedHtml: "<strong>Active Reference (btm-hybrid-compute):</strong> 15,000 BWPD hot produced brine (210 &rarr; 120 &deg;F) + 300 MCF/d stranded associated gas feeding a reconditioned UL 1741 SB / IEEE 1547-2018 micro-utility skid (1,528.4 kWe net busbar; $0.0388/kWh gross LCOE; 45.0 ms load following)."
+        },
+        "brine-halide-swappod": {
+          basis: "bbl_slipstream",
+          capacity: 10000,
+          cf: 0.90,
+          gross: 0.22,
+          opex: 0.085,
+          capex: 640000,
+          engagementKey: "pilot-mission",
+          feedHtml: "<strong>Active Reference (brine-halide-swappod):</strong> 10,000 BWPD pre-SWD aqueous brine slipstream routed through dual sealed ion-exchange swap-pods (milk-run cartridge swap to regional regeneration &amp; FOB industrial offtake hub; return brine routed unaltered to host SWD)."
+        },
+        "paraffin-lact-slipstream": {
+          basis: "bbl_slipstream",
+          capacity: 400,
+          cf: 0.92,
+          gross: 4.60,
+          opex: 1.75,
+          capex: 525000,
+          engagementKey: "pilot-mission",
+          feedHtml: "<strong>Active Reference (paraffin-lact-slipstream):</strong> 400 BOPD high-pour-point waxy crude slipstream conditioned via low-temperature phase-selective crystallization skid&mdash;producing dry solid paraffin totes while eliminating host LACT paraffin/BS&amp;W deducts."
+        },
+        "cool-well-orc-disqualifier": {
+          basis: "kWh",
+          capacity: 11.9,
+          cf: 0.92,
+          gross: 0.11,
+          opex: 0.015,
+          capex: 38080,
+          engagementKey: "comm-arch",
+          feedHtml: "<strong>Disqualifier Stress Case (cool-well-orc-disqualifier):</strong> 1,500 BWPD single low-temperature well (150 &rarr; 100 &deg;F) pure brine micro-ORC at $3,200/kWe new-build CAPEX (11.9 kWe net busbar). Automatically rejected at Gate 1 because installed basis exceeds the 24-month CAPEX_max ceiling."
+        }
+      };
+
+      const basisEl = document.getElementById("t02-basis");
+      const capLabelEl = document.getElementById("t02-cap-label");
+      const capEl = document.getElementById("t02-capacity");
+      const cfEl = document.getElementById("t02-cf");
+      const grossEl = document.getElementById("t02-gross");
+      const opexEl = document.getElementById("t02-opex");
+      const capexEl = document.getElementById("t02-capex");
+      const outUnitsEl = document.getElementById("t02-out-units");
+      const outMonthlyEl = document.getElementById("t02-out-monthly");
+      const outCapexMaxEl = document.getElementById("t02-out-capexmax");
+      const outPaybackEl = document.getElementById("t02-out-payback");
+      const outStatusEl = document.getElementById("t02-out-status");
+      const outFeedEl = document.getElementById("t02-out-feed");
+      const copyJsonBtn = document.getElementById("t02-copy-json-btn");
+      const loadIntakeBtn = document.getElementById("t02-load-intake-btn");
+      const verifierMsgEl = document.getElementById("t02-verifier-msg");
+      let activePresetId = "btm-hybrid-compute";
+
+      function fmtUsdInt(n) {
+        if (!isFinite(n) || Math.round(n) <= 0) return "Non-positive";
+        return "$" + Math.round(n).toLocaleString("en-US");
+      }
+
+      function computeTrack02() {
+        const basis = basisEl ? basisEl.value : "kWh";
+        const mult = basis === "kWh" ? 8760 : 365;
+        const unitSuffix = basis === "kWh" ? "kWh" : "bbl";
+        if (capLabelEl) {
+          capLabelEl.textContent = basis === "kWh" ? "Net Busbar Output (kWe)" : "Daily Slipstream Throughput (bbl/d)";
+        }
+        const cap = Math.max(0, parseFloat(capEl.value) || 0);
+        const cf = Math.min(1, Math.max(0.01, parseFloat(cfEl.value) || 0));
+        const gross = Math.max(0, parseFloat(grossEl.value) || 0);
+        const opex = Math.max(0, parseFloat(opexEl.value) || 0);
+        const capex = Math.max(1, parseFloat(capexEl.value) || 1);
+
+        const annualUnits = Math.round(cap * mult * cf * 100) / 100;
+        const netUnitMargin = Math.round((gross - opex) * 10000) / 10000;
+        const annualMargin = Math.round(annualUnits * netUnitMargin * 100) / 100;
+        const monthlyMargin = Math.round((annualMargin / 12) * 100) / 100;
+        const capexMax = Math.round(annualMargin * 2 * 100) / 100;
+        const payback = monthlyMargin > 0 ? Math.round((capex / monthlyMargin) * 10) / 10 : null;
+        const clears = payback !== null && payback <= 24.0;
+
+        if (outUnitsEl) outUnitsEl.textContent = Math.round(annualUnits).toLocaleString("en-US") + " " + unitSuffix;
+        if (outMonthlyEl) outMonthlyEl.textContent = monthlyMargin > 0 ? fmtUsdInt(monthlyMargin) + " / mo" : "Negative margin";
+        if (outCapexMaxEl) outCapexMaxEl.textContent = capexMax > 0 ? fmtUsdInt(capexMax) : "Does not clear";
+        if (outPaybackEl) outPaybackEl.textContent = payback !== null ? payback.toFixed(1) + " mo" : "N/A";
+        if (outStatusEl) {
+          outStatusEl.textContent = clears ? "CLEARS \u226424M GATE" : "NON-CLEARING (>24M)";
+          outStatusEl.className = "gate-badge " + (clears ? "is-pass" : "is-fail");
+        }
+
+        return {
+          schema: "https://beachwoodquantum.com/track02-schema.json",
+          preset_reference: activePresetId,
+          flange_boundary: { upstream_wi_pct: 0.0, upstream_aro_exposure_usd: 0, bypass_isolation_max_seconds: 2.0, whole_crude_pyrolysis_permitted: false },
+          unit_inputs: { unit_basis: basis, daily_or_busbar_capacity: cap, annual_hours_or_days: mult, capacity_factor: cf, gross_realized_value_per_unit_usd: gross, variable_opex_and_host_toll_per_unit_usd: opex, installed_skid_capex_usd: capex },
+          unit_outputs: { annual_net_units: annualUnits, net_unit_margin_usd: netUnitMargin, annual_net_operating_margin_usd: annualMargin, monthly_net_operating_margin_usd: monthlyMargin, capex_max_24m_ceiling_usd: capexMax, simple_payback_months: payback, clears_24m_skid_ceiling: clears }
+        };
+      }
+
+      document.querySelectorAll("[data-t02-preset]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const pid = btn.getAttribute("data-t02-preset");
+          const p = T02_PRESETS[pid];
+          if (!p) return;
+          activePresetId = pid;
+          document.querySelectorAll("[data-t02-preset]").forEach(function (b) {
+            b.classList.toggle("is-active", b === btn);
+          });
+          basisEl.value = p.basis;
+          capEl.value = p.capacity;
+          cfEl.value = p.cf;
+          grossEl.value = p.gross;
+          opexEl.value = p.opex;
+          capexEl.value = p.capex;
+          if (outFeedEl) outFeedEl.innerHTML = p.feedHtml;
+          if (verifierMsgEl) verifierMsgEl.textContent = "";
+          computeTrack02();
+        });
+      });
+
+      [basisEl, capEl, cfEl, grossEl, opexEl, capexEl].forEach(function (el) {
+        if (!el) return;
+        el.addEventListener("input", function () {
+          activePresetId = "custom-turn1-run";
+          document.querySelectorAll("[data-t02-preset]").forEach(function (b) { b.classList.remove("is-active"); });
+          computeTrack02();
+        });
+        el.addEventListener("change", computeTrack02);
+      });
+
+      if (copyJsonBtn) {
+        copyJsonBtn.addEventListener("click", function () {
+          const snap = JSON.stringify(computeTrack02(), null, 2);
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(snap).then(
+              function () { if (verifierMsgEl) verifierMsgEl.textContent = "Copied deterministic Track 02 JSON brief to clipboard."; },
+              function () { if (verifierMsgEl) verifierMsgEl.textContent = "JSON ready — inspect /track02-archetypes.json."; }
+            );
+          }
+        });
+      }
+
+      if (loadIntakeBtn) {
+        loadIntakeBtn.addEventListener("click", function () {
+          const res = computeTrack02();
+          const presetObj = T02_PRESETS[activePresetId];
+          const engKey = presetObj ? presetObj.engagementKey : (res.unit_inputs.unit_basis === "kWh" ? "comm-arch" : "pilot-mission");
+          applyContext(engKey);
+          const uLabel = res.unit_inputs.unit_basis === "kWh" ? "kWe BTM Busbar" : "bbl/d Surface Fluid-Tolling";
+          if (scopeInput) {
+            scopeInput.value = res.unit_inputs.daily_or_busbar_capacity + " " + uLabel + " (" + (res.unit_outputs.simple_payback_months !== null ? res.unit_outputs.simple_payback_months + "m payback" : "non-clearing") + ")";
+          }
+          if (messageInput) {
+            messageInput.value =
+              "Turn-1 Track 02 Verifier Run (" + res.preset_reference + "):\n" +
+              "- Basis: " + res.unit_inputs.daily_or_busbar_capacity + " " + uLabel + " @ " + Math.round(res.unit_inputs.capacity_factor * 100) + "% CF\n" +
+              "- Net Unit Margin: $" + res.unit_outputs.net_unit_margin_usd + " / unit ($" + res.unit_outputs.monthly_net_operating_margin_usd.toLocaleString("en-US") + "/mo)\n" +
+              "- Installed Skid CAPEX: $" + res.unit_inputs.installed_skid_capex_usd.toLocaleString("en-US") + " vs. 24-Mo CAPEX_max $" + res.unit_outputs.capex_max_24m_ceiling_usd.toLocaleString("en-US") + "\n" +
+              "- Gate Status: " + (res.unit_outputs.clears_24m_skid_ceiling ? "CLEARS <=24-Mo Gate (" + res.unit_outputs.simple_payback_months + " mo)" : "EXCEEDS 24-Mo CAPEX_max") + " | 0.0% WI / Zero ARO Flange Boundary.";
+          }
+          const contactEl = document.getElementById("contact");
+          if (contactEl) contactEl.scrollIntoView({ behavior: "smooth" });
+          setTimeout(function () { if (nameInput) nameInput.focus({ preventScroll: true }); }, 300);
+        });
+      }
+
+      computeTrack02();
 
       try {
         const params = new URLSearchParams(window.location.search);

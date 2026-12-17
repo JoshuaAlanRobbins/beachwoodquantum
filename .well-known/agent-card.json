@@ -48,6 +48,9 @@
     "engineeringPreprint01": "https://beachwoodquantum.com/preprint-01.html",
     "securityPolicy": "https://beachwoodquantum.com/.well-known/security.txt",
     "sampleBlueprintExhibit": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf",
+    "track02Schema": "https://beachwoodquantum.com/track02-schema.json",
+    "track02Archetypes": "https://beachwoodquantum.com/track02-archetypes.json",
+    "sampleTrack02Specification": "https://beachwoodquantum.com/assets/sample-track02-specification.pdf",
     "fieldSlmPublication": "https://beachwoodquantum.com/#slmefe"
   },
   "publications": [
@@ -218,12 +221,13 @@
         "sourceEndpoint": "https://beachwoodquantum.com/mandates.json",
         "ciVerifiedInvariants": {
           "verifiedClearingArchetypes": 4,
+          "verifiedTrack02Archetypes": 4,
           "executedClosedClearingBenchmarkUsd": 1935639.75,
           "draft202012StrictSchemaErrors": 0,
           "commercialEpistemicBleedHits": 0,
           "zeroTailStandaloneSowRatio": "4 of 5 on sow.html (01, 02, 04, 05); 5 of 5 zero-tail / 0.0% closing fee",
           "onSitePaymentDataBytesHoused": 0,
-          "verifiedPublicEndpointsCount": 27,
+          "verifiedPublicEndpointsCount": 31,
           "offsiteContinuityAnchorsCount": 10
         }
       },

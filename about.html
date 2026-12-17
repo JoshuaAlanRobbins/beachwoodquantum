@@ -674,7 +674,37 @@
                 <li id="slmefe">
                   <strong>Field SLM Publication (<code class="mono">slmefe</code>):</strong>
                   <a href="https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/" target="_blank" rel="noopener noreferrer"><strong>Energy For Everyone &mdash; The Field SLM</strong> &nearr;</a>
-                  (<em>A Specific Language Model of Verified Energy Invariants</em> &bull; Inaugural Release Dec 18, 2026)
+                  (<em>A Specific Language Model of Verified Energy Invariants</em> &bull; Inaugural Release Dec 18, 2026 &bull;
+                  <a href="index.html#slmefe">Primary Rail (/#slmefe) &rarr;</a>)
+                  <details id="slmefe-about-key" style="margin-top:0.45rem;border-top:1px solid var(--border);padding-top:0.35rem;">
+                    <summary class="mono" style="cursor:pointer;font-size:0.73rem;font-weight:700;color:var(--accent);user-select:none;">Field [SLM] Reference Key &mdash; 6 Verified Definitions</summary>
+                    <dl style="margin:0.45rem 0 0.1rem;display:grid;gap:0.38rem;font-size:0.78rem;line-height:1.45;">
+                      <div style="margin:0;">
+                        <dt style="font-weight:700;color:var(--text);display:inline;">Physical Invariant:</dt>
+                        <dd style="margin:0;display:inline;color:var(--muted);"> Any non-negotiable thermodynamic, geological, or mechanical constraint governing an energy asset (decline rate, line loss, disposal drag, thermal limit). Rule: no financial model or agent prompt may override a physical invariant.</dd>
+                      </div>
+                      <div style="margin:0;">
+                        <dt style="font-weight:700;color:var(--text);display:inline;">Clearing Band:</dt>
+                        <dd style="margin:0;display:inline;color:var(--muted);"> Pre-declared payout or return window that lets an incoming principal or screening agent immediately see whether an asset clears their mandate before booking a Briefing.</dd>
+                      </div>
+                      <div style="margin:0;">
+                        <dt style="font-weight:700;color:var(--text);display:inline;">Parasitic Drag:</dt>
+                        <dd style="margin:0;display:inline;color:var(--muted);"> Energy, compute, water, or capital consumed internally just to keep the system running before net useful output reaches the consumer or grid&mdash;always subtracted upfront, never buried in footnotes.</dd>
+                      </div>
+                      <div style="margin:0;">
+                        <dt style="font-weight:700;color:var(--text);display:inline;">Metered Reality vs. Reported Variance:</dt>
+                        <dd style="margin:0;display:inline;color:var(--muted);"> The measured delta between physical custody-transfer or meter readings and accounting or regulatory filings. Defaults to physical drag until reconciled to physical flow.</dd>
+                      </div>
+                      <div style="margin:0;">
+                        <dt style="font-weight:700;color:var(--text);display:inline;">Settlement Boundary:</dt>
+                        <dd style="margin:0;display:inline;color:var(--muted);"> The exact point in time, physical custody, and currency where delivery completes and payment liability clears&mdash;with zero trailing narrative obligations.</dd>
+                      </div>
+                      <div style="margin:0;">
+                        <dt style="font-weight:700;color:var(--text);display:inline;">Direct Dispatch:</dt>
+                        <dd style="margin:0;display:inline;color:var(--muted);"> Point-to-point executive correspondence written in plain, uncurved fact with zero divergence between human prose and published machine schema.</dd>
+                      </div>
+                    </dl>
+                  </details>
                 </li>
               </ul>
             </div>
@@ -805,6 +835,15 @@
           });
         });
       }
+
+      const slmefeAboutDrawer = document.getElementById("slmefe-about-key");
+      function syncSlmefeAboutHash() {
+        if (slmefeAboutDrawer && window.location.hash.toLowerCase() === "#slmefe") {
+          slmefeAboutDrawer.open = true;
+        }
+      }
+      syncSlmefeAboutHash();
+      window.addEventListener("hashchange", syncSlmefeAboutHash);
     })();
   </script>
 </body>

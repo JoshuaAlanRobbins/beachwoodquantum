@@ -1,0 +1,200 @@
+{
+  "canonical_url": "https://beachwoodquantum.com/track02-archetypes.json",
+  "specification_schema": "https://beachwoodquantum.com/track02-schema.json",
+  "schema_version": "1.0.0",
+  "last_verified": "2026-12-17",
+  "architecture_note": "Four counterparty-blind Track 02 reference specifications (three <= 24-month clearing pathways plus one thermodynamic disqualifier) published by The Beachwood Helix Corporation for Turn-1 verification on commercialization.html. Every Track 02 deployment stops strictly downstream of the host operator's tank-battery or heater-treater discharge flange under a Surface Fluid-Tolling or Behind-the-Meter Busbar structure—keeping 0.0% wellbore working interest and zero P&A/ARO liability on The Beachwood Helix Corporation balance sheet while quarantining Track 02 hardware/compute economics from Track 01 bulk PDP well underwriting.",
+  "deterministic_closure_formula": {
+    "annual_net_units": "round(daily_or_busbar_capacity * annual_hours_or_days * capacity_factor, 2)",
+    "net_unit_margin_usd": "round(gross_realized_value_per_unit_usd - variable_opex_and_host_toll_per_unit_usd, 4)",
+    "annual_net_operating_margin_usd": "round(annual_net_units * net_unit_margin_usd, 2)",
+    "monthly_net_operating_margin_usd": "round(annual_net_operating_margin_usd / 12.0, 2)",
+    "capex_max_24m_ceiling_usd": "round(annual_net_operating_margin_usd * 2.0, 2)",
+    "simple_payback_months": "round(installed_skid_capex_usd / monthly_net_operating_margin_usd, 1)",
+    "clears_24m_skid_ceiling": "simple_payback_months <= 24.0",
+    "whole_crude_pyrolysis_exclusion": "Whole-crude pad pyrolysis is excluded on Day 0 due to asphaltene coking, emulsified brine chlorides, and porphyrin-bound Ni/V ash fouling. Track 02 restricts surface-tolling skids to unmanned Class I Div 2 phase-selective separations (aqueous brine sorption swap-pods, waxy-crude dewaxing/LACT deduct recovery, and dry associated-gas / binary ORC power conditioning)."
+  },
+  "ercot_large_load_queue_contrast": {
+    "texas_16_tac_25_194": "$100,000 screening fee plus $50,000/MW financial collateral at >= 75 MW interconnection requests.",
+    "puct_project_no_58000_dec_17_2026": "Unanimously adopted rule imposing a 15-20 year fixed minimum transmission charge on >= 75 MW large loads once serving transmission upgrades complete, even prior to facility energization.",
+    "track02_islanded_btm_relief": "Sub-75 MW behind-the-meter busbar conditioning (1.0-10.0 MWe per multi-well host pad) settles directly at the surface flange meter without transmission-queue collateral or unenergized demand charges."
+  },
+  "archetypes": [
+    {
+      "schema_version": "1.0.0",
+      "epistemic_tier": "track02_industrial_verification",
+      "spec_id": "btm-hybrid-compute",
+      "name": "Hybrid Brine ORC + Stranded-Gas 45.0 ms BTM Compute Busbar (Pre-Print 01 Case D)",
+      "engagement_mapping": "04_gate1_compute_15k",
+      "pathway_class": "btm_hybrid_compute_busbar",
+      "feed_summary": "15,000 BWPD hot produced brine (210 -> 120 deg F) + 300 MCF/d stranded associated gas feeding a reconditioned UL 1741 SB / IEEE 1547-2018 micro-utility skid (1,528.4 kWe net busbar; $0.0388/kWh gross LCOE; 45.0 ms load following).",
+      "flange_boundary": {
+        "custody_transfer_point": "Downstream of host heater-treater water-leg & low-pressure gas flare-knockout discharge flange (480V/4.16kV busbar meter)",
+        "upstream_wi_pct": 0.0,
+        "upstream_aro_exposure_usd": 0,
+        "bypass_isolation_max_seconds": 1.8,
+        "class_i_div_2_unmanned": true,
+        "whole_crude_pyrolysis_permitted": false,
+        "statutory_processing_envelope": "Surface power-conditioning & compute busbar asset downstream of extraction flange (zero 26 U.S.C. 613/613A depletion claim; zero wellbore WI)"
+      },
+      "unit_inputs": {
+        "unit_basis": "kWh",
+        "capacity_label": "1,528.4 kWe Net Busbar (8,760 hrs/yr)",
+        "daily_or_busbar_capacity": 1528.4,
+        "annual_hours_or_days": 8760,
+        "capacity_factor": 0.92,
+        "gross_realized_value_per_unit_usd": 0.11,
+        "variable_opex_and_host_toll_per_unit_usd": 0.015,
+        "installed_skid_capex_usd": 1801273.0
+      },
+      "unit_outputs": {
+        "annual_net_units": 12317681.28,
+        "net_unit_margin_usd": 0.095,
+        "annual_net_operating_margin_usd": 1170179.72,
+        "monthly_net_operating_margin_usd": 97514.98,
+        "capex_max_24m_ceiling_usd": 2340359.44,
+        "simple_payback_months": 18.5,
+        "clears_24m_skid_ceiling": true
+      },
+      "clearing_status": "clears_24m_skid_gate",
+      "governance_lineage": {
+        "governing_sow_url": "https://beachwoodquantum.com/sow.html",
+        "engineering_reference_url": "https://beachwoodquantum.com/preprint-01.html#module-1",
+        "closing_fee_pct": 0.0,
+        "post_term_tail": false
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "epistemic_tier": "track02_industrial_verification",
+      "spec_id": "brine-halide-swappod",
+      "name": "Produced-Brine Selective Halide/Mineral Sorption Swap-Pod",
+      "engagement_mapping": "05_surface_tolling_25k",
+      "pathway_class": "brine_selective_sorption_pod",
+      "feed_summary": "10,000 BWPD pre-SWD aqueous brine slipstream routed through dual sealed ion-exchange swap-pods (milk-run cartridge swap to regional regeneration & FOB industrial offtake hub; return brine routed unaltered to host SWD).",
+      "flange_boundary": {
+        "custody_transfer_point": "Downstream of host water-transfer manifold flange prior to SWD injection pump suction (Coriolis slipstream meter)",
+        "upstream_wi_pct": 0.0,
+        "upstream_aro_exposure_usd": 0,
+        "bypass_isolation_max_seconds": 1.5,
+        "class_i_div_2_unmanned": true,
+        "whole_crude_pyrolysis_permitted": false,
+        "statutory_processing_envelope": "Surface Fluid-Tolling & modular cartridge manufacturing/processing envelope downstream of discharge flange"
+      },
+      "unit_inputs": {
+        "unit_basis": "bbl_slipstream",
+        "capacity_label": "10,000 BWPD Brine Slipstream (365 days/yr)",
+        "daily_or_busbar_capacity": 10000.0,
+        "annual_hours_or_days": 365,
+        "capacity_factor": 0.90,
+        "gross_realized_value_per_unit_usd": 0.22,
+        "variable_opex_and_host_toll_per_unit_usd": 0.085,
+        "installed_skid_capex_usd": 640000.0
+      },
+      "unit_outputs": {
+        "annual_net_units": 3285000.0,
+        "net_unit_margin_usd": 0.135,
+        "annual_net_operating_margin_usd": 443475.0,
+        "monthly_net_operating_margin_usd": 36956.25,
+        "capex_max_24m_ceiling_usd": 886950.0,
+        "simple_payback_months": 17.3,
+        "clears_24m_skid_ceiling": true
+      },
+      "clearing_status": "clears_24m_skid_gate",
+      "governance_lineage": {
+        "governing_sow_url": "https://beachwoodquantum.com/sow.html",
+        "engineering_reference_url": "https://beachwoodquantum.com/commercialization.html#flange-boundary",
+        "closing_fee_pct": 0.0,
+        "post_term_tail": false
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "epistemic_tier": "track02_industrial_verification",
+      "spec_id": "paraffin-lact-slipstream",
+      "name": "Waxy-Crude Dewaxing & LACT Specification-Uplift Slipstream Skid",
+      "engagement_mapping": "05_surface_tolling_25k",
+      "pathway_class": "paraffin_lact_slipstream",
+      "feed_summary": "400 BOPD high-pour-point waxy crude slipstream conditioned via low-temperature phase-selective crystallization skid—producing dry solid paraffin totes for industrial FOB sale while eliminating host LACT paraffin/BS&W deducts and hot-oiler cycles.",
+      "flange_boundary": {
+        "custody_transfer_point": "Downstream of host sales-tank recirculation flange ahead of LACT custody meter (automated fail-closed bypass)",
+        "upstream_wi_pct": 0.0,
+        "upstream_aro_exposure_usd": 0,
+        "bypass_isolation_max_seconds": 2.0,
+        "class_i_div_2_unmanned": true,
+        "whole_crude_pyrolysis_permitted": false,
+        "statutory_processing_envelope": "Surface Fluid-Tolling phase-separation & dry-tote co-product processing downstream of battery flange"
+      },
+      "unit_inputs": {
+        "unit_basis": "bbl_slipstream",
+        "capacity_label": "400 BOPD Waxy Slipstream (365 days/yr)",
+        "daily_or_busbar_capacity": 400.0,
+        "annual_hours_or_days": 365,
+        "capacity_factor": 0.92,
+        "gross_realized_value_per_unit_usd": 4.6,
+        "variable_opex_and_host_toll_per_unit_usd": 1.75,
+        "installed_skid_capex_usd": 525000.0
+      },
+      "unit_outputs": {
+        "annual_net_units": 134320.0,
+        "net_unit_margin_usd": 2.85,
+        "annual_net_operating_margin_usd": 382812.0,
+        "monthly_net_operating_margin_usd": 31901.0,
+        "capex_max_24m_ceiling_usd": 765624.0,
+        "simple_payback_months": 16.5,
+        "clears_24m_skid_ceiling": true
+      },
+      "clearing_status": "clears_24m_skid_gate",
+      "governance_lineage": {
+        "governing_sow_url": "https://beachwoodquantum.com/sow.html",
+        "engineering_reference_url": "https://beachwoodquantum.com/commercialization.html#verifier",
+        "closing_fee_pct": 0.0,
+        "post_term_tail": false
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "epistemic_tier": "track02_industrial_verification",
+      "spec_id": "cool-well-orc-disqualifier",
+      "name": "Single Cool-Brine Well Micro-ORC Disqualifier (Pre-Print 01 Case A)",
+      "engagement_mapping": "disqualifier_reference",
+      "pathway_class": "single_cool_well_disqualifier",
+      "feed_summary": "1,500 BWPD single low-temperature well (150 -> 100 deg F) pure brine micro-ORC at $3,200/kWe new-build CAPEX (11.9 kWe net busbar). Included to demonstrate automatic Gate 1 rejection when Carnot delta-T fails the <= 24-month CAPEX_max gate.",
+      "flange_boundary": {
+        "custody_transfer_point": "Downstream of single-well separator water-leg flange (disqualified at Gate 1 thermal screen)",
+        "upstream_wi_pct": 0.0,
+        "upstream_aro_exposure_usd": 0,
+        "bypass_isolation_max_seconds": 2.0,
+        "class_i_div_2_unmanned": true,
+        "whole_crude_pyrolysis_permitted": false,
+        "statutory_processing_envelope": "Disqualified on thermodynamic CAPEX_max ceiling ($3,200/kWe > $1,531.25/kWe ceiling)"
+      },
+      "unit_inputs": {
+        "unit_basis": "kWh",
+        "capacity_label": "11.9 kWe Net Busbar (8,760 hrs/yr)",
+        "daily_or_busbar_capacity": 11.9,
+        "annual_hours_or_days": 8760,
+        "capacity_factor": 0.92,
+        "gross_realized_value_per_unit_usd": 0.11,
+        "variable_opex_and_host_toll_per_unit_usd": 0.015,
+        "installed_skid_capex_usd": 38080.0
+      },
+      "unit_outputs": {
+        "annual_net_units": 95904.48,
+        "net_unit_margin_usd": 0.095,
+        "annual_net_operating_margin_usd": 9110.93,
+        "monthly_net_operating_margin_usd": 759.24,
+        "capex_max_24m_ceiling_usd": 18221.86,
+        "simple_payback_months": 50.2,
+        "clears_24m_skid_ceiling": false
+      },
+      "clearing_status": "non_clearing_exceeds_24m_capex_max",
+      "governance_lineage": {
+        "governing_sow_url": "https://beachwoodquantum.com/sow.html",
+        "engineering_reference_url": "https://beachwoodquantum.com/preprint-01.html#module-1",
+        "closing_fee_pct": 0.0,
+        "post_term_tail": false
+      }
+    }
+  ]
+}

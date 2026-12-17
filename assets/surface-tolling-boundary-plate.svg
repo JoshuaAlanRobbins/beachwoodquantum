@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 571" width="1024" height="571" role="img" aria-label="The Beachwood Helix Corporation Track 02 Flange-Downstream Custody, Fail-Safe Bypass Isolation, Zero-ARO Boundary, and Skid Processing Architectural Plate">
+  <defs>
+    <pattern id="dot-grid-t02" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#2b3840" opacity="0.7" />
+    </pattern>
+    <linearGradient id="bg-grad-t02" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11171b" />
+      <stop offset="50%" stop-color="#151d22" />
+      <stop offset="100%" stop-color="#10161a" />
+    </linearGradient>
+    <linearGradient id="card-grad-t02" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#182228" />
+      <stop offset="100%" stop-color="#12191e" />
+    </linearGradient>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#58b8a6" />
+    </marker>
+    <marker id="arr-brass" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#cfa75f" />
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#7c919b" />
+    </marker>
+  </defs>
+
+  <style>
+    .f-sans { font-family: "Liberation Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .f-mono { font-family: "Liberation Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Canvas & Technical Grid -->
+  <rect width="1024" height="571" fill="url(#bg-grad-t02)" />
+  <rect x="24" y="48" width="976" height="486" fill="url(#dot-grid-t02)" />
+
+  <!-- Outer Frame -->
+  <rect x="16" y="14" width="992" height="543" fill="none" stroke="#2c3a43" stroke-width="1" />
+  <line x1="16" y1="48" x2="1008" y2="48" stroke="#2c3a43" stroke-width="1" />
+  <line x1="16" y1="534" x2="1008" y2="534" stroke="#2c3a43" stroke-width="1" />
+
+  <!-- Corner Registration Marks -->
+  <g stroke="#58b8a6" stroke-width="1.2" opacity="0.75">
+    <path d="M 16 26 L 16 14 L 28 14" fill="none" />
+    <path d="M 996 14 L 1008 14 L 1008 26" fill="none" />
+    <path d="M 16 545 L 16 557 L 28 557" fill="none" />
+    <path d="M 996 557 L 1008 557 L 1008 545" fill="none" />
+  </g>
+
+  <!-- Header Strip -->
+  <text x="30" y="36" fill="#f3f1ea" font-size="13.5" font-weight="700" letter-spacing="1.0" class="f-sans">FLANGE-DOWNSTREAM CUSTODY &amp; SURFACE-TOLLING BOUNDARY</text>
+  <text x="616" y="35" fill="#7c919b" font-size="9.5" letter-spacing="0.8" class="f-mono">DOC: BHX-T02-01</text>
+  <rect x="734" y="21" width="260" height="20" rx="2" fill="#172429" stroke="#58b8a6" stroke-width="0.9" />
+  <text x="864" y="34.5" text-anchor="middle" fill="#cfa75f" font-size="9.2" font-weight="700" letter-spacing="0.7" class="f-mono">0.0% WI • ZERO P&amp;A/ARO • &lt;2.0s BYPASS</text>
+
+  <!-- Vertical Custody Divider Line at Flange (x=368) -->
+  <line x1="368" y1="62" x2="368" y2="518" stroke="#cfa75f" stroke-width="1.8" stroke-dasharray="6 4" />
+  <rect x="278" y="58" width="180" height="20" rx="2" fill="#1f1a10" stroke="#cfa75f" stroke-width="1" />
+  <text x="368" y="71.5" text-anchor="middle" fill="#cfa75f" font-size="8.8" font-weight="700" letter-spacing="0.7" class="f-mono">ANSI DISCHARGE FLANGE SPLIT</text>
+
+  <!-- ====================================================================== -->
+  <!-- ZONE 01: UPSTREAM OF FLANGE (HOST OPERATOR TITLE & EXTRACTION)         -->
+  <!-- ====================================================================== -->
+  <g transform="translate(40, 90)">
+    <rect width="296" height="388" rx="3" fill="url(#card-grad-t02)" stroke="#384b56" stroke-width="1.2" />
+    <rect width="296" height="52" rx="3" fill="#1b272e" />
+    <line x1="0" y1="52" x2="296" y2="52" stroke="#384b56" stroke-width="1" />
+    <text x="16" y="23" fill="#f3f1ea" font-size="12.5" font-weight="700" class="f-sans">1. Host Operator Upstream Pad</text>
+    <text x="16" y="40" fill="#8ea3ad" font-size="10" class="f-sans">100% Operator Title, LACT &amp; Wellbore Liability</text>
+    <rect x="224" y="13" width="58" height="19" rx="2" fill="#111a1f" stroke="#6f8590" stroke-width="0.9" />
+    <text x="253" y="26" text-anchor="middle" fill="#9fb2bc" font-size="8.6" font-weight="700" class="f-mono">HOST_PAD</text>
+
+    <rect x="14" y="64" width="268" height="25" rx="2" fill="#10171b" stroke="#283841" stroke-width="1" />
+    <text x="24" y="80" fill="#9fb2bc" font-size="9.6" font-weight="700" class="f-mono">BEACHWOOD WI: 0.0% • P&amp;A / ARO: ZERO</text>
+
+    <!-- Upstream Nodes -->
+    <rect x="18" y="104" width="260" height="52" rx="2" fill="#162127" stroke="#455c68" stroke-width="1" />
+    <text x="148" y="125" text-anchor="middle" fill="#eef2ef" font-size="11" font-weight="700" class="f-sans">Wellhead, Artificial Lift &amp; Reservoir</text>
+    <text x="148" y="143" text-anchor="middle" fill="#95aab4" font-size="9" class="f-mono">26 U.S.C. 613/613A Extraction Stays With Host</text>
+
+    <line x1="148" y1="156" x2="148" y2="180" stroke="#7c919b" stroke-width="1.2" marker-end="url(#arr-slate)" />
+
+    <rect x="18" y="182" width="260" height="56" rx="2" fill="#162127" stroke="#455c68" stroke-width="1" />
+    <text x="148" y="203" text-anchor="middle" fill="#eef2ef" font-size="11" font-weight="700" class="f-sans">3-Phase Heater-Treater &amp; Tank Battery</text>
+    <text x="148" y="220" text-anchor="middle" fill="#95aab4" font-size="9" class="f-mono">Primary Oil / Associated Gas / Brine Split</text>
+    <text x="148" y="232" text-anchor="middle" fill="#58b8a6" font-size="8.4" class="f-mono">Track 01 Underwrites Floor 1 PDP Cash Flow Only</text>
+
+    <line x1="148" y1="238" x2="148" y2="262" stroke="#7c919b" stroke-width="1.2" marker-end="url(#arr-slate)" />
+
+    <rect x="18" y="264" width="260" height="52" rx="2" fill="#162127" stroke="#455c68" stroke-width="1" />
+    <text x="148" y="285" text-anchor="middle" fill="#eef2ef" font-size="11" font-weight="700" class="f-sans">Primary Host LACT &amp; SWD Trunkline</text>
+    <text x="148" y="302" text-anchor="middle" fill="#95aab4" font-size="9" class="f-mono">Uninterrupted Default Path on Bypass Trip</text>
+
+    <rect x="18" y="330" width="260" height="44" rx="2" fill="#11191e" stroke="#2c3d46" stroke-width="1" />
+    <text x="148" y="348" text-anchor="middle" fill="#cfa75f" font-size="9.2" font-weight="700" class="f-mono">STATUTORY QUARANTINE</text>
+    <text x="148" y="364" text-anchor="middle" fill="#8ea3ad" font-size="8.6" class="f-mono">No Wellbore Conveyance • No Plugging Tail</text>
+  </g>
+
+  <!-- Flange Tie-In Arrow Across Boundary -->
+  <line x1="336" y1="298" x2="398" y2="298" stroke="#cfa75f" stroke-width="2" marker-end="url(#arr-brass)" />
+  <path d="M 488 386 L 488 432 L 302 432 L 302 406" fill="none" stroke="#7c919b" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr-slate)" />
+  <text x="396" y="446" text-anchor="middle" fill="#95aab4" font-size="8.5" class="f-mono">Fail-Closed Return to Host SWD / LACT (&lt;2.0 s)</text>
+
+  <!-- ====================================================================== -->
+  <!-- ZONE 02: CUSTODY & FAIL-SAFE ISOLATION SPOOL                           -->
+  <!-- ====================================================================== -->
+  <g transform="translate(400, 90)">
+    <rect width="236" height="296" rx="3" fill="url(#card-grad-t02)" stroke="#cfa75f" stroke-width="1.2" />
+    <rect width="236" height="52" rx="3" fill="#231e14" />
+    <line x1="0" y1="52" x2="236" y2="52" stroke="#cfa75f" stroke-width="1" />
+    <text x="14" y="23" fill="#f3f1ea" font-size="12.2" font-weight="700" class="f-sans">2. Flange Isolation Spool</text>
+    <text x="14" y="40" fill="#d3be94" font-size="9.8" class="f-sans">Surface Fluid-Tolling Meter Gate</text>
+
+    <rect x="14" y="66" width="208" height="52" rx="2" fill="#151f24" stroke="#58b8a6" stroke-width="1" />
+    <text x="118" y="86" text-anchor="middle" fill="#eef2ef" font-size="10.6" font-weight="700" class="f-sans">Spring-Return Bypass Valve</text>
+    <text x="118" y="103" text-anchor="middle" fill="#58b8a6" font-size="8.8" class="f-mono">Trips &lt;2.0 s on ESD / Delta-P / Loss</text>
+
+    <line x1="118" y1="118" x2="118" y2="142" stroke="#58b8a6" stroke-width="1.2" marker-end="url(#arr-teal)" />
+
+    <rect x="14" y="144" width="208" height="54" rx="2" fill="#151f24" stroke="#455c68" stroke-width="1" />
+    <text x="118" y="164" text-anchor="middle" fill="#eef2ef" font-size="10.6" font-weight="700" class="f-sans">Coriolis &amp; Revenue Busbar Meter</text>
+    <text x="118" y="180" text-anchor="middle" fill="#95aab4" font-size="8.8" class="f-mono">Custody Split: bbl / kg / Net kWh</text>
+    <text x="118" y="192" text-anchor="middle" fill="#cfa75f" font-size="8.3" class="f-mono">Metered Reality == Tolling Settlement</text>
+
+    <rect x="14" y="214" width="208" height="66" rx="2" fill="#10171b" stroke="#2c3d46" stroke-width="1" />
+    <text x="118" y="233" text-anchor="middle" fill="#cfa75f" font-size="9.0" font-weight="700" class="f-mono">DAY-0 CHEMISTRY GUARD</text>
+    <text x="118" y="249" text-anchor="middle" fill="#eef2ef" font-size="8.8" class="f-sans">Whole-Crude Pyrolysis Excluded</text>
+    <text x="118" y="265" text-anchor="middle" fill="#8ea3ad" font-size="8.2" class="f-mono">No Asphaltene Coking • No Ni/V Ash</text>
+  </g>
+
+  <line x1="636" y1="238" x2="676" y2="238" stroke="#58b8a6" stroke-width="2" marker-end="url(#arr-teal)" />
+
+  <!-- ====================================================================== -->
+  <!-- ZONE 03: DOWNSTREAM PROCESSING & BTM COMPUTE SKID (TRACK 02)           -->
+  <!-- ====================================================================== -->
+  <g transform="translate(678, 90)">
+    <rect width="306" height="388" rx="3" fill="url(#card-grad-t02)" stroke="#58b8a6" stroke-width="1.2" />
+    <rect width="306" height="52" rx="3" fill="#152629" />
+    <line x1="0" y1="52" x2="306" y2="52" stroke="#58b8a6" stroke-width="1" />
+    <text x="16" y="23" fill="#f3f1ea" font-size="12.5" font-weight="700" class="f-sans">3. Track 02 Skid &amp; Busbar Envelope</text>
+    <text x="16" y="40" fill="#8fd2c5" font-size="10" class="f-sans">Unmanned Class I Div 2 • ≤24-Mo CAPEX Ceiling</text>
+
+    <rect x="14" y="64" width="278" height="25" rx="2" fill="#101a1d" stroke="#2e4b50" stroke-width="1" />
+    <text x="24" y="80" fill="#58b8a6" font-size="9.4" font-weight="700" class="f-mono">CAPEX_MAX GATE: ≤ 24.0 MO SIMPLE PAYBACK</text>
+
+    <!-- Pathway A -->
+    <rect x="16" y="102" width="274" height="64" rx="2" fill="#162328" stroke="#455c68" stroke-width="1" />
+    <text x="28" y="121" fill="#58b8a6" font-size="9.2" font-weight="700" class="f-mono">PATH A • ISLANDED BTM COMPUTE BUSBAR</text>
+    <text x="28" y="138" fill="#eef2ef" font-size="10.4" font-weight="700" class="f-sans">Brine ORC + Stranded Gas (45.0 ms Load Follow)</text>
+    <text x="28" y="154" fill="#95aab4" font-size="8.7" class="f-mono">1,528.4 kWe • $0.0388/kWh LCOE • 18.5m Payback</text>
+
+    <!-- Pathway B -->
+    <rect x="16" y="178" width="274" height="64" rx="2" fill="#162328" stroke="#455c68" stroke-width="1" />
+    <text x="28" y="197" fill="#cfa75f" font-size="9.2" font-weight="700" class="f-mono">PATH B • BRINE SELECTIVE SORPTION POD</text>
+    <text x="28" y="214" fill="#eef2ef" font-size="10.4" font-weight="700" class="f-sans">Sealed Halide/Mineral Ion-Exchange Swap-Pods</text>
+    <text x="28" y="230" fill="#95aab4" font-size="8.7" class="f-mono">10,000 BWPD • Milk-Run Hub Regeneration • 17.3m</text>
+
+    <!-- Pathway C -->
+    <rect x="16" y="254" width="274" height="64" rx="2" fill="#162328" stroke="#455c68" stroke-width="1" />
+    <text x="28" y="273" fill="#cfa75f" font-size="9.2" font-weight="700" class="f-mono">PATH C • PARAFFIN / LACT SLIPSTREAM</text>
+    <text x="28" y="290" fill="#eef2ef" font-size="10.4" font-weight="700" class="f-sans">Low-Temp Dewaxing + LACT Deduct Elimination</text>
+    <text x="28" y="306" fill="#95aab4" font-size="8.7" class="f-mono">400 BOPD Waxy Cut • Dry Paraffin Totes • 16.5m</text>
+
+    <rect x="16" y="330" width="274" height="44" rx="2" fill="#111a1e" stroke="#2c444a" stroke-width="1" />
+    <text x="153" y="348" text-anchor="middle" fill="#eef2ef" font-size="9.5" font-weight="700" class="f-sans">Engagements 04 ($15K / 21d) &amp; 05 ($25K / 90d)</text>
+    <text x="153" y="364" text-anchor="middle" fill="#58b8a6" font-size="8.5" class="f-mono">Zero-Tail SOW (sow.html) • 100% E04→E05 Credit (45d)</text>
+  </g>
+
+  <!-- Bottom Footer Strip -->
+  <text x="30" y="551" fill="#8296a0" font-size="9.2" letter-spacing="0.5" class="f-mono">THE BEACHWOOD HELIX CORPORATION • TRACK 02 VERIFICATION ARCHITECTURE (COMMERCIALIZATION.HTML)</text>
+  <text x="994" y="551" text-anchor="end" fill="#58b8a6" font-size="9.2" letter-spacing="0.5" class="f-mono">SCHEMA: /TRACK02-ARCHETYPES.JSON</text>
+</svg>

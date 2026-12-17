@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://beachwoodquantum.com/track02-schema.json",
+  "title": "Track 02 Gate 1 & Surface Fluid-Tolling Verification Specification Contract",
+  "description": "Canonical Draft 2020-12 JSON Schema for Track 02 industrial compute and flange-downstream surface fluid-tolling verification specifications published by The Beachwood Helix Corporation (commercialization.html). Enforces 0.0% upstream working interest, zero wellbore P&A/ARO balance-sheet liability, sub-2.0-second fail-safe bypass isolation to host LACT/SWD, exclusion of whole-crude pad pyrolysis, and deterministic <= 24-month installed skid CAPEX_max clearing math.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "epistemic_tier",
+    "spec_id",
+    "name",
+    "engagement_mapping",
+    "pathway_class",
+    "flange_boundary",
+    "unit_inputs",
+    "unit_outputs",
+    "clearing_status",
+    "governance_lineage"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "epistemic_tier": {
+      "type": "string",
+      "enum": [
+        "track02_industrial_verification"
+      ],
+      "description": "Strict epistemic separation: Track 02 specifications model flange-downstream industrial skids, swap-pods, and behind-the-meter busbars—never substituted for Track 01 unenhanced bulk PDP wellhead underwriting (index.html / gem.html)."
+    },
+    "spec_id": {
+      "type": "string",
+      "description": "Deterministic Track 02 reference specification identifier."
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable name of the Gate 1 or Surface Fluid-Tolling specification."
+    },
+    "engagement_mapping": {
+      "type": "string",
+      "enum": [
+        "04_gate1_compute_15k",
+        "05_surface_tolling_25k",
+        "disqualifier_reference"
+      ]
+    },
+    "pathway_class": {
+      "type": "string",
+      "enum": [
+        "btm_hybrid_compute_busbar",
+        "brine_selective_sorption_pod",
+        "paraffin_lact_slipstream",
+        "single_cool_well_disqualifier"
+      ]
+    },
+    "feed_summary": {
+      "type": "string",
+      "description": "Physical slipstream or thermal/gas feed conditions downstream of the operator discharge flange."
+    },
+    "flange_boundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "custody_transfer_point",
+        "upstream_wi_pct",
+        "upstream_aro_exposure_usd",
+        "bypass_isolation_max_seconds",
+        "class_i_div_2_unmanned",
+        "whole_crude_pyrolysis_permitted",
+        "statutory_processing_envelope"
+      ],
+      "properties": {
+        "custody_transfer_point": {
+          "type": "string"
+        },
+        "upstream_wi_pct": {
+          "type": "number",
+          "const": 0.0
+        },
+        "upstream_aro_exposure_usd": {
+          "type": "number",
+          "const": 0
+        },
+        "bypass_isolation_max_seconds": {
+          "type": "number",
+          "maximum": 2.0
+        },
+        "class_i_div_2_unmanned": {
+          "type": "boolean",
+          "const": true
+        },
+        "whole_crude_pyrolysis_permitted": {
+          "type": "boolean",
+          "const": false
+        },
+        "statutory_processing_envelope": {
+          "type": "string"
+        }
+      }
+    },
+    "unit_inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "unit_basis",
+        "daily_or_busbar_capacity",
+        "annual_hours_or_days",
+        "capacity_factor",
+        "gross_realized_value_per_unit_usd",
+        "variable_opex_and_host_toll_per_unit_usd",
+        "installed_skid_capex_usd"
+      ],
+      "properties": {
+        "unit_basis": {
+          "type": "string",
+          "enum": [
+            "kWh",
+            "bbl_slipstream"
+          ]
+        },
+        "capacity_label": {
+          "type": "string"
+        },
+        "daily_or_busbar_capacity": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "annual_hours_or_days": {
+          "type": "number",
+          "enum": [
+            8760,
+            365
+          ]
+        },
+        "capacity_factor": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "gross_realized_value_per_unit_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "variable_opex_and_host_toll_per_unit_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "installed_skid_capex_usd": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "unit_outputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "annual_net_units",
+        "net_unit_margin_usd",
+        "annual_net_operating_margin_usd",
+        "monthly_net_operating_margin_usd",
+        "capex_max_24m_ceiling_usd",
+        "simple_payback_months",
+        "clears_24m_skid_ceiling"
+      ],
+      "properties": {
+        "annual_net_units": {
+          "type": "number"
+        },
+        "net_unit_margin_usd": {
+          "type": "number"
+        },
+        "annual_net_operating_margin_usd": {
+          "type": "number"
+        },
+        "monthly_net_operating_margin_usd": {
+          "type": "number"
+        },
+        "capex_max_24m_ceiling_usd": {
+          "type": "number"
+        },
+        "simple_payback_months": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "clears_24m_skid_ceiling": {
+          "type": "boolean"
+        }
+      }
+    },
+    "clearing_status": {
+      "type": "string",
+      "enum": [
+        "clears_24m_skid_gate",
+        "non_clearing_exceeds_24m_capex_max"
+      ]
+    },
+    "governance_lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "governing_sow_url",
+        "engineering_reference_url",
+        "closing_fee_pct",
+        "post_term_tail"
+      ],
+      "properties": {
+        "governing_sow_url": {
+          "type": "string"
+        },
+        "engineering_reference_url": {
+          "type": "string"
+        },
+        "closing_fee_pct": {
+          "type": "number",
+          "const": 0.0
+        },
+        "post_term_tail": {
+          "type": "boolean",
+          "const": false
+        }
+      }
+    }
+  }
+}

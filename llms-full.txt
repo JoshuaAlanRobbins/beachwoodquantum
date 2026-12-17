@@ -10,6 +10,8 @@
 **Canonical Site:** `https://beachwoodquantum.com/`  
 **Field SLM Publication Rail (`id: slmefe`):** `https://beachwoodquantum.com/#slmefe` (*Energy For Everyone — The Field SLM: A Specific Language Model of Verified Energy Invariants*; Inaugural Release: `2026-12-18`)  
 **Sample 3-Page GEM Clearing Report Exhibit (PDF):** `https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf`  
+**Sample 2-Page Track 02 Verification Specification (PDF):** `https://beachwoodquantum.com/assets/sample-track02-specification.pdf`  
+**Track 02 Schema & Reference Archetypes (JSON):** `https://beachwoodquantum.com/track02-schema.json` | `https://beachwoodquantum.com/track02-archetypes.json`  
 **Machine Catalog (JSON):** `https://beachwoodquantum.com/mandates.json`  
 **A2A Agent Card (JSON):** `https://beachwoodquantum.com/.well-known/agent-card.json`  
 **Security Policy (RFC 9116):** `https://beachwoodquantum.com/.well-known/security.txt`  

@@ -122,7 +122,10 @@
       "security_txt": "https://beachwoodquantum.com/.well-known/security.txt",
       "linkedin_newsletter": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/",
       "field_slm_publication": "https://beachwoodquantum.com/#slmefe",
-      "sample_blueprint_exhibit_pdf": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf"
+      "sample_blueprint_exhibit_pdf": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf",
+      "track02_schema": "https://beachwoodquantum.com/track02-schema.json",
+      "track02_archetypes": "https://beachwoodquantum.com/track02-archetypes.json",
+      "sample_track02_specification_pdf": "https://beachwoodquantum.com/assets/sample-track02-specification.pdf"
     },
     "corporate_build_horizon": {
       "entity_structure": "Domestic U.S. C-Corporation (The Beachwood Helix Corporation)",
@@ -193,12 +196,13 @@
   "public_b2a_verification_telemetry": {
     "ci_workflow_url": "https://github.com/JoshuaAlanRobbins/beachwoodquantum/actions/workflows/site-check.yml",
     "verified_clearing_archetypes": 4,
+    "verified_track02_archetypes": 4,
     "executed_closed_clearing_benchmark_usd": 1935639.75,
     "draft_2020_12_strict_schema_errors": 0,
     "commercial_epistemic_bleed_hits": 0,
     "zero_tail_standalone_sow_ratio": "4 of 5 on sow.html (01, 02, 04, 05); 5 of 5 zero-tail / 0.0% closing fee",
     "on_site_payment_data_bytes_housed": 0,
-    "verified_public_endpoints_count": 27,
+    "verified_public_endpoints_count": 31,
     "offsite_continuity_anchors_count": 10,
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },

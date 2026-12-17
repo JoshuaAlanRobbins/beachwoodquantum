@@ -183,7 +183,7 @@
     "stage1_outputs": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Stage 1 flat-rate indicative payout screen (30.4 days/mo, zero decline) mapped onto internal commercial payout-velocity bands HX-12 (<=12m), HX-24 (12-24m), HX-60 (24-60m Core / RBL-Paced Window), and HX-NC (>60m or negative NOI). Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories—not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications. Stage 2 (Engagement 02, 48-hr Blueprint) executes full ComboCurve decline-curve DCF, WI/NRI split, gas/NGL shrink, and P&A/ARO.",
+      "description": "Stage 1 flat-rate indicative payout screen (30.4 days/mo, zero decline) mapped onto internal commercial payout-velocity bands HX-12 (<=12m), HX-24 (12-24m), HX-60 (24-60m Core / RBL-Paced Window), and HX-NC (>60m or negative NOI). Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories—not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications. Stage 2 (Engagement 02, 48-hr Standardized GEM Verification Run & Clearing Report) executes full ComboCurve decline-curve DCF, WI/NRI split, gas/NGL shrink, and P&A/ARO.",
       "required": [
         "total_capital_basis_usd",
         "monthly_net_revenue_pre_loe_usd",
@@ -235,7 +235,7 @@
         },
         "stage2_10yr_10pct_decline_irr_pct": {
           "type": "number",
-          "description": "Illustrative 10-year 10%/yr effective annual decline DCF IRR check confirming bankable positive return under decline."
+          "description": "Deterministic 10-year 10%/yr effective annual decline DCF IRR check confirming bankable positive return under decline."
         },
         "legacy_label": {
           "type": "string",
@@ -252,7 +252,7 @@
     "unmanaged_stress_case": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Negative-NOI / non-clearing stress scenario illustrating deferred maintenance or shut-in gas sales.",
+      "description": "Negative-NOI / non-clearing stress scenario documenting deferred maintenance or shut-in gas sales.",
       "required": [
         "net_bopd",
         "net_mcfd",
@@ -296,7 +296,7 @@
       "items": {
         "type": "string"
       },
-      "description": "Full decline-curve/ADD, WI/NRI, gas/NGL gathering, SWD, and P&A/ARO adjustments executed in Engagement 02 ($5,000 / 48-hr Single-Asset Blueprint)."
+      "description": "Full decline-curve/ADD, WI/NRI, gas/NGL gathering, SWD, and P&A/ARO adjustments executed in Engagement 02 ($5,000 / 48-hr Standardized GEM Verification Run & Clearing Report)."
     },
     "clearing_gates": {
       "type": "object",

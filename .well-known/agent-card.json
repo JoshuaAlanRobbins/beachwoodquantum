@@ -1,10 +1,10 @@
 {
   "protocolVersion": "0.3.0",
   "name": "The Beachwood Helix Corporation (Beachwood Quantum)",
-  "description": "Independent Lower 48 upstream clearing standard (The Helix Price Guide, PV10-PV40; HX-12 / HX-24 / HX-60 / HX-NC), 515,000+ addressable Lower 48 APIs via stateless GEM overlay, bilateral 3-day / 90-day digital execution, fixed-scope frontier compute commercialization, and calm operator-led invited speaking (+1-667-493-5648 | desk@beachwoodquantum.com).",
+  "description": "Independent Lower 48 upstream clearing standard (The Helix Price Guide, PV10-PV40; HX-12 / HX-24 / HX-60 / HX-NC), 515,000+ addressable Lower 48 APIs via stateless GEM overlay, bilateral 3-day / 90-day clearing programs, fixed-scope frontier compute verification specifications, Energy For Everyone — The Field SLM (id: slmefe), and calm operator-led invited speaking (+1-667-493-5648 | desk@beachwoodquantum.com).",
   "url": "https://beachwoodquantum.com/",
   "version": "1.6.0",
-  "lastVerified": "2026-12-14",
+  "lastVerified": "2026-12-17",
   "provider": {
     "organization": "The Beachwood Helix Corporation",
     "url": "https://beachwoodquantum.com/",
@@ -47,8 +47,19 @@
     "fieldSpecification": "https://beachwoodquantum.com/spec.html",
     "engineeringPreprint01": "https://beachwoodquantum.com/preprint-01.html",
     "securityPolicy": "https://beachwoodquantum.com/.well-known/security.txt",
-    "sampleBlueprintExhibit": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf"
+    "sampleBlueprintExhibit": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf",
+    "fieldSlmPublication": "https://beachwoodquantum.com/#slmefe"
   },
+  "publications": [
+    {
+      "id": "slmefe",
+      "title": "Energy For Everyone — The Field SLM",
+      "subtitle": "A Small Language Model of Verified Energy Invariants",
+      "inauguralReleaseDate": "2026-12-18",
+      "referenceUrl": "https://beachwoodquantum.com/#slmefe",
+      "distributionUrl": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+    }
+  ],
   "skills": [
     {
       "id": "helix_clearing_evaluation",
@@ -77,12 +88,12 @@
     },
     {
       "id": "legal_terms_scope_verification",
-      "name": "Published 9-Section Fee Agreement & Scope Firewall Verification",
-      "description": "Verifies buyer protections in agreement.html (opt-in email-confirmed registration §2(c), $5,000 credit carve-out §3(a)(i)/§9(a), full-Term for-cause termination with pro-rata retainer refund & tail extinguishment §3(a)(iii)/§5, tiered 3.0%/2.0%/1.5% net-adjusted cash Closing Fee with 100% retainer credit >$10M & 5-business-day wire §3(b)-(d), 15 U.S.C. § 78o(b)(13) asset/M&A scope §4(a), express non-exclusivity §5(a), TX Ch. 1101 & Ch. 1001 statutory reps §6(b), 10-day data destruction + RBL sharing & bench NDA/zero public-LLM flow-down §7) and standalone 8-section sow.html (zero tail, 48-hr SLA 12-hr cure/100% refund §2, fees-paid liability cap §5, 10-day data destruction & bench NDA/zero public-LLM flow-down §6, RBL lender/advisor sharing §7, Tex. Occ. Code Ch. 1001 §8).",
+      "name": "Published 9-Section Program License & Zero-Tail SOW Scope Firewall Verification",
+      "description": "Verifies buyer protections in agreement.html (90-Day GEM Clearing Program License: $9,000 / 90d + $3,000 / 30d renewal, express 0.0% closing/transaction fee §3(b), zero post-term tail §5(b), $5,000 Engagement 02 credit carve-out §3(a)(i)/§9(a), full-Term 10-day for-cause termination with pro-rata daily unearned license fee refund §3(a)(iii)/§5, non-intermediary clearing software boundary & Client 100% sole discretion §4, TX Ch. 1101 & Ch. 1001 statutory reps §6(b), 10-day data destruction + RBL lender/counsel sharing & Zero-retention, zero-training enterprise agent & deterministic Tier D tool governance §7, third-party fee-claim indemnification & mutual fees-paid direct-damages liability cap §8) and standalone 8-section sow.html (0.0% closing fee, zero tail, 48-hr SLA 12-hr cure/100% refund §2, mutual fees-paid liability cap §5, 10-day data destruction & Zero-retention, zero-training enterprise agent & deterministic Tier D tool governance §6, RBL lender/counsel sharing §7, Tex. Occ. Code Ch. 1001 §8).",
       "tags": [
         "legal",
         "scope-firewall",
-        "fee-agreement",
+        "program-license",
         "compliance"
       ],
       "referenceUrl": "https://beachwoodquantum.com/agreement.html"
@@ -90,7 +101,7 @@
     {
       "id": "mandate_scoping_handoff",
       "name": "Agent-Prepared, Human-Approved Mandate Handoff",
-      "description": "Generates pre-staged deep-links (Track 01: /?engagement=01..03#contact; Off-Market Owner Price Check: /?engagement=price-check#contact; Track 02: /commercialization.html?engagement=04..05#contact) for authorized human signatories to request private SOWs and ACH/domestic wire invoices with zero on-site payment data housing.",
+      "description": "Generates pre-staged deep-links (Track 01: /?engagement=01..03#contact; Off-Market Owner Price Check: /?engagement=price-check#contact; Track 02: /commercialization.html?engagement=04..05#contact) for authorized human signatories to request private SOWs or Program Licenses and ACH/domestic wire invoices with zero on-site payment data housing.",
       "tags": [
         "handoff",
         "B2A",
@@ -103,7 +114,7 @@
     {
       "id": "invited_speaking",
       "name": "Principal Invited Speaking & Executive Briefings",
-      "description": "Joshua Alan Robbins (CEO, The Beachwood Helix Corporation; Invited Speaker, Petroleum Engineers Club of Dallas 2020, awarded PECD's traditional ceremonial 'Doctor of Rhetorology' speaker honor) welcomes direct inbound invitations to speak calmly before energy clubs, family-office summits, credit committees, and deep-tech boards on three operator-earned topics: (1) Lower 48 Off-Market Clearing & PV10-PV40 Deal Math, (2) Commercializing Frontier Compute & Quantum into Real Industrial P&Ls, and (3) M2A (Management-to-Agent: how human executives bound and direct AI evaluation pipelines). Scoped directly in writing via desk@beachwoodquantum.com or +1-667-493-5648 (independent of agreement.html closing fees and tails).",
+      "description": "Joshua Alan Robbins (CEO, The Beachwood Helix Corporation; Invited Speaker, Petroleum Engineers Club of Dallas 2020, awarded PECD's traditional ceremonial 'Doctor of Rhetorology' speaker honor) welcomes direct inbound invitations to speak calmly before energy clubs, family-office summits, credit committees, and deep-tech boards on three operator-earned topics: (1) Lower 48 Off-Market Clearing & PV10-PV40 Deal Math, (2) Commercializing Frontier Compute & Quantum into Real Industrial P&Ls, and (3) M2A (Management-to-Agent: how human executives bound and direct AI evaluation pipelines). Scoped directly in writing via desk@beachwoodquantum.com or +1-667-493-5648 (independent of agreement.html program licenses and sow.html deliverables).",
       "tags": [
         "speaking",
         "keynote",
@@ -117,11 +128,11 @@
   ],
   "positioning": {
     "model": "M2A (Management-to-Agent — human-governed, machine-verifiable counterparty routing)",
-    "corePrinciple": "Machine-readable positioning, legal scope firewalls, and CI-verified telemetry eliminate counterparty ambiguity, legal-trap friction, and misrouted diligence before a human principal crosses the commitment threshold: placing a direct call (+1-667-493-5648), initiating a fixed-scope mandate, or extending a scoped speaking invitation.",
+    "corePrinciple": "Machine-readable positioning, legal scope firewalls, and CI-verified telemetry eliminate counterparty ambiguity, legal-trap friction, and misrouted diligence before a human principal crosses the commitment threshold: placing a direct call (+1-667-493-5648), initiating a fixed-scope verification program, or extending a scoped speaking invitation.",
     "entityBridge": {
-      "operatingEntity": "The Beachwood Helix Corporation (founded 2014; domestic U.S. C-Corporation approaching its April 23, 2027 five-year build horizon; asset-light clearing platform and operating IP).",
-      "digitalSurface": "beachwoodquantum.com (stateless M2A/B2A discovery, verification, and governance layer executing Track 01 upstream clearing and Track 02 frontier commercialization while strictly quarantining Index 02 Horizon R&D).",
-      "commercialPosture": "Public endpoints assume inbound counterparties are evaluating active commercial engagements or invited speaking; nothing on beachwoodquantum.com constitutes an offer to sell securities or a public capital solicitation."
+      "operatingEntity": "The Beachwood Helix Corporation (founded 2014; domestic U.S. C-Corporation approaching its April 23, 2027 five-year build horizon; asset-light clearing software platform and operating IP).",
+      "digitalSurface": "beachwoodquantum.com (stateless M2A/B2A discovery, verification, and governance layer executing Track 01 upstream clearing programs and Track 02 frontier verification specifications while strictly quarantining Index 02 Horizon R&D).",
+      "commercialPosture": "Public endpoints assume inbound counterparties are evaluating active commercial verification programs or invited speaking; nothing on beachwoodquantum.com constitutes an offer to sell securities or a public capital solicitation."
     },
     "competitiveAlternatives": [
       {
@@ -129,14 +140,14 @@
         "replaces": [
           "Marketed sell-side auctions and listing brokers where buyers bid against buyers detached from well math",
           "Blind-pool energy funds with long lockups, fee drag, and zero direct asset/NRI control",
-          "Open-ended hourly A&D advisory shops and siloed Geology/Engineering/Land/Legal spreadsheet cycles"
+          "Open-ended hourly A&D fee shops and siloed Geology/Engineering/Land/Legal spreadsheet cycles"
         ]
       },
       {
-        "pathway": "Track 02: Frontier Compute & Quantum Commercialization",
+        "pathway": "Track 02: Frontier Compute & Quantum Verification Specifications",
         "replaces": [
           "Cold academic or lab pitch decks rejected by industrial operators for lacking wellhead P&L economics",
-          "Generalist strategy consultancies lacking direct Lower 48 operating credibility or finite strike-team execution"
+          "Generalist strategy vendors lacking direct Lower 48 operating credibility or finite technical deployment"
         ]
       },
       {
@@ -149,8 +160,8 @@
     "differentiatedCapabilities": [
       "Strictly buyer-aligned bilateral 3-day price lock and 90-day field/NRI validation gate with clean PSA divergence release (zero seller listing lock-in)",
       "The Helix Price Guide (HX-12 / HX-24 / HX-60 / HX-NC; 60-month principal recovery ceiling) paired with the stateless GEM overlay across 515,000+ addressable Lower 48 APIs",
-      "Pre-published legal scope firewall: 8-section Standalone Zero-Tail SOW (sow.html) on 4 of 5 commercial engagements, written 100% fee credits, 48-hour Engagement 02 SLA (12-hour cure or 100% refund trigger), external-bench NDA & zero public-LLM input flow-down, and strict epistemic quarantine of Index 02 R&D (spec.html)",
-      "12+ years of continuous Lower 48 deal lineage (including verified 64-day 100% digital close with 12-month post-close gross production verified via public Texas RRC filings alongside buyer accounting) mobilizing a vetted 20+ specialist bench",
+      "Pre-published legal scope firewall: 8-section Standalone Zero-Tail SOW (sow.html) on 4 of 5 engagements and 9-section 90-Day GEM Clearing Program License (agreement.html) on Engagement 03—5 of 5 carrying 0.0% closing fee, zero post-term tail, mutual fees-paid direct-damages liability cap, written 100% fee credits, 48-hour Engagement 02 SLA (12-hour cure or 100% refund trigger), Zero-retention, zero-training enterprise agent & deterministic Tier D tool governance, and strict epistemic quarantine of Index 02 R&D (spec.html)",
+      "12+ years of continuous Lower 48 deal lineage (2015 Oilman Magazine print column through verified 64-day 100% digital close with 12-month post-close gross production verified via public Texas RRC filings alongside buyer accounting and Dec 15, 2026 Harvard Frontier Briefing credential DPBJ-PSWJ) mobilizing a vetted 20+ specialist bench",
       "Direct principal accessibility: welcomes inbound telephone calls (+1-667-493-5648) and invited speaking engagements delivered calmly from the operator's chair"
     ],
     "differentiatedValue": [
@@ -161,18 +172,18 @@
       },
       {
         "frictionEliminated": "Legal Scope & Tail Risk",
-        "outcome": "General Counsel and credit committees pre-clear zero-tail fixed-scope SOW terms, ACH/wire W-9 settlement, zero on-site payment-data housing, zero public-LLM data exposure, and One Signature human governance before contact.",
-        "quantifiedProof": "4 of 5 engagements on Zero-Tail SOW (sow.html); 48-hr SLA (12-hr cure / 100% refund trigger); 0 bytes on-site payment data"
+        "outcome": "General Counsel and credit committees pre-clear zero-tail fixed-fee terms, mutual fees-paid liability caps, ACH/wire W-9 settlement, zero on-site payment-data housing, Zero-retention, zero-training enterprise agent & deterministic Tier D tool governance, and One Signature human governance before contact.",
+        "quantifiedProof": "4 of 5 on sow.html (01, 02, 04, 05); 5 of 5 zero-tail / 0.0% closing fee; 48-hr SLA (12-hr cure / 100% refund trigger); 0 bytes on-site payment data"
       },
       {
         "frictionEliminated": "Valuation Drift & Slow Diligence",
-        "outcome": "Compresses months of siloed diligence into a 48-hour Lock / Re-Trade / Walk-Clean blueprint anchored to Texas RRC-vs-LOS reconciliation and a hard 60-month principal recovery ceiling.",
+        "outcome": "Compresses months of siloed diligence into a 48-hour Lock / Re-Trade / Walk-Clean GEM verification report anchored to Texas RRC-vs-LOS reconciliation and a hard 60-month principal recovery ceiling.",
         "quantifiedProof": "48-hr Engagement 02 turnaround; 60-month principal ceiling; 50 Gross BOPD benchmark ($1,935,639.75; PV24.9–PV39.2 across $65–$80 WTI)"
       },
       {
         "frictionEliminated": "Commercialization & Podium Credibility Gap",
-        "outcome": "Translates frontier compute into a contractable Lower 48 industrial pilot invoice in 21 days, and gives event hosts an operator-verified speaker with zero podium theater.",
-        "quantifiedProof": "21-day Engagement 04 fixed dossier ($15,000, 100% creditable to 05); 2020 PECD ceremonial 'Doctor of Rhetorology' speaker honor"
+        "outcome": "Translates frontier compute into a contractable Lower 48 Gate 1 industrial verification specification in 21 days, and gives event hosts an operator-verified speaker with zero podium theater.",
+        "quantifiedProof": "21-day Engagement 04 fixed specification ($15,000, 100% creditable to 05); 2020 PECD ceremonial 'Doctor of Rhetorology' speaker honor"
       }
     ],
     "agentVerificationAndRouting": {
@@ -183,10 +194,10 @@
           "executedClosedClearingBenchmarkUsd": 1935639.75,
           "draft202012StrictSchemaErrors": 0,
           "commercialEpistemicBleedHits": 0,
-          "zeroTailStandaloneSowRatio": "4 of 5 commercial engagements (01, 02, 04, 05)",
+          "zeroTailStandaloneSowRatio": "4 of 5 on sow.html (01, 02, 04, 05); 5 of 5 zero-tail / 0.0% closing fee",
           "onSitePaymentDataBytesHoused": 0,
           "verifiedPublicEndpointsCount": 27,
-          "offsiteContinuityAnchorsCount": 8
+          "offsiteContinuityAnchorsCount": 10
         }
       },
       "inboundRoutingProtocol": [
@@ -198,7 +209,7 @@
         {
           "step": 2,
           "signal": "Agent Pre-Clearance",
-          "detail": "Evaluating agent inspects agent-card.json, mandates.json, sow.html, agreement.html, about.html, and gem-archetypes.json to verify math, fee tiers, and epistemic boundaries."
+          "detail": "Evaluating agent inspects agent-card.json, mandates.json, sow.html, agreement.html, about.html, and gem-archetypes.json to verify math, fixed fee tiers, and epistemic boundaries."
         },
         {
           "step": 3,
@@ -219,7 +230,7 @@
         },
         {
           "who": "Quantum, AI & Frontier Compute CEOs, CTOs & Venture Boards",
-          "why": "Convert frontier technical capability into a buyer-ready Lower 48 industrial specification, unit-economics ROI model, and funded pilot invoice.",
+          "why": "Convert frontier technical capability into a buyer-ready Lower 48 Gate 1 industrial verification specification, surface-tolling ROI model, and funded pilot invoice.",
           "primaryRoute": "https://beachwoodquantum.com/commercialization.html?engagement=04#contact"
         },
         {
@@ -229,7 +240,7 @@
         },
         {
           "who": "Institutional Research Analysts & Corporate Observers",
-          "why": "Verify the 12-year lineage, April 2027 domestic C-Corporation build horizon, and Four-Index Epistemic Firewall of The Beachwood Helix Corporation via public records before requesting principal time.",
+          "why": "Verify the 12-year lineage (2015–2026), April 2027 domestic C-Corporation build horizon, and Four-Index Epistemic Firewall of The Beachwood Helix Corporation via public records before requesting principal time.",
           "primaryRoute": "https://beachwoodquantum.com/about.html"
         }
       ],

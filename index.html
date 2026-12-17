@@ -318,7 +318,17 @@
       padding: 0 1.5rem;
     }
 
-    /* Sticky Header */
+    /* Sticky Header & Deep-Link Anchor Clearance */
+    [id] {
+      scroll-margin-top: 100px;
+    }
+
+    @media (min-width: 641px) and (max-width: 900px) {
+      [id] {
+        scroll-margin-top: 140px;
+      }
+    }
+
     .site-header {
       border-bottom: 1px solid var(--border);
       background-color: rgba(250, 249, 246, 0.96);

@@ -296,7 +296,7 @@
       "items": {
         "type": "string"
       },
-      "description": "Full decline-curve/ADD, WI/NRI, gas/NGL gathering, SWD, and P&A/ARO adjustments executed in Engagement 02 ($5,000 / 48-hr Standardized GEM Verification Run & Clearing Report)."
+      "description": "Full decline-curve & LOS/AFE/JOA tie-out, WI/NRI, gas/NGL gathering, SWD, and P&A/ARO adjustments executed in Engagement 02 ($5,000 / 48-hr Standardized GEM Verification Run & Clearing Report)."
     },
     "clearing_gates": {
       "type": "object",

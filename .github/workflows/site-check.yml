@@ -209,6 +209,8 @@ jobs:
                   errors.append(f"{page}: missing WCAG skip-link landmark")
               if re.search(r'\$0(?:\.0+)?(?![\d.])', body):
                   errors.append(f"{page}: forbidden '$0' display token detected")
+              if '<a href="agreement.html">Commercial Terms</a>' in body:
+                  errors.append(f"{page}: stale 'Commercial Terms' label on agreement.html link (expected 'Program License (03)')")
           if "slmefe-key" not in dom_ids.get("/", set()) or "slmefe-about-key" not in dom_ids.get("/about.html", set()):
               errors.append("Field [SLM] Reference Key symmetry drift between index.html#slmefe and about.html#slmefe")
           not_found_body = open("404.html", encoding="utf-8").read()

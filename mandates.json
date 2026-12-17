@@ -71,8 +71,8 @@
         },
         {
           "label": "Energy For Everyone — The Field SLM (LinkedIn; ID: slmefe)",
-          "url": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416",
-          "continuity_signal": "Digital publication rail: A Small Language Model of Verified Energy Invariants (inaugural release 2026-12-18)"
+          "url": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/",
+          "continuity_signal": "Digital publication rail: A Specific Language Model of Verified Energy Invariants (inaugural release 2026-12-18)"
         },
         {
           "label": "Beachwood Quantum Public Specification & Repository (GitHub)",
@@ -120,7 +120,7 @@
       "llms_full": "https://beachwoodquantum.com/llms-full.txt",
       "agent_card": "https://beachwoodquantum.com/.well-known/agent-card.json",
       "security_txt": "https://beachwoodquantum.com/.well-known/security.txt",
-      "linkedin_newsletter": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416",
+      "linkedin_newsletter": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/",
       "field_slm_publication": "https://beachwoodquantum.com/#slmefe",
       "sample_blueprint_exhibit_pdf": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf"
     },
@@ -143,10 +143,37 @@
     {
       "id": "slmefe",
       "title": "Energy For Everyone — The Field SLM",
-      "subtitle": "A Small Language Model of Verified Energy Invariants",
+      "subtitle": "A Specific Language Model of Verified Energy Invariants",
       "inaugural_release_date": "2026-12-18",
       "reference_url": "https://beachwoodquantum.com/#slmefe",
-      "distribution_url": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+      "distribution_url": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/",
+      "reference_key_title": "Field [SLM] Reference Key — 6 Verified Definitions",
+      "reference_key": [
+        {
+          "term": "Physical Invariant",
+          "definition": "Any non-negotiable thermodynamic, geological, or mechanical constraint governing an energy asset (decline rate, line loss, disposal drag, thermal limit). Rule: no financial model or agent prompt may override a physical invariant."
+        },
+        {
+          "term": "Clearing Band",
+          "definition": "Pre-declared payout or return window that lets an incoming principal or screening agent immediately see whether an asset clears their mandate before booking a Briefing."
+        },
+        {
+          "term": "Parasitic Drag",
+          "definition": "Energy, compute, water, or capital consumed internally just to keep the system running before net useful output reaches the consumer or grid—always subtracted upfront, never buried in footnotes."
+        },
+        {
+          "term": "Metered Reality vs. Reported Variance",
+          "definition": "The measured delta between physical custody-transfer or meter readings and accounting or regulatory filings. Defaults to physical drag until reconciled to physical flow."
+        },
+        {
+          "term": "Settlement Boundary",
+          "definition": "The exact point in time, physical custody, and currency where delivery completes and payment liability clears—with zero trailing narrative obligations."
+        },
+        {
+          "term": "Direct Dispatch",
+          "definition": "Point-to-point executive correspondence written in plain, uncurved fact with zero divergence between human prose and published machine schema."
+        }
+      ]
     }
   ],
   "security_and_integrity": {
@@ -284,7 +311,7 @@
       "initial_screen_monthly_noi": "(Net_BOPD * 30.4 * Realized_WTI_Price) + (Net_MCFD * 30.4 * Realized_Gas_Price) - Monthly_LOE - SWD_Cost - Severance_And_Ad_Valorem",
       "initial_screen_payback_months": "(Acquisition_Basis + Verified_First_Party_Workover_BOM) / Trailing_Or_Post_Workover_Monthly_NOI",
       "stage2_verification_adjustments": [
-        "Hyperbolic / exponential decline-curve sensitivity (ADD stress-testing)",
+        "Hyperbolic / exponential decline-curve & LOS/AFE/JOA tie-out",
         "Working Interest (WI) cost vs. Net Revenue Interest (NRI) revenue alignment",
         "Gas / NGL revenue, basis differentials, and midstream gathering deductions",
         "Saltwater disposal (SWD) volume/rate sensitivity and mechanical downtime",
@@ -425,7 +452,7 @@
       "deliverables": [
         "Full Engagement 01 Deal-Math Briefing access & written benchmark clearing report",
         "Standardized 48-hour GEM PV10-PV40 verification run & 3-day price-lock clearing report on one live asset or thesis",
-        "ADD stress-testing, RRC-vs-LOS reconciliation & 90-day field validation checklist",
+        "LOS/AFE/JOA tie-out, RRC-vs-LOS reconciliation & 90-day field validation checklist",
         "60-minute principal walkthrough (lock price, re-trade, or walk clean)"
       ],
       "target_signatories": [

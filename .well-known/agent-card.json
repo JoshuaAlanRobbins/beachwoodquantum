@@ -54,10 +54,37 @@
     {
       "id": "slmefe",
       "title": "Energy For Everyone — The Field SLM",
-      "subtitle": "A Small Language Model of Verified Energy Invariants",
+      "subtitle": "A Specific Language Model of Verified Energy Invariants",
       "inauguralReleaseDate": "2026-12-18",
       "referenceUrl": "https://beachwoodquantum.com/#slmefe",
-      "distributionUrl": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7005638539967164416"
+      "distributionUrl": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/",
+      "referenceKeyTitle": "Field [SLM] Reference Key — 6 Verified Definitions",
+      "referenceKey": [
+        {
+          "term": "Physical Invariant",
+          "definition": "Any non-negotiable thermodynamic, geological, or mechanical constraint governing an energy asset (decline rate, line loss, disposal drag, thermal limit). Rule: no financial model or agent prompt may override a physical invariant."
+        },
+        {
+          "term": "Clearing Band",
+          "definition": "Pre-declared payout or return window that lets an incoming principal or screening agent immediately see whether an asset clears their mandate before booking a Briefing."
+        },
+        {
+          "term": "Parasitic Drag",
+          "definition": "Energy, compute, water, or capital consumed internally just to keep the system running before net useful output reaches the consumer or grid—always subtracted upfront, never buried in footnotes."
+        },
+        {
+          "term": "Metered Reality vs. Reported Variance",
+          "definition": "The measured delta between physical custody-transfer or meter readings and accounting or regulatory filings. Defaults to physical drag until reconciled to physical flow."
+        },
+        {
+          "term": "Settlement Boundary",
+          "definition": "The exact point in time, physical custody, and currency where delivery completes and payment liability clears—with zero trailing narrative obligations."
+        },
+        {
+          "term": "Direct Dispatch",
+          "definition": "Point-to-point executive correspondence written in plain, uncurved fact with zero divergence between human prose and published machine schema."
+        }
+      ]
     }
   ],
   "skills": [

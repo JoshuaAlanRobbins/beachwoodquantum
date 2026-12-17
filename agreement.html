@@ -133,10 +133,14 @@
       font-variant-numeric: tabular-nums;
     }
 
-    section[id],
-    article[id],
-    div[id="horizon"] {
-      scroll-margin-top: 88px;
+    [id] {
+      scroll-margin-top: 100px;
+    }
+
+    @media (min-width: 641px) and (max-width: 900px) {
+      [id] {
+        scroll-margin-top: 132px;
+      }
     }
 
     /* Sticky Header (hidden on print) */

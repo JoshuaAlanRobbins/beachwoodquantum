@@ -1,0 +1,331 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://beachwoodquantum.com/field-ledger-schema.json",
+  "title": "Energy For Everyone — The Field SLM Primary Record & Ledger Schema",
+  "description": "Strict Draft 2020-12 JSON Schema for The Beachwood Helix Corporation's Field SLM primary record ledger (field-ledger.json), enforcing 1:1 Direct Dispatch parity with ledger.html and strict epistemic separation from Index 02 Horizon R&D.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "canonical_url",
+    "html_mirror_url",
+    "ledger_schema",
+    "schema_version",
+    "last_verified",
+    "publication",
+    "reference_key",
+    "upcoming_briefings",
+    "briefings"
+  ],
+  "properties": {
+    "canonical_url": {
+      "type": "string",
+      "const": "https://beachwoodquantum.com/field-ledger.json"
+    },
+    "html_mirror_url": {
+      "type": "string",
+      "const": "https://beachwoodquantum.com/ledger.html"
+    },
+    "ledger_schema": {
+      "type": "string",
+      "const": "https://beachwoodquantum.com/field-ledger-schema.json"
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "last_verified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "publication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "subtitle",
+        "publisher",
+        "author",
+        "epistemic_tier",
+        "epistemic_quarantine_note",
+        "canonical_ledger_url",
+        "homepage_rail_url",
+        "linkedin_series_url"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "const": "slmefe"
+        },
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string",
+          "const": "The Beachwood Helix Corporation"
+        },
+        "author": {
+          "type": "string"
+        },
+        "epistemic_tier": {
+          "type": "string",
+          "const": "operational_primary_record"
+        },
+        "epistemic_quarantine_note": {
+          "type": "string"
+        },
+        "canonical_ledger_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "homepage_rail_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "linkedin_series_url": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "reference_key": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provenance_date",
+        "provenance_note",
+        "title",
+        "html_anchor",
+        "terms"
+      ],
+      "properties": {
+        "provenance_date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "provenance_note": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "html_anchor": {
+          "type": "string",
+          "format": "uri"
+        },
+        "terms": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "term",
+              "definition"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "term": {
+                "type": "string"
+              },
+              "definition": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "upcoming_briefings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "edition_number",
+          "target_release_date",
+          "working_scope",
+          "html_anchor",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "edition_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "target_release_date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "working_scope": {
+            "type": "string"
+          },
+          "html_anchor": {
+            "type": "string",
+            "format": "uri"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "scheduled"
+            ]
+          }
+        }
+      }
+    },
+    "briefings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "edition_number",
+          "epistemic_tier",
+          "title",
+          "subtitle",
+          "published_at",
+          "published_at_utc",
+          "canonical_url",
+          "distribution_url",
+          "sections",
+          "exhibit_comparisons",
+          "citations"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "edition_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "epistemic_tier": {
+            "type": "string",
+            "const": "operational_primary_record"
+          },
+          "title": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "published_at": {
+            "type": "string"
+          },
+          "published_at_utc": {
+            "type": "string"
+          },
+          "canonical_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "distribution_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "sections": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "section_id",
+                "heading",
+                "paragraphs"
+              ],
+              "properties": {
+                "section_id": {
+                  "type": "string"
+                },
+                "heading": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "paragraphs": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "exhibit_comparisons": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "domain",
+                "headline_metric",
+                "metered_reality_metric"
+              ],
+              "properties": {
+                "domain": {
+                  "type": "string"
+                },
+                "headline_metric": {
+                  "type": "string"
+                },
+                "metered_reality_metric": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "citations": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "index",
+                "anchor_id",
+                "citation_text",
+                "primary_urls"
+              ],
+              "properties": {
+                "index": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "anchor_id": {
+                  "type": "string"
+                },
+                "citation_text": {
+                  "type": "string"
+                },
+                "primary_urls": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

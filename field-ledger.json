@@ -1,0 +1,204 @@
+{
+  "canonical_url": "https://beachwoodquantum.com/field-ledger.json",
+  "html_mirror_url": "https://beachwoodquantum.com/ledger.html",
+  "ledger_schema": "https://beachwoodquantum.com/field-ledger-schema.json",
+  "schema_version": "1.0.0",
+  "last_verified": "2026-12-19",
+  "publication": {
+    "id": "slmefe",
+    "title": "Energy For Everyone — The Field SLM",
+    "subtitle": "A Specific Language Model of Verified Energy Invariants",
+    "publisher": "The Beachwood Helix Corporation",
+    "author": "Joshua Alan Robbins",
+    "epistemic_tier": "operational_primary_record",
+    "epistemic_quarantine_note": "Records retrospectively metered or regulator-docketed physical, regulatory, and contractual invariants. Theoretical subsurface-to-quantum and lattice monographs developed by Beachwood Research Lab in Annapolis, Maryland remain quarantined at https://beachwoodquantum.com/spec.html.",
+    "canonical_ledger_url": "https://beachwoodquantum.com/ledger.html",
+    "homepage_rail_url": "https://beachwoodquantum.com/#slmefe",
+    "linkedin_series_url": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/"
+  },
+  "reference_key": {
+    "provenance_date": "2026-12-14",
+    "provenance_note": "From the handwritten field notes of Joshua Alan Robbins (December 14, 2026 — Annapolis, Maryland).",
+    "title": "Field [SLM] Reference Key — 6 Verified Definitions",
+    "html_anchor": "https://beachwoodquantum.com/ledger.html#reference-key",
+    "terms": [
+      {
+        "id": "physical-invariant",
+        "term": "Physical Invariant",
+        "definition": "Any non-negotiable thermodynamic, geological, or mechanical constraint governing an energy asset (decline rate, line loss, disposal drag, thermal limit). Rule: no financial model or agent prompt may override a physical invariant."
+      },
+      {
+        "id": "clearing-band",
+        "term": "Clearing Band",
+        "definition": "Pre-declared payout or return window that lets an incoming principal or screening agent immediately see whether an asset clears their mandate before booking a Briefing."
+      },
+      {
+        "id": "parasitic-drag",
+        "term": "Parasitic Drag",
+        "definition": "Energy, compute, water, or capital consumed internally just to keep the system running before net useful output reaches the consumer or grid—always subtracted upfront, never buried in footnotes."
+      },
+      {
+        "id": "metered-reality-vs-reported-variance",
+        "term": "Metered Reality vs. Reported Variance",
+        "definition": "The measured delta between physical custody-transfer or meter readings and accounting or regulatory filings. Defaults to physical drag until reconciled to physical flow."
+      },
+      {
+        "id": "settlement-boundary",
+        "term": "Settlement Boundary",
+        "definition": "The exact point in time, physical custody, and currency where delivery completes and payment liability clears—with zero trailing narrative obligations."
+      },
+      {
+        "id": "direct-dispatch",
+        "term": "Direct Dispatch",
+        "definition": "Point-to-point executive correspondence written in plain, uncurved fact with zero divergence between human prose and published machine schema."
+      }
+    ]
+  },
+  "upcoming_briefings": [
+    {
+      "id": "briefing-02",
+      "edition_number": 2,
+      "target_release_date": "2026-12-26",
+      "working_scope": "ERCOT Project No. 58000 15-20 year pre-energization minimum transmission billing rule & Q4 2026 Dallas Fed Eleventh District field-witness ledger",
+      "html_anchor": "https://beachwoodquantum.com/ledger.html#briefing-02",
+      "status": "scheduled"
+    }
+  ],
+  "briefings": [
+    {
+      "id": "briefing-01",
+      "edition_number": 1,
+      "epistemic_tier": "operational_primary_record",
+      "title": "Energy For Everyone — The Field SLM | Briefing 01",
+      "subtitle": "A Specific Language Model [SLM] of Verified Energy Invariants",
+      "published_at": "2026-12-18T15:00:03-05:00",
+      "published_at_utc": "2026-12-18T20:00:03Z",
+      "canonical_url": "https://beachwoodquantum.com/ledger.html#briefing-01",
+      "distribution_url": "https://www.linkedin.com/pulse/field-slm-briefing-01-joshua-alan-robbins-k2eze",
+      "sections": [
+        {
+          "section_id": "opening-2015-anchor",
+          "heading": null,
+          "paragraphs": [
+            "Welcome to the December 2026 briefing.",
+            "In the May–June 2015 print issue of Oilman Magazine [1], a mentor asked why I was writing about under valuation when every oil package looked overpriced. My answer in print was direct:",
+            "“over pricing is what the current market is giving as feedback. But in truth, the absence of value is the core issue.”",
+            "Explaining on that same page why a “hidden gem” (yes, in 2015, I was talking about GEM architecture) clears only when operating costs are disclosed, I wrote that “Logs are not designed to be viewed on a six-inch iPhone screen while in the field,” adding: “It’s always better to explain the data than to hope the data is understood without your input.”",
+            "Eleven years ago, signal got lost on a six-inch screen; today, Large Language Models (LLMs) scrape text at scale, blending pitch-deck projections with metered reality. An invariant is a field boundary that does not move when the pitch changes—a decline curve, a two-year permit clock, a water-hauling bill, or a transformer limit. A Specific Language Model (SLM)—normalized per barrel, per gallon, and per megawatt at the custody meter—holds the physical, regulatory, and contractual anchors a prompt cannot talk around. From a West Texas acreage map to a producing tank battery, to an AI substation fence, that 2015 test has not changed."
+          ]
+        },
+        {
+          "section_id": "upstream-capital",
+          "heading": "Upstream Capital: Claimed Drilling Inventory vs. 60-Month Cash-Flow Floor",
+          "paragraphs": [
+            "The gap starts on the acreage map before a rig arrives. Across Texas and New Mexico Delaware Basin packages, pitch decks routinely blur “available drilling locations” with an executable schedule. Under Texas Railroad Commission rules [2], an approved Form W-1 permit carries a two-year validity window; like a New Mexico OCD or federal BLM APD, it is an option to drill, never an obligation. Because non-operating working-interest holders surrender cost control under the Joint Operating Agreement (JOA) upon election, paying upfront for unpermitted sticks absorbs operator schedule drift.",
+            "At The Beachwood Helix Corporation, packages are priced strictly inside a 60-month producing (PDP) cash-flow ceiling—assigning zero upfront to unpermitted locations and tying unit net acres, division-order Net Revenue Interest (NRI), and JOA non-consent terms strictly to balloted Authorizations for Expenditure (AFEs) and active permits.",
+            "Per the December 16 Dallas Fed Q4 Energy Survey [3], 49% cite drilling inventory versus 16% existing production as 2027’s primary M&A driver—even as 2027 WTI planning hits a $75/bbl median ($73 average, up from $59 last year) and the E&P LOE index climbed to 50.6."
+          ]
+        },
+        {
+          "section_id": "wellhead-custody",
+          "heading": "Wellhead Custody: Public State Filings vs. Private LOS Drag",
+          "paragraphs": [
+            "Once a well produces, the trap shifts to public production tables. Agents wired into state tables pull gross lease barrels in seconds, yet state regulators do not publish private Lease Operating Statements (LOS), midstream gathering or Waha deductions, or division-order burdens.",
+            "On our verified 50.0 Gross BOPD (37.5 Net BOPD at 75.0% NRI) benchmark at that exact $75/bbl WTI planning median ($69,429.50 monthly Stage 1 NOI) [4], one uncontracted 20,000-barrel-per-month trucked saltwater-disposal stream at $2.50–$3.50/bbl ($50,000–$70,000 monthly) erases 72%–101% of operating income. Gross volume without net cost custody is incomplete data."
+          ]
+        },
+        {
+          "section_id": "compute-grid-siting",
+          "heading": "Compute & Grid Siting: Regional Grid Averages vs. Metered Load, Water Flip & Queue Gates",
+          "paragraphs": [
+            "Follow those molecules and water lines to the substation fence, and the spread reappears at gigawatt scale. At Harvard’s December 15, 2026 Frontier Briefing [5], Slide 11 stated across 403 validated U.S. hyperscale sites (81.8 TWh and 25.7 Mt CO2 central totals; 62.6% ERCOT annual fossil share): “No meter data exist for any of these facilities: annual electricity is modeled from capacity, not measured.” Operational water (~300 GL/yr across 472 U.S. sites) averages 75.3% off-site generation versus 24.7% on-site cooling nationally, yet ERCOT (1,193 MW studied) reverses that split to 8.3 GL/yr on-site cooling versus 5.7 GL/yr off-site [6].",
+            "December 17’s Texas actions separated announced solutions from implementation timelines [7]. Under Texas large-load interconnection rules ($100,000 screening fee plus $50,000/MW collateral at ≥75 MW) and the PUCT’s unanimous Project No. 58000 rule (effective date pending), ≥75 MW loads face a 15–20 year fixed minimum transmission charge once serving upgrades finish—whether or not energized—while PUCT Chair Thomas Gleeson warned in Project No. 59142 that some Batch Zero Base Load owners assuming 2028–2030 delivery will wait until 2032. Inside one developer’s 5.7+ GW Texas pipeline updated December 17, ERCOT confirmed 1.63 GW as West Texas gross Base Load, yet actual delivered IT load stood at 133 MW through Q3 2026—with remaining Base Load energization spanning 2027–2028 and another ~4.1 GW still queued across Studied Load and future batches [8]."
+          ]
+        },
+        {
+          "section_id": "synthesis-and-dispatch",
+          "heading": null,
+          "paragraphs": [
+            "Unpermitted map locations, gross state barrels missing water-hauling bills, and announced gigawatts awaiting multi-year substation builds are three forms of the same 2015 problem: mistaking a headline number for verified value. Reconciling paper claims against metered custody, contracts, and implementation timelines is the work of this Specific Language Model.",
+            "At The Beachwood Helix Corporation, we are working at the edge, understanding an AI and quantum future requires energy and community stability. Through all of 2027, you will be able to read the reports that are both timely and future-focused.",
+            "To receive a standardized GEM Clearing Report or Gate 1 Verification Specification, please contact desk@beachwoodquantum.com."
+          ]
+        }
+      ],
+      "exhibit_comparisons": [
+        {
+          "domain": "Upstream Capital (Dallas Fed Q4 2026)",
+          "headline_metric": "49% cite drilling inventory maps",
+          "metered_reality_metric": "16% target existing production (60-mo PDP floor; 16 TAC §3.5 2-yr W-1 option)"
+        },
+        {
+          "domain": "Wellhead Custody (50.0 Gross / 37.5 Net BOPD @ $75 WTI)",
+          "headline_metric": "$69,429.50/mo Stage 1 NOI",
+          "metered_reality_metric": "72%–101% erased by 20,000 BWPM trucked SWD ($50,000–$70,000/mo)"
+        },
+        {
+          "domain": "Compute & Grid Siting (Dec 15–17, 2026 HDSR & ERCOT)",
+          "headline_metric": "5.7+ GW (5.73 GW) TX pipeline; 403 U.S. sites modeled",
+          "metered_reality_metric": "133 MW IT energized through Q3 2026 (1.63 GW Base Load); 0 facility meter data in 403-site dataset; 8.3 vs. 5.7 GL/yr ERCOT on-site cooling flip"
+        }
+      ],
+      "citations": [
+        {
+          "index": 1,
+          "anchor_id": "b01-ref-1",
+          "citation_text": "Robbins, J., “Three Strategies to Avoid Under Valuation,” Oilman Magazine, May–June 2015 print proof, p. 16 (https://foundersib.com/core/uploads/2015/05/Final-Proof_Oilman-2015.pdf).",
+          "primary_urls": [
+            "https://foundersib.com/core/uploads/2015/05/Final-Proof_Oilman-2015.pdf"
+          ]
+        },
+        {
+          "index": 2,
+          "anchor_id": "b01-ref-2",
+          "citation_text": "Texas Administrative Code, 16 TAC §3.5 (Railroad Commission of Texas Form W-1 two-year drilling-permit validity window); parallel permit-option posture under New Mexico OCD and federal BLM APD rules.",
+          "primary_urls": []
+        },
+        {
+          "index": 3,
+          "anchor_id": "b01-ref-3",
+          "citation_text": "Federal Reserve Bank of Dallas, Q4 2026 Dallas Fed Energy Survey (Dec. 16, 2026; 118 responding Eleventh District firms on business/LOE indices and 2027 WTI planning prices; Special Question 4 on primary 2027 E&P M&A drivers).",
+          "primary_urls": []
+        },
+        {
+          "index": 4,
+          "anchor_id": "b01-ref-4",
+          "citation_text": "The Beachwood Helix Corporation, Standardized GEM 50.0 Gross BOPD Clearing Benchmark & Redacted 3-Page Exhibit (https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf; schema: https://beachwoodquantum.com/gem-archetypes.json).",
+          "primary_urls": [
+            "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf",
+            "https://beachwoodquantum.com/gem-archetypes.json"
+          ]
+        },
+        {
+          "index": 5,
+          "anchor_id": "b01-ref-5",
+          "citation_text": "Harvard Data Science Initiative / Harvard Data Science Review, “The True Impact of AI Infrastructure Is Decided Before It’s Built. Here’s How to Measure It. — Frontier Briefing” (Dec. 15, 2026, Slide 11; Verified Credential DPBJ-PSWJ); Guidi, G., Dominici, F., et al., Nature Sustainability (Nov. 16, 2026, doi:10.1038/s41893-026-01985-7).",
+          "primary_urls": [
+            "https://encrypt.hdsrcourses.org/certificate/DPBJ-PSWJ",
+            "https://doi.org/10.1038/s41893-026-01985-7"
+          ]
+        },
+        {
+          "index": 6,
+          "anchor_id": "b01-ref-6",
+          "citation_text": "Guidi, G., Dominici, F., et al., U.S. Data-Center Operational Water Footprint Preprint (arXiv:2607.02531v1, national 472-site baseline and Table S4 ERCOT 1,193 MW regional breakdown).",
+          "primary_urls": [
+            "https://arxiv.org/abs/2607.02531v1"
+          ]
+        },
+        {
+          "index": 7,
+          "anchor_id": "b01-ref-7",
+          "citation_text": "Texas Administrative Code, 16 TAC §25.194 (PUCT Project No. 58481 large-load screening fee and collateral rule); Public Utility Commission of Texas Open Session, Dec. 17, 2026, Project No. 58000 (unanimous SB 6 minimum transmission billing rule adoption) and Project No. 59142 (ERCOT Batch Zero audit & PUCT Chair Thomas Gleeson 2032 Base Load delivery warning, reported live by H. Norton, Community Impact, Dec. 17, 2026, 12:20–2:18 PM CT).",
+          "primary_urls": []
+        },
+        {
+          "index": 8,
+          "anchor_id": "b01-ref-8",
+          "citation_text": "Galaxy Digital Inc., ERCOT Post-Batch Zero Capacity Releases (Dec. 17, 2026, 8:16 AM & 11:02 AM ET via PR Newswire): 1.63 GW confirmed gross Base Load (800 MW Helios I [526 MW contracted IT, 133 MW delivered through Q3 2026] + 830 MW Helios II, remaining energization/leasing 2027–2028) plus ~4.10 GW pipeline across confirmed Studied Load (up to 2.6 GW: 1.0 GW Helios III, 700 MW Caspian, 900 MW Selene), Batch 1 queue (1.0 GW Helios IV), and Merlin (up to 500 MW; 74 MW initial) = 5.73 GW.",
+          "primary_urls": []
+        }
+      ]
+    }
+  ]
+}

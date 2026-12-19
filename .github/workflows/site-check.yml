@@ -139,10 +139,13 @@ jobs:
           required_files = [
               ".nojekyll",
               "sow.html",
+              "ledger.html",
               "gem-schema.json",
               "gem-archetypes.json",
               "track02-schema.json",
               "track02-archetypes.json",
+              "field-ledger-schema.json",
+              "field-ledger.json",
               "llms.txt",
               "llms-full.txt",
               "mandates.json",
@@ -162,7 +165,9 @@ jobs:
           gem_archetypes = None
           track02_schema = None
           track02_archetypes = None
-          for jname in ["mandates.json", ".well-known/agent-card.json", "gem-schema.json", "gem-archetypes.json", "track02-schema.json", "track02-archetypes.json"]:
+          field_ledger_schema = None
+          field_ledger = None
+          for jname in ["mandates.json", ".well-known/agent-card.json", "gem-schema.json", "gem-archetypes.json", "track02-schema.json", "track02-archetypes.json", "field-ledger-schema.json", "field-ledger.json"]:
               try:
                   loaded = json.load(open(jname, encoding="utf-8"))
                   if jname == "mandates.json": mandates = loaded
@@ -171,6 +176,8 @@ jobs:
                   elif jname == "gem-archetypes.json": gem_archetypes = loaded
                   elif jname == "track02-schema.json": track02_schema = loaded
                   elif jname == "track02-archetypes.json": track02_archetypes = loaded
+                  elif jname == "field-ledger-schema.json": field_ledger_schema = loaded
+                  elif jname == "field-ledger.json": field_ledger = loaded
               except Exception as exc:
                   errors.append(f"{jname} invalid JSON: {exc}")
           try:
@@ -179,7 +186,7 @@ jobs:
               errors.append(f"sitemap.xml invalid XML: {exc}")
 
           # 3. Load HTML DOM IDs and enforce JSON-LD + alternate discovery links on all core pages
-          core_pages = ["index.html", "commercialization.html", "about.html", "gem.html", "agreement.html", "sow.html", "spec.html", "preprint-01.html"]
+          core_pages = ["index.html", "commercialization.html", "about.html", "gem.html", "agreement.html", "sow.html", "spec.html", "preprint-01.html", "ledger.html"]
           dom_ids = {}
           html_bodies = {}
           for page in core_pages:
@@ -218,7 +225,22 @@ jobs:
               if f"/{page}" not in not_found_body and f'href="{page}"' not in not_found_body:
                   errors.append(f"404.html: missing route recovery link for core page {page}")
 
-          # 4. Validate every internal #fragment URL across JSON-LD, mandates.json, agent-card.json, gem-archetypes.json, track02-archetypes.json, llms*.txt
+          # 3b. Enforce uniform <head> llms.txt discovery + ZERO <body> llms.txt / llms-full.txt across ALL 10 HTML files
+          for html_page in core_pages + ["404.html"]:
+              raw_html = html_bodies[html_page] if html_page in html_bodies else not_found_body
+              b_idx = raw_html.lower().find("<body")
+              if b_idx < 0:
+                  errors.append(f"{html_page}: missing <body> tag")
+                  continue
+              head_part = raw_html[:b_idx]
+              body_part = raw_html[b_idx:]
+              head_alts = re.findall(r'rel="alternate"[^>]+href="([^"]+)"', head_part)
+              if not any("llms.txt" in a for a in head_alts):
+                  errors.append(f"{html_page}: <head> missing rel='alternate' link to llms.txt")
+              if re.search(r'llms(?:-full)?\.txt', body_part, re.I):
+                  errors.append(f"{html_page}: forbidden human-visible or script llms.txt/llms-full.txt token inside <body>")
+
+          # 4. Validate every internal #fragment URL across JSON-LD, mandates.json, agent-card.json, gem-archetypes.json, track02-archetypes.json, field-ledger.json, llms*.txt
           jsonld_blob = "\n".join(
               b for page in core_pages for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html_bodies[page], re.S)
           )
@@ -228,6 +250,7 @@ jobs:
               (".well-known/agent-card.json", open(".well-known/agent-card.json", encoding="utf-8").read()),
               ("gem-archetypes.json", open("gem-archetypes.json", encoding="utf-8").read()),
               ("track02-archetypes.json", open("track02-archetypes.json", encoding="utf-8").read()),
+              ("field-ledger.json", open("field-ledger.json", encoding="utf-8").read()),
               ("llms.txt", open("llms.txt", encoding="utf-8").read()),
               ("llms-full.txt", open("llms-full.txt", encoding="utf-8").read()),
           ]
@@ -270,6 +293,8 @@ jobs:
               errors.append("gem-schema.json: must declare Draft 2020-12 $schema")
           if track02_schema and track02_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
               errors.append("track02-schema.json: must declare Draft 2020-12 $schema")
+          if field_ledger_schema and field_ledger_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
+              errors.append("field-ledger-schema.json: must declare Draft 2020-12 $schema")
 
           if track02_archetypes:
               t02_archs = track02_archetypes.get("archetypes", [])
@@ -369,16 +394,123 @@ jobs:
                   if abs(bench["calibrated_listing_price_usd"] / bench["baseline_net_bopd"] - bench["price_per_net_bopd_usd"]) > 0.02:
                       errors.append("gem-archetypes.json: benchmark $/net BOPD mismatch")
 
+          # 5a-2. Enforce Field Ledger Draft 2020-12 contract & 1:1 Direct Dispatch parity with ledger.html + mandates.json
+          if field_ledger and field_ledger_schema and mandates and "ledger.html" in html_bodies:
+              from html.parser import HTMLParser
+              fl_allowed = set(field_ledger_schema.get("properties", {}).keys())
+              fl_req = set(field_ledger_schema.get("required", []))
+              if set(field_ledger.keys()) != fl_allowed or not fl_req.issubset(field_ledger.keys()):
+                  errors.append(f"field-ledger.json: root keys mismatch vs field-ledger-schema.json ({sorted(set(field_ledger.keys()) ^ fl_allowed)})")
+              if field_ledger.get("publication", {}).get("epistemic_tier") != "operational_primary_record":
+                  errors.append("field-ledger.json: publication.epistemic_tier must be operational_primary_record")
+
+              class LedgerParityParser(HTMLParser):
+                  def __init__(self):
+                      super().__init__()
+                      self.paragraphs = []
+                      self.citations = []
+                      self.ref_terms = []
+                      self.in_p = False
+                      self.p_depth = 0
+                      self.p_buf = []
+                      self.in_ref = False
+                      self.ref_depth = 0
+                      self.ref_buf = []
+                      self.in_ref_section = False
+                      self.ref_sec_depth = 0
+                      self.in_dt = False
+                      self.in_dd = False
+                      self.cur_dt = []
+                      self.cur_dd = []
+                      self.last_dt = None
+
+                  def handle_starttag(self, tag, attrs):
+                      d = dict(attrs)
+                      if self.in_p:
+                          self.p_depth += 1
+                      elif "data-ledger-p" in d:
+                          self.in_p = True
+                          self.p_depth = 1
+                          self.p_buf = []
+                      if self.in_ref:
+                          self.ref_depth += 1
+                      elif "data-ledger-ref" in d:
+                          self.in_ref = True
+                          self.ref_depth = 1
+                          self.ref_buf = []
+                      if self.in_ref_section:
+                          self.ref_sec_depth += 1
+                          if tag == "dt":
+                              self.in_dt = True
+                              self.cur_dt = []
+                          elif tag == "dd":
+                              self.in_dd = True
+                              self.cur_dd = []
+                      elif d.get("id") == "reference-key":
+                          self.in_ref_section = True
+                          self.ref_sec_depth = 1
+
+                  def handle_endtag(self, tag):
+                      if self.in_p:
+                          self.p_depth -= 1
+                          if self.p_depth == 0:
+                              self.in_p = False
+                              self.paragraphs.append("".join(self.p_buf).strip())
+                      if self.in_ref:
+                          self.ref_depth -= 1
+                          if self.ref_depth == 0:
+                              self.in_ref = False
+                              self.citations.append("".join(self.ref_buf).strip())
+                      if self.in_ref_section:
+                          if tag == "dt" and self.in_dt:
+                              self.in_dt = False
+                              self.last_dt = "".join(self.cur_dt).strip().rstrip(":")
+                          elif tag == "dd" and self.in_dd:
+                              self.in_dd = False
+                              self.ref_terms.append({"term": self.last_dt, "definition": "".join(self.cur_dd).strip()})
+                          self.ref_sec_depth -= 1
+                          if self.ref_sec_depth == 0:
+                              self.in_ref_section = False
+
+                  def handle_data(self, data):
+                      if self.in_p:
+                          self.p_buf.append(data)
+                      if self.in_ref:
+                          self.ref_buf.append(data)
+                      if self.in_dt:
+                          self.cur_dt.append(data)
+                      if self.in_dd:
+                          self.cur_dd.append(data)
+
+              lp = LedgerParityParser()
+              lp.feed(html_bodies["ledger.html"])
+              b01 = field_ledger.get("briefings", [{}])[0]
+              json_paragraphs = [p for sec in b01.get("sections", []) for p in sec.get("paragraphs", [])]
+              json_citations = [c.get("citation_text") for c in b01.get("citations", [])]
+              json_terms = [{"term": t["term"], "definition": t["definition"]} for t in field_ledger.get("reference_key", {}).get("terms", [])]
+              mandates_terms = mandates.get("publications", [{}])[0].get("reference_key", [])
+
+              if lp.paragraphs != json_paragraphs:
+                  errors.append(f"Direct Dispatch paragraph drift between ledger.html ({len(lp.paragraphs)}) and field-ledger.json ({len(json_paragraphs)})")
+              if lp.citations != json_citations:
+                  errors.append(f"Direct Dispatch citation drift between ledger.html ({len(lp.citations)}) and field-ledger.json ({len(json_citations)})")
+              if lp.ref_terms != json_terms or json_terms != mandates_terms:
+                  errors.append("Direct Dispatch 6-term Reference Key drift across ledger.html#reference-key, field-ledger.json, and mandates.json")
+
           # 5b. Enforce commercial epistemic firewall, Persona A surface hygiene, CAD SVG plates, twitter:image & zero orphan assets
           gem_html_low = html_bodies["gem.html"].lower()
           for bleed in ["anadarko-kagome-pilot.jpg", "cinnabar", "s-32", "saltwater hydrogeneration"]:
               if bleed in gem_html_low:
                   errors.append(f"gem.html epistemic bleed detected: '{bleed}' belongs on spec.html, not commercial gem.html")
+          for ledger_surface, ledger_low in [("ledger.html", html_bodies["ledger.html"].lower()), ("field-ledger.json", open("field-ledger.json", encoding="utf-8").read().lower())]:
+              for l_bleed in ["csv3sb5", "kagome", "cinnabar", "s-32", "saltwater hydrogeneration", "anadarko-kagome-pilot.jpg"]:
+                  if l_bleed in ledger_low:
+                      errors.append(f"{ledger_surface} Index 02 epistemic bleed detected: '{l_bleed}' belongs strictly on spec.html")
           index_html_low = html_bodies["index.html"].lower()
           for index_bleed in ["kagome lattice track", "kagome geometry", "gem-mining", "26 u.s.c."]:
               if index_bleed in index_html_low:
                   errors.append(f"index.html Persona A surface drift detected: '{index_bleed}' belongs on about.html or spec.html, not commercial index.html")
-          for p_gov in ["index.html", "about.html", "commercialization.html", "spec.html", "preprint-01.html", "llms-full.txt", "mandates.json"]:
+          for p_gov in ["index.html", "about.html", "commercialization.html", "spec.html", "preprint-01.html", "ledger.html", "llms-full.txt", "mandates.json", "field-ledger.json"]:
               if "under the beachwood helix corporation umbrella" in open(p_gov, encoding="utf-8").read().lower():
                   errors.append(f"Non-profit governance wording drift in {p_gov}: independent non-profit must not sit under C-Corp umbrella")
           required_page_assets = [
@@ -387,6 +519,7 @@ jobs:
               ("about.html", "assets/helix-clearing-og-v5.png"),
               ("sow.html", "assets/helix-clearing-og-v5.png"),
               ("agreement.html", "assets/helix-clearing-og-v5.png"),
+              ("ledger.html", "assets/field-ledger-og-v1.png"),
               ("commercialization.html", "assets/track02-clearing-og-v1.png"),
               ("commercialization.html", "assets/surface-tolling-boundary-plate.svg"),
               ("commercialization.html", "assets/sample-track02-specification.pdf"),
@@ -436,7 +569,7 @@ jobs:
                   expected_anchors = len(mandates.get("entity", {}).get("authorized_signatory", {}).get("verified_public_record_urls", []))
                   if tel.get("offsite_continuity_anchors_count") != expected_anchors:
                       errors.append(f"mandates.json telemetry: offsite_continuity_anchors_count drift ({tel.get('offsite_continuity_anchors_count')} vs {expected_anchors})")
-                  expected_endpoints = 19 + len(asset_files)
+                  expected_endpoints = 22 + len(asset_files)
                   if tel.get("verified_public_endpoints_count") != expected_endpoints:
                       errors.append(f"mandates.json telemetry: verified_public_endpoints_count drift ({tel.get('verified_public_endpoints_count')} vs {expected_endpoints})")
 

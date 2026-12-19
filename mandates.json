@@ -1,7 +1,7 @@
 {
   "canonical_url": "https://beachwoodquantum.com/mandates.json",
-  "schema_version": "1.6.0",
-  "last_verified": "2026-12-17",
+  "schema_version": "1.7.0",
+  "last_verified": "2026-12-19",
   "entity": {
     "legal_name": "The Beachwood Helix Corporation",
     "brand_name": "Beachwood Quantum",
@@ -125,7 +125,10 @@
       "sample_blueprint_exhibit_pdf": "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf",
       "track02_schema": "https://beachwoodquantum.com/track02-schema.json",
       "track02_archetypes": "https://beachwoodquantum.com/track02-archetypes.json",
-      "sample_track02_specification_pdf": "https://beachwoodquantum.com/assets/sample-track02-specification.pdf"
+      "sample_track02_specification_pdf": "https://beachwoodquantum.com/assets/sample-track02-specification.pdf",
+      "field_ledger": "https://beachwoodquantum.com/ledger.html",
+      "field_ledger_json": "https://beachwoodquantum.com/field-ledger.json",
+      "field_ledger_schema": "https://beachwoodquantum.com/field-ledger-schema.json"
     },
     "corporate_build_horizon": {
       "entity_structure": "Domestic U.S. C-Corporation (The Beachwood Helix Corporation)",
@@ -150,6 +153,11 @@
       "inaugural_release_date": "2026-12-18",
       "reference_url": "https://beachwoodquantum.com/#slmefe",
       "distribution_url": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/",
+      "ledger_url": "https://beachwoodquantum.com/ledger.html",
+      "ledger_json_url": "https://beachwoodquantum.com/field-ledger.json",
+      "latest_briefing_id": "briefing-01",
+      "latest_briefing_canonical_url": "https://beachwoodquantum.com/ledger.html#briefing-01",
+      "latest_distribution_url": "https://www.linkedin.com/pulse/field-slm-briefing-01-joshua-alan-robbins-k2eze",
       "reference_key_title": "Field [SLM] Reference Key — 6 Verified Definitions",
       "reference_key": [
         {
@@ -202,7 +210,7 @@
     "commercial_epistemic_bleed_hits": 0,
     "zero_tail_standalone_sow_ratio": "4 of 5 on sow.html (01, 02, 04, 05); 5 of 5 zero-tail / 0.0% closing fee",
     "on_site_payment_data_bytes_housed": 0,
-    "verified_public_endpoints_count": 31,
+    "verified_public_endpoints_count": 35,
     "offsite_continuity_anchors_count": 10,
     "attestation": "All numeric clearing benchmarks, Draft 2020-12 strict schema checks, epistemic firewall boundaries, and zero-payment-data-housing guards are machine-verified on every commit via GitHub Actions."
   },

@@ -4,7 +4,7 @@
   "description": "Independent Lower 48 upstream clearing standard (The Helix Price Guide, PV10-PV40; HX-12 / HX-24 / HX-60 / HX-NC), 515,000+ addressable Lower 48 APIs via stateless GEM overlay, bilateral 3-day / 90-day clearing programs, fixed-scope frontier compute verification specifications, Energy For Everyone — The Field SLM (id: slmefe), and calm operator-led invited speaking (+1-667-493-5648 | desk@beachwoodquantum.com).",
   "url": "https://beachwoodquantum.com/",
   "version": "1.7.0",
-  "lastVerified": "2026-12-19",
+  "lastVerified": "2026-12-22",
   "provider": {
     "organization": "The Beachwood Helix Corporation",
     "url": "https://beachwoodquantum.com/",
@@ -66,9 +66,9 @@
       "distributionUrl": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/",
       "ledgerUrl": "https://beachwoodquantum.com/ledger.html",
       "ledgerJsonUrl": "https://beachwoodquantum.com/field-ledger.json",
-      "latestBriefingId": "briefing-01",
-      "latestBriefingCanonicalUrl": "https://beachwoodquantum.com/ledger.html#briefing-01",
-      "latestDistributionUrl": "https://www.linkedin.com/pulse/field-slm-briefing-01-joshua-alan-robbins-k2eze",
+      "latestBriefingId": "briefing-02",
+      "latestBriefingCanonicalUrl": "https://beachwoodquantum.com/ledger.html#briefing-02",
+      "latestDistributionUrl": "https://www.linkedin.com/pulse/energy-everyone-field-slm-briefing-02-joshua-alan-robbins-irqjf",
       "referenceKeyTitle": "Field [SLM] Reference Key — 6 Verified Definitions",
       "referenceKey": [
         {

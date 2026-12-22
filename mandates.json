@@ -1,7 +1,7 @@
 {
   "canonical_url": "https://beachwoodquantum.com/mandates.json",
   "schema_version": "1.7.0",
-  "last_verified": "2026-12-19",
+  "last_verified": "2026-12-22",
   "entity": {
     "legal_name": "The Beachwood Helix Corporation",
     "brand_name": "Beachwood Quantum",
@@ -155,9 +155,9 @@
       "distribution_url": "https://www.linkedin.com/newsletters/energy-for-everyone-7005638539967164416/",
       "ledger_url": "https://beachwoodquantum.com/ledger.html",
       "ledger_json_url": "https://beachwoodquantum.com/field-ledger.json",
-      "latest_briefing_id": "briefing-01",
-      "latest_briefing_canonical_url": "https://beachwoodquantum.com/ledger.html#briefing-01",
-      "latest_distribution_url": "https://www.linkedin.com/pulse/field-slm-briefing-01-joshua-alan-robbins-k2eze",
+      "latest_briefing_id": "briefing-02",
+      "latest_briefing_canonical_url": "https://beachwoodquantum.com/ledger.html#briefing-02",
+      "latest_distribution_url": "https://www.linkedin.com/pulse/energy-everyone-field-slm-briefing-02-joshua-alan-robbins-irqjf",
       "reference_key_title": "Field [SLM] Reference Key — 6 Verified Definitions",
       "reference_key": [
         {

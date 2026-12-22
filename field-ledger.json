@@ -3,7 +3,7 @@
   "html_mirror_url": "https://beachwoodquantum.com/ledger.html",
   "ledger_schema": "https://beachwoodquantum.com/field-ledger-schema.json",
   "schema_version": "1.0.0",
-  "last_verified": "2026-12-19",
+  "last_verified": "2026-12-22",
   "publication": {
     "id": "slmefe",
     "title": "Energy For Everyone — The Field SLM",
@@ -56,15 +56,185 @@
   },
   "upcoming_briefings": [
     {
-      "id": "briefing-02",
-      "edition_number": 2,
-      "target_release_date": "2026-12-26",
-      "working_scope": "ERCOT Project No. 58000 15-20 year pre-energization minimum transmission billing rule & Q4 2026 Dallas Fed Eleventh District field-witness ledger",
-      "html_anchor": "https://beachwoodquantum.com/ledger.html#briefing-02",
+      "id": "briefing-03",
+      "edition_number": 3,
+      "target_release_date": "2026-12-29",
+      "working_scope": "Contracted 20-year Texas gas-to-compute and Gulf Coast LNG EPC cost floors vs. backwardated crude realizations & January 29, 2027 ERCOT Batch Zero deadlines",
+      "html_anchor": "https://beachwoodquantum.com/ledger.html#briefing-03",
       "status": "scheduled"
     }
   ],
   "briefings": [
+    {
+      "id": "briefing-02",
+      "edition_number": 2,
+      "epistemic_tier": "operational_primary_record",
+      "title": "Energy For Everyone: The Field SLM | Briefing 02",
+      "subtitle": "A Specific Language Model [SLM] of Verified Energy Invariants",
+      "published_at": "2026-12-22T12:00:03-05:00",
+      "published_at_utc": "2026-12-22T17:00:03Z",
+      "canonical_url": "https://beachwoodquantum.com/ledger.html#briefing-02",
+      "distribution_url": "https://www.linkedin.com/pulse/energy-everyone-field-slm-briefing-02-joshua-alan-robbins-irqjf",
+      "sections": [
+        {
+          "section_id": "opening-and-graphical-abstract",
+          "heading": null,
+          "paragraphs": [
+            "Welcome to the December 22, 2026, briefing.",
+            "In Briefing 01 (Robbins, 2026), we walked one West Texas chain from the acreage map to the tank battery to the substation fence. We closed on a simple requirement: an AI and quantum future depends on reliable energy and stable local communities. On financial spreadsheets, Permian oil barrels and ERCOT megawatts live in completely separate portfolios. In practice, they pull from the same skilled labor, steel, and electrical gear. Starting January 6, 2027, in Texas, new rules also separate real projects from paper queues. Here are the three areas that matter heading into 2027:",
+            "Graphical Abstract: Shared Texas craft labor across rising field costs, a backwardated WTI curve, and the January 6, 2027, PUCT large-load rule"
+          ]
+        },
+        {
+          "section_id": "field-execution",
+          "heading": "Field Execution: One Skilled Labor Pool Across Two Buildouts",
+          "paragraphs": [
+            "The bottleneck starts at the job-site gate before a single rig moves or a transformer gets set. In the December 16 Dallas Fed Q4 Energy Survey (Federal Reserve Bank of Dallas, 2026), oilfield support firms spelled it out plainly: \"The oil and gas construction industry is facing a significant labor shortage as experienced craft workers, operators, welders and supervisors are being drawn to large data center construction projects across Texas.\"",
+            "This is a familiar real-world pattern, just running in the opposite direction. Years ago, when oil companies raised wages in West Texas, local service jobs emptied out because workers followed the bigger paycheck. Today, that same wage pull is moving experienced oilfield hands out of Permian work and onto multi-year data-center construction sites.",
+            "According to the Federal Reserve Bank of Dallas (2026), adding a spare rig is now a $3 million to $5 million decision, and the main limit is finding qualified crews rather than finding steel iron. Across the Q4 survey tables, the cost and schedule pressure shows up clearly:",
+            "E&P lease operating expenses (LOE) rose to 50.6 (63.4 YoY).",
+            "Support-services input costs hit 56.4 (75.0 YoY).",
+            "Support-services wages and benefits reached 25.7 QoQ (47.2 YoY).",
+            "E&P supplier delivery times lengthened to 33.3 (compared with 28.2 across all firms, and 17.9 QoQ / 25.0 YoY for services, separate from the 2.5 QoQ / 11.1 YoY lag time in delivering a firm's own services).",
+            "Support-services prices received stood at 25.7 QoQ, and the support-services company outlook uncertainty index jumped to 35.9, up from 9.5 in Q3.",
+            "Those numbers do not stay in abstract survey indexes. Scarcer welders, operators, and supervisors, along with rising service bills, land directly on the lease ledger. Higher LOE squeezes margins on wells that are already running. Higher input costs and slower deliveries raise the cost and wait time to bring new wells online. At the end of the month, operating invoices have to be paid, and when a well stops making money, operations shuts it down. That cost and schedule pressure shows up in crew rosters and parts lead times months before it appears in corporate guidance."
+          ]
+        },
+        {
+          "section_id": "upstream-capital",
+          "heading": "Upstream Capital: Buy vs. Drill and the Falling Forward Curve",
+          "paragraphs": [
+            "Now consider what those tighter crews and rising operating bills mean for the main choice facing an oil operator: if you want more barrels, should you buy wells that are already producing, or drill new ones?",
+            "During the December 2 to 10 survey window, the Federal Reserve Bank of Dallas (2026) reported that geopolitical risk kept spot WTI at $84.67/bbl. One E&P executive summed up the dilemma honestly: \"How can I underwrite an oil strip for the next 24 months with any confidence? Cash flow is up, but what about growth, and where does it come from? Should I purchase barrels or drill for them? I can't be the only one who doesn't have the answers.\"",
+            "A second E&P respondent pointed directly to the problem: steep hedge costs on the \"falling knife\" of severe backwardation.",
+            "In plain terms, the forward curve determines which side of buy-versus-drill actually pays off:",
+            "Option 1: Buy existing producing wells. You get oil and cash flow on Day 1, with no wait for a drilling rig or an experienced completion crew.",
+            "Option 2: Drill new wells. You pay today's inflated rig, crew, and steel prices right now, and you wait months to sell the oil those wells eventually produce.",
+            "Buying existing producing barrels still carries real costs. It typically takes less capital than drilling new wells, depending on the well, but aging sites still require correctly managed capital to upgrade, equip, and optimize production. You still need real discipline on the lease to keep equipment running and protect margins.",
+            "When future oil prices sit above today's price (a market structure called contango), new drilling can absorb higher upfront costs because tomorrow's barrels sell for more. When future oil prices slope down below today's price (backwardation), the math flips against the driller. You end up paying peak crew costs today just to sell tomorrow's barrels into a cheaper price deck.",
+            "That downward slope is exactly what the December 18, 2026 NYMEX WTI futures settlement table shows (NYMEX, 2026):",
+            "January 2027 (CLF27): $81.25/bbl ahead of the December 21 expiry.",
+            "Active February 2027 (CLG27): $81.05/bbl.",
+            "March 2027 (CLH27): $80.21/bbl.",
+            "July 2027 (CLN27): $75.92/bbl.",
+            "August 2027 (CLQ27): $74.83/bbl, crossing below the industry's $75/bbl 2027 planning median (the 2027 planning average is $73/bbl; Federal Reserve Bank of Dallas, 2026).",
+            "December 2027 (CLZ27): $71.16/bbl.",
+            "June 2028 (CLM28): $68.22/bbl.",
+            "December 2028 (CLZ28): $66.97/bbl.",
+            "From active February 2027 to December 2028, that is a drop of $14.08/bbl (-17.4%) over 24 months. The U.S. Energy Information Administration Short-Term Energy Outlook (December 8, 2026, Table 2) points the same way, projecting 2027 WTI to slide -16.85% intra-year from $85.32/bbl in 1Q27 to $70.94/bbl in 4Q27 (U.S. Energy Information Administration, 2026).",
+            "This is also where industry behavior reflects the normal oilfield capital cycle. Operators raise drilling capital when prices are up and graphs look good, then cut expenses in a downturn to ride the wave. Some stay through the cycle, while others exit or retreat to conventional producing assets. Yet look at how the industry is positioning inside the same survey: 72% of horizontal E&Ps plan to hold activity flat while spending above budget, and 49% still cite drilling inventory as 2027's top M&A driver compared with only 16% citing existing production (Federal Reserve Bank of Dallas, 2026). With support-services input costs at a 75.0 YoY diffusion index today, drilling unpermitted locations sends flush new barrels straight down a falling curve toward $67/bbl. In short, rising costs paired with a falling price curve make new drilling harder to justify and generally favor buying producing barrels that can be sold while front-month prices remain higher.",
+            "At The Beachwood Helix Corporation, our Clearing Band prices strictly inside a 60-month producing (PDP) cash-flow ceiling. That discipline captures verified $81+ prompt barrels already online while keeping active permits and balloted Authorizations for Expenditure (AFEs) strictly separate from unpermitted inventory drift (The Beachwood Helix Corporation, 2026)."
+          ]
+        },
+        {
+          "section_id": "compute-grid-siting",
+          "heading": "Compute & Grid Siting: Why \"Not an Asset\" Collides With 286 Unleased Sites",
+          "paragraphs": [
+            "On the power side of the ledger, those same labor pressures sit alongside new Texas rules taking effect January 6, 2027.",
+            "On December 17, 2026, the Public Utility Commission of Texas (2026b) voted unanimously (5 to 0) to adopt the final order in Project No. 58000, amending 16 TAC §25.192 and §25.193 and adopting new §25.252. Here is what those rules do in plain English:",
+            "Transmission costs shift to year-round 12CP allocation, and the initial October 1, 2026 to September 30, 2027 measurement window is already running under §25.192(m)(2).",
+            "New large loads of 75 MW or more must sign at least a 20-year agreement (a Standard Large Load Interconnection Agreement under §25.252(d)(3)).",
+            "Developers must pay direct interconnection upgrades in cash with no utility allowances (direct-cash CIAC under §25.252(d)(2)).",
+            "Developers must post 60 months of minimum retail transmission collateral upfront (§25.252(d)(4)).",
+            "They must complete 180 consecutive monthly payments (15 years) based on the greater of three numbers: 85% of contracted peak demand, highest non-coincident peak, or 12CP (§25.252(d)(10)).",
+            "Billing starts at 85% as soon as the serving grid upgrades energize, whether the data-center campus is finished and running or not. If a developer exits early, 100% of all remaining unpaid months come due within 90 days (§25.252(d)(11)).",
+            "Most important of all is 16 TAC §25.252(d)(7). That rule states plainly that a transmission reservation \"is not a right to firm transmission service for operational purposes and is not an asset.\" In other words, a developer cannot sell, assign, sublet, or flip reserved megawatts separately from the physical site. You cannot lock up a spot in line at the substation and treat that queue position like a tradeable piece of property.",
+            "Now place that legal rule right next to ERCOT's Project No. 59142 report, filed December 10, 2026 (Public Utility Commission of Texas, 2026a). Across 429 surveyed facilities requesting 177.4 GW of power:",
+            "286 sites (67%), representing 61% of requested demand, have no end-use customer signed up.",
+            "That includes 137 of 243 (56%) data centers of 75 MW or more inside Batch Zero.",
+            "54% of surveyed sites (64% of requested demand) either changed ownership in the past 24 months or expect to transfer ownership.",
+            "Separate Batch Zero screening under Project No. 59142 Item 100 lists 344 qualified projects (180.1 GW) and 18 disqualified projects (11.2 GW), with studies stretching to October 2027 and a 2032 Base Load delivery warning flagged by PUCT Chair Thomas Gleeson on December 17, 2026.",
+            "The practical overlap is straightforward. If a developer's business model relies on holding an interconnection spot for a future buyer, or transferring a site to a higher bidder before an actual customer signs a lease, Texas law closes that exit. You cannot legally treat that slot as a standalone asset to trade, and if you stay in the queue you face cash upgrade bills, 60 months of collateral, and a 15-year billing clock that starts ticking even if the building sits empty."
+          ]
+        },
+        {
+          "section_id": "fifteen-year-power-clocks",
+          "heading": "Why \"Just Buy the Barrels\" Breaks Down Against 15-Year Power Clocks",
+          "paragraphs": [
+            "Put the oilfield math and the power-grid rule side by side, and a second structural mismatch shows up right away. Even though buying producing barrels beats drilling on a backwardated curve in theory, \"just buy the barrels\" breaks down at scale. Between 2021 and today, there simply is not enough equipped producing volume sitting where data-center requests want power.",
+            "When existing production cannot meet the demand in the right place, drilling becomes the default answer because new wells offer short initial payback scales. That short clock collides head-on with 15-year fixed agreements under the new Texas grid rules. Both upstream development capital and midstream throughput economics in the same field run on short-term cash recovery clocks. Neither naturally matches a 15-year flat obligation without structural friction."
+          ]
+        },
+        {
+          "section_id": "putting-it-together",
+          "heading": "Putting It Together",
+          "paragraphs": [
+            "One Texas craft workforce can only support so many simultaneous builds. Whether capital is evaluating unpermitted oil drilling locations along a falling $81.05 to $66.97 forward curve, or holding an unleased substation slot that Texas law states \"is not an asset,\" paper options face real limits once crew schedules, cash collateral, and 180-month billing clocks begin.",
+            "At The Beachwood Helix Corporation, we complete a plain tie-out of reported headlines against physical custody, contracts, and implementation timelines before capital commits. Over the next few years, bridging that gap does not come from defaulting to a 12,000-foot well on every location; it comes from upgrading existing field infrastructure and drilling optimally for the rock in front of you. If you are seeing different labor, equipment, or contract terms in your basin or county, we would welcome hearing how it looks from your side.",
+            "To receive a standardized GEM Clearing Report or Gate 1 Verification Specification, please contact desk@beachwoodquantum.com."
+          ]
+        }
+      ],
+      "exhibit_comparisons": [
+        {
+          "domain": "Field Execution (Dallas Fed Q4 2026)",
+          "headline_metric": "Separate Permian O&G vs. Texas data-center capital portfolios",
+          "metered_reality_metric": "Shared Texas craft-labor pool: services input costs 56.4 QoQ (75.0 YoY), E&P LOE 50.6 QoQ (63.4 YoY), supplier delivery time 33.3, $3M to $5M rig reactivations constrained by qualified crews"
+        },
+        {
+          "domain": "Upstream Capital (Dec. 18, 2026 NYMEX WTI & Dallas Fed)",
+          "headline_metric": "$84.67/bbl survey spot & 49% citing drilling inventory as 2027's top M&A driver (vs. 16% existing production)",
+          "metered_reality_metric": "Active CLG27 ($81.05/bbl) falls $14.08/bbl (-17.4%) to CLZ28 ($66.97/bbl), crossing below the $75.00/bbl 2027 planning median at Aug. 2027 (CLQ27: $74.83/bbl)"
+        },
+        {
+          "domain": "Compute & Grid Siting (PUCT Nos. 58000 & 59142, Effective Jan. 6, 2027)",
+          "headline_metric": "429 surveyed facilities requesting 177.4 GW (54% transferring or expecting to transfer ownership)",
+          "metered_reality_metric": "286 of 429 sites (67%) have no end-use customer while 16 TAC §25.252(d)(7) declares a reservation 'is not an asset' alongside direct-cash CIAC, 60-mo collateral, and a 180-month (15-yr) 85%/NCP/12CP floor"
+        }
+      ],
+      "citations": [
+        {
+          "index": 1,
+          "anchor_id": "b02-ref-1",
+          "citation_text": "The Beachwood Helix Corporation. (2026). Standardized GEM 50.0 Gross BOPD Clearing Benchmark & Redacted 3-Page Exhibit (Schema: https://beachwoodquantum.com/gem-archetypes.json). https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf",
+          "primary_urls": [
+            "https://beachwoodquantum.com/gem-archetypes.json",
+            "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf"
+          ]
+        },
+        {
+          "index": 2,
+          "anchor_id": "b02-ref-2",
+          "citation_text": "Federal Reserve Bank of Dallas. (2026, December 16). Oil and gas activity growth eases as costs rise, delivery times lengthen [Q4 2026 Dallas Fed Energy Survey; collected Dec. 2 to 10, 2026 across 118 Eleventh District firms: 79 E&P and 39 O&G support services]. https://www.dallasfed.org/research/surveys/des/2026/2604",
+          "primary_urls": [
+            "https://www.dallasfed.org/research/surveys/des/2026/2604"
+          ]
+        },
+        {
+          "index": 3,
+          "anchor_id": "b02-ref-3",
+          "citation_text": "NYMEX. (2026, December 18). WTI Light Sweet Crude Oil futures settlements (CLF27 through CLZ28) [Active Feb. 2027 CLG27 $81.05/bbl to Dec. 2028 CLZ28 $66.97/bbl; -$14.08/bbl (-17.4%) 24-month backwardation drop; CLF27 Jan. 2027 $81.25/bbl ahead of Dec. 21 expiry].",
+          "primary_urls": []
+        },
+        {
+          "index": 4,
+          "anchor_id": "b02-ref-4",
+          "citation_text": "Public Utility Commission of Texas. (2026a, December 10). ERCOT Data Center State and Community Impact Report and Batch Zero Eligibility Verification and Audit Report (Project No. 59142, Items 100 and 101, pp. 121 to 122).",
+          "primary_urls": []
+        },
+        {
+          "index": 5,
+          "anchor_id": "b02-ref-5",
+          "citation_text": "Public Utility Commission of Texas. (2026b, December 17). Order adopting amendments to 16 TAC §25.192 and §25.193; and new §25.252 (Project No. 58000, Items 89 and 90, pp. 174 to 207; Texas Register Receipts TRD 202605590 & TRD 202605591; effective Jan. 6, 2027).",
+          "primary_urls": []
+        },
+        {
+          "index": 6,
+          "anchor_id": "b02-ref-6",
+          "citation_text": "Robbins, J. (2026, December 18). Energy For Everyone: The Field SLM | Briefing 01. The Beachwood Helix Corporation Canonical Field Ledger. https://beachwoodquantum.com/ledger.html#briefing-01 (LinkedIn Pulse mirror: https://www.linkedin.com/pulse/field-slm-briefing-01-joshua-alan-robbins-k2eze)",
+          "primary_urls": [
+            "https://beachwoodquantum.com/ledger.html#briefing-01",
+            "https://www.linkedin.com/pulse/field-slm-briefing-01-joshua-alan-robbins-k2eze"
+          ]
+        },
+        {
+          "index": 7,
+          "anchor_id": "b02-ref-7",
+          "citation_text": "U.S. Energy Information Administration. (2026, December 8). Short-Term Energy Outlook (Table 2: 2027 WTI sliding -16.85% intra-year from $85.32/bbl in 1Q27 to $70.94/bbl in 4Q27).",
+          "primary_urls": []
+        }
+      ]
+    },
     {
       "id": "briefing-01",
       "edition_number": 1,

@@ -484,9 +484,9 @@ jobs:
 
               lp = LedgerParityParser()
               lp.feed(html_bodies["ledger.html"])
-              b01 = field_ledger.get("briefings", [{}])[0]
-              json_paragraphs = [p for sec in b01.get("sections", []) for p in sec.get("paragraphs", [])]
-              json_citations = [c.get("citation_text") for c in b01.get("citations", [])]
+              all_briefings = field_ledger.get("briefings", [])
+              json_paragraphs = [p for b in all_briefings for sec in b.get("sections", []) for p in sec.get("paragraphs", [])]
+              json_citations = [c.get("citation_text") for b in all_briefings for c in b.get("citations", [])]
               json_terms = [{"term": t["term"], "definition": t["definition"]} for t in field_ledger.get("reference_key", {}).get("terms", [])]
               mandates_terms = mandates.get("publications", [{}])[0].get("reference_key", [])
 

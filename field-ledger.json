@@ -3,7 +3,7 @@
   "html_mirror_url": "https://beachwoodquantum.com/ledger.html",
   "ledger_schema": "https://beachwoodquantum.com/field-ledger-schema.json",
   "schema_version": "1.0.0",
-  "last_verified": "2026-12-22",
+  "last_verified": "2026-12-29",
   "publication": {
     "id": "slmefe",
     "title": "Energy For Everyone — The Field SLM",
@@ -56,15 +56,281 @@
   },
   "upcoming_briefings": [
     {
-      "id": "briefing-03",
-      "edition_number": 3,
-      "target_release_date": "2026-12-29",
-      "working_scope": "Contracted 20-year Texas gas-to-compute and Gulf Coast LNG EPC cost floors vs. backwardated crude realizations & January 29, 2027 ERCOT Batch Zero deadlines",
-      "html_anchor": "https://beachwoodquantum.com/ledger.html#briefing-03",
+      "id": "briefing-04",
+      "edition_number": 4,
+      "target_release_date": "2027-01-05",
+      "working_scope": "Upgrading the Existing Field: Permian brownfield vs. new-drill breakeven cushions at $70.94/bbl 4Q27 STEO WTI (4.80x to 29.05x), 27.61% New Mexico import share of Texas Delaware SWD, 4.60x thermal desalination cost multiples, and Reeves County TPDES produced-water discharge dockets",
+      "html_anchor": "https://beachwoodquantum.com/ledger.html#briefing-04",
       "status": "scheduled"
     }
   ],
   "briefings": [
+    {
+      "id": "briefing-03",
+      "edition_number": 3,
+      "epistemic_tier": "operational_primary_record",
+      "title": "Energy For Everyone: The Field SLM | Briefing 03: The Decoupled Basin",
+      "subtitle": "A Specific Language Model [SLM] of Verified Energy Invariants",
+      "published_at": "2026-12-29T09:14:59-05:00",
+      "published_at_utc": "2026-12-29T14:14:59Z",
+      "canonical_url": "https://beachwoodquantum.com/ledger.html#briefing-03",
+      "distribution_url": "https://www.linkedin.com/pulse/energy-everyone-field-slm-briefing-03-decoupled-basin-robbins-fg83e",
+      "sections": [
+        {
+          "section_id": "opening-and-graphical-abstract",
+          "heading": null,
+          "paragraphs": [
+            "Tuesday, December 29, 2026 | The Beachwood Helix Corporation | Joshua Alan Robbins",
+            "These data centers are not the problem. Across West Texas and the Gulf Coast, gigawatt-scale computing and liquefaction builds are stepping onto acreage that never appeared on a traditional subsurface structure map. For forty years, Texas oilfield budgeting relied on one dependable reflex: whenever crude prices softened, rigs stacked, fabrication yards loosened, and field service rates followed oil down. That reflex broke in 2026. Corporate balance sheets are now signing twenty-year power, land, water, and turbine maintenance contracts stretching to 2046, anchoring industrial input prices even as the forward crude forecast steps lower. Bridging softening barrels and rising power demand requires upgrading existing field iron and drilling strictly for the rock in front of each operator rather than defaulting to brute-force 12,000-foot laterals on every pad. Between corporate paper signed through 2046 and real megawatts or barrels delivered in 2027 sits one scarce physical bottleneck: qualified human craft custody on the ground.",
+            "Graphical Abstract: EIA STEO forecast (Table 2, released Dec. 8, 2026; modeling cutoff Dec. 3, 2026), plotting the 2027 WTI quarterly step-down from $85.32/bbl in 1Q27 to $70.94/bbl in 4Q27 with a $78.85/bbl annual average."
+          ]
+        },
+        {
+          "section_id": "price-deck-and-operating-leverage",
+          "heading": "1. The 2027 Price Deck and Operating Leverage",
+          "paragraphs": [
+            "Every 2027 capital budget in Texas begins with a softening crude forecast paired against firmer industrial gas demand. In Table 2 of its December 2026 Short-Term Energy Outlook (released December 8, 2026, with a December 3, 2026 modeling cutoff), the U.S. Energy Information Administration (2026) sets out the baseline federal price forecast:",
+            "WTI crude oil (EIA STEO forecast): 2025 actual average of $65.40/bbl and 2026 estimate of $87.00/bbl, followed by a 2027 quarterly step-down from $85.32/bbl in 1Q27 to $82.66/bbl in 2Q27, $77.03/bbl in 3Q27, and $70.94/bbl in 4Q27.",
+            "WTI annual and intra-year compression: A volume-weighted 2027 annual average of $78.85/bbl, representing a -$14.38/bbl (-16.85%) intra-2027 decline from 1Q27 to 4Q27 and a -$8.15/bbl (-9.37%) year-over-year drop from 2026.",
+            "Natural gas benchmarks (2027 EIA STEO forecast): Henry Hub spot averaging $2.91/MMBtu ($3.02/Mcf) and Electric Power Sector delivered gas averaging $3.12/MMBtu, compared with $3.91/MMBtu in 2026.",
+            "To measure how that quarterly crude slide hits an operating lease before accounting for water hauling or craft-wage inflation, The Beachwood Helix Corporation (2026) applies its GEM Stage 1 baseline, defined as an undiscounted, flat-production monthly cash-flow screen in the GEM Mapped Asset System for one operated 50.0 gross BOPD Texas oil lease at a 75.0% net revenue interest (30.4 days/month, 37.5 net BOPD equal to 1,140.0 net bbl/month, 0 gas revenue credited, 7.1% combined Texas severance and ad valorem tax load, $10,000/month fixed lease operating expense, and zero saltwater disposal drag):",
+            "1Q27 ($85.32/bbl WTI): $97,264.80/mo gross net revenue and $80,359.00/mo net operating income (NOI).",
+            "2027 annual average ($78.85/bbl WTI): $89,889.00/mo gross net revenue and $73,506.88/mo NOI.",
+            "$75.00/bbl planning median: $85,500.00/mo gross net revenue and $69,429.50/mo NOI.",
+            "4Q27 ($70.94/bbl WTI): $80,871.60/mo gross net revenue and $65,129.72/mo NOI.",
+            "Fixed monthly operating overhead creates immediate downward leverage on field cash flow. Stepping down from 1Q27 to 4Q27 under the EIA STEO forecast trims monthly gross net revenue by $16,393.20 (-16.85%), yet cuts monthly NOI by $15,229.28 (-18.95%) after Texas production taxes and fixed $10,000/month lease operating expense. Once fixed lease costs stay sticky instead of falling alongside crude, every dollar lost on the barrel comes straight out of operator margin before a single workover rig or vacuum truck rolls through the gate."
+          ]
+        },
+        {
+          "section_id": "brownfield-upgrades-vs-drilling",
+          "heading": "2. Brownfield Upgrades vs. Brute-Force Drilling",
+          "paragraphs": [
+            "Late-2026 capital allocation reflects a disciplined split between debottlenecking connected brownfield steel and separating pure rock consolidation from midstream pipe custody. On December 21, 2026, the U.S. Department of Energy (2026) announced Defense Production Act Title III brownfield refining selections pairing $26.18 million in federal funding with $104.22 million in private capital, putting $130.40 million to work across seven existing U.S. refineries at a 3.98:1 private-to-public leverage ratio. Across roughly 40,000 barrels per day of targeted capacity additions, those brownfield upgrades price near $3,260 per flowing barrel per day with a reported 12 to 24 month completion window (Dlouhy, 2026). In Texas, federal cost-share awards went directly into existing inland processing units at Big Spring ($5.94 million) and Tyler ($1.28 million) rather than multi-year greenfield construction (U.S. Department of Energy, 2026).",
+            "Major Permian transactions closed during the same December window confirm how sharply institutional balance sheets now separate subsurface inventory from gathering, processing, and water infrastructure. When Diamondback Energy closed its Double Eagle IV and V acquisition on December 18 for roughly $2.15 billion in cash plus 15,561,280 shares of common stock, its prospectus supplement reported one pure upstream segment with zero midstream or water-infrastructure operations attached (Diamondback Energy, Inc., 2026). Conversely, Targa Resources' proposed Kinetik combination concentrates directly on molecular custody, adding roughly 4,000 miles of pipe and 2.8 Bcf/d of Delaware Basin gathering and processing capacity tied into long-haul Gulf Coast takeaway corridors (Targa Resources Corp., 2026). Upstream buyers are paying for contiguous rock, while midstream balance sheets carry the steel moving gas and liquids out of the basin."
+          ]
+        },
+        {
+          "section_id": "project-kilby-reeves-permits-craft-labor",
+          "heading": "3. Field Anchor A: Project Kilby, Reeves County Permits, and Craft Labor",
+          "paragraphs": [
+            "Reeves County shows what happens when an off-grid gigawatt power plant lands inside an active Permian oilfield corridor. Project Kilby is being developed near Pecos by Energy Forge One LLC, a partnership between Chevron and Joulent. On June 23, 2026, Texas Pacific Land Corp. disclosed a $42.5 million Reeves County surface land and brackish groundwater rights transaction with Chevron U.S.A. Inc. carrying payment schedules through 2046 (Texas Pacific Land Corp., 2026). Public project materials from Energy Forge One LLC (2026) state that cooling and plant operations rely on \"non-potable groundwater sources\" while working \"to advance solutions to enable use of treated produced water\" over coming years, marking produced-water reuse as a longer-term engineering goal rather than an immediate 2027 cooling supply.",
+            "Basin-wide water arithmetic explains that caution. Permian operations already generate roughly 25.3 million bbl/d of produced water (Texas Produced Water Consortium, 2026). Conventional saltwater disposal averages near $0.75/bbl compared with $2.00 to $3.00/bbl for industrial treatment, leaving a +$1.25 to +$2.25/bbl cost spread that someone's balance sheet must absorb before produced water replaces brackish aquifers at utility scale (Mulder, 2026).",
+            "Air-permitting records in TCEQ Docket No. 2026-1292-AIR detail the physical iron behind Project Kilby: 46 proposed off-grid natural-gas turbines (five GE 7HA.02 units, 12 Solar T350 units, and 29 Solar T130 simple-cycle units) configured for roughly 2,476 MW of nominal generation alongside 393 MW of early power, under an explicit permit condition that the plant will not connect or sell electricity to the local utility grid (Texas Commission on Environmental Quality, 2026). Those unit-level permit ratings sit alongside Chevron's roughly 2.67 GW joint-venture headline capacity and its 20-year take-or-pay power purchase agreement with Microsoft supporting roughly 2 GW of data-center load (Chevron Corporation, 2026), fed by the 22.23-mile, 36-inch WWM Operating \"CHEVRON POWER LATERAL\" on the state pipeline construction roster (Railroad Commission of Texas, 2026).",
+            "While twenty-year power infrastructure ramps up in Reeves County, new oilfield drilling permits in the exact same county compressed sharply entering year-end. Live Railroad Commission Electronic Workspace Application records retrieved December 28, 2026 show 472 original approved Form W-1 permits in Reeves County during calendar year 2026 (457 new-drill applications, 8 recompletions, and 7 administrative field transfers, comprising 470 active approvals and 2 cancellations alongside 247 approved amendments), peaking at 76 original approvals in August before dropping 80% to 40 in October, 20 in November, and 15 in December (Railroad Commission of Texas, 2026).",
+            "Even an 80% fourth-quarter pullback in new Reeves County drilling permits has not softened West Texas craft labor rates. Active December 2026 public job-board listings in Pecos advertise $40 to $55 per hour for qualified ASME B31.3 pipe welders. Federal May 2025 wage statistics count 52,000 payroll welders across Texas at median annual pay of $53,340 statewide, $61,410 in Midland, and $63,470 in Odessa, while national occupational profiles place 63% of welders inside fixed manufacturing shops rather than field construction, leaving fewer than 20,000 non-shop welders statewide to cover every active lease battery, lateral, refinery turnaround, LNG train, and off-grid turbine pad in Texas (U.S. Bureau of Labor Statistics, 2026)."
+          ]
+        },
+        {
+          "section_id": "gulf-coast-lng-and-grid-colocation",
+          "heading": "4. Field Anchor B: Gulf Coast LNG and Grid Co-Location",
+          "paragraphs": [
+            "Four hundred miles southeast at the Port of Brownsville, Gulf Coast liquefaction pulls on the exact same Permian gas supply, turbine queues, and high-pressure welding crews. On December 17, 2026, NextDecade and TotalEnergies announced a strategic framework spanning 18 MTPA of proposed liquefaction across Rio Grande LNG Train 6 (6 MTPA, targeting final investment decision in the second half of 2027) and the two-train RG2 expansion (12 MTPA), pairing a 25% TotalEnergies joint-venture equity structure with an approximate $120.84 million common-stock placement, a 20-year 1.5 MTPA free-on-board offtake agreement, and affiliate equity support for Train 6 (NextDecade Corporation, 2026). Four days later, Baker Hughes signed a lifecycle services agreement covering four Frame 7 gas turbines and 12 centrifugal compressors across Rio Grande LNG Trains 4 and 5 extending through 2046, locking post-construction rotating-equipment maintenance across the same twenty-year horizon (Baker Hughes Company, 2026).",
+            "Inside the main Texas grid, reliability modeling shows why existing thermal plants cannot step aside while large loads scale. In Table 10 of its December 18, 2026 Long-Term System Assessment Current Trends case, the Electric Reliability Council of Texas (2026a) cut modeled generation retirements through 2041 down to 2,886 MW (560 MW coal, 2,319 MW gas, and 7 MW wind), an 88.38% reduction from the 24,844 MW retirement total assumed in 2024, yet still projected 1,580 Large Flexible Load curtailment hours totaling 3,928 GWh in 2031. Across the 185 GW of tracked on-site generation reported in PUCT Project No. 59142, roughly half consists of backup-only units and just 3% is currently operational (Public Utility Commission of Texas, 2026). Where large loads do co-locate directly with existing baseload generation, regulators are requiring strict emergency recall: under PUCT Docket No. 59399 and PURA §39.169, the December 11 Final Order approving 1,200 MW of co-located load between Amazon Data Services, Inc. and Vistra's Comanche Peak nuclear plant enforces a 30-minute ERCOT emergency recall obligation (Public Utility Commission of Texas, 2026)."
+          ]
+        },
+        {
+          "section_id": "five-q1-2027-gates",
+          "heading": "5. Five Q1 2027 Gates",
+          "paragraphs": [
+            "Even behind-the-meter generation remains bound to Texas statutory calendars, interconnect security rules, and tax-code debates. Five first-quarter 2027 dates govern capital commitments across the state:",
+            "Exhibit Plate: Five Q1 2027 Gates: Jan. 6, Jan. 12, Jan. 19, Jan. 29, and Mar. 31 schedule assumption.",
+            "January 6, 2027: Revised large-load rules under 16 TAC §§25.192, 25.193, and 25.252 take legal effect, including §25.252(d)(7) establishing that a transmission queue reservation \"is not an asset,\" alongside a mandatory 20-year Standard Large Load Interconnection Agreement (SLLIA), cash contributions for direct upgrades, 60-month collateral, and a 180-month minimum billing floor (Public Utility Commission of Texas, 2026).",
+            "January 12, 2027: The 90th Texas Regular Legislative Session convenes at noon under Tex. Const. art. III, §5(a), opening floor debate on competing proposals (SB 293 and HB 1139 versus HB 167 and HB 408) governing Tax Code §151.359 data-center sales-tax exemptions that the Texas Comptroller of Public Accounts (2026) estimates at $6.586 billion in foregone revenue for FY27-28 and $15.722 billion across FY27-32.",
+            "January 19, 2027: Texas gubernatorial inauguration under Tex. Const. art. IV, §4.",
+            "January 29, 2027: ERCOT's 5:00 PM CT receipt cutoff for Batch Zero withdrawals, load reductions, and composition changes arrives alongside the close-of-business one-time voltage ride-through (VRT) dynamic-model update deadline, following December working-group results showing 69% of roughly 260 tested large computational loads failed initial VRT screening (Electric Reliability Council of Texas, 2026b).",
+            "March 31, 2027: ERCOT's published schedule assumption for the PUCT Batch Zero complaint horizon (Electric Reliability Council of Texas, 2026b)."
+          ]
+        },
+        {
+          "section_id": "three-january-decision-gates",
+          "heading": "6. Three January Decision Gates and the 2046 Craft Test",
+          "paragraphs": [
+            "For principals deploying capital across Texas energy and compute infrastructure this winter, three operational gates separate durable cash flow from narrative drift before January closes:",
+            "Upstream Capital on a 16.85% Crude and 18.95% NOI Step-Down: Underwrite producing leases and brownfield workovers against $70.94/bbl fourth-quarter WTI rather than hoping field service bills drop with oil. Reeves County original W-1 permits have already fallen 80% from their August peak while industrial labor rates stay bid up by twenty-year power builds, rewarding low-cost brownfield optimization over reflex greenfield drilling.",
+            "Large-Load and Behind-the-Meter Power Ahead of January 6 and January 29: Strip speculative queue positions out of site valuations before 16 TAC §25.252(d)(7) codifies that a reservation is not a transferable asset on January 6, and verify dynamic VRT compliance and physical gas lateral custody before ERCOT's dual January 29 Batch Zero cutoffs separate real engineering teams from paper applicants.",
+            "Midstream, Permitted Surface-Water Discharge and Treatment, and Craft Custody: Price the +$1.25 to +$2.25/bbl spread between saltwater disposal and industrial water treatment directly into long-term facility budgets, secure permitted discharge or gathering corridors early, and verify who actually holds crew custody in the field.",
+            "Boardrooms in Houston, Redmond, and Paris can sign take-or-pay power, water, and turbine service covenants running all the way to 2046. Out on Highway 285 south of Pecos, not a single cubic foot of fuel gas reaches a turbine combustor and not a single barrel clears a lease header until a master welder sets the bevel, runs a clean root pass on 36-inch steel, and signs the weld map in person."
+          ]
+        },
+        {
+          "section_id": "edition-reference-key",
+          "heading": "Reference Key (3 Active #slmefe Terms)",
+          "paragraphs": [
+            "Decoupled Input Floor: Structural market condition in which twenty-year contracted power and LNG builds hold craft labor, turbine slots, and field construction bids firm even while quarterly WTI crude prices step down.",
+            "Quasi-Islanded BTM: Behind-the-meter power generation isolated from utility grid export that still depends on state air permitting, groundwater or produced-water economics, pipeline laterals, and legislative tax rules.",
+            "VRT Update Cliff: The close-of-business January 29, 2027 ERCOT deadline requiring Batch Zero large computational loads to submit compliant dynamic voltage ride-through models after 69% failed initial screening.",
+            "The Beachwood Helix Corporation | desk@beachwoodquantum.com"
+          ]
+        }
+      ],
+      "exhibit_comparisons": [
+        {
+          "domain": "Upstream Crude & GEM Stage 1 (EIA Dec. 2026 STEO Table 2)",
+          "headline_metric": "WTI spot forecast slides 16.85% intra-2027 from $85.32/bbl (1Q27) to $70.94/bbl (4Q27) ($78.85/bbl annual; $75.00/bbl planning median)",
+          "metered_reality_metric": "Fixed $10,000/mo base LOE on 37.5 Net BOPD (1,140.0 net bbl/mo at 30.4 d/mo, 7.1% TX severance and ad valorem tax) widens Stage 1 NOI decline to 18.95% ($80,359.00/mo in 1Q27 to $65,129.72/mo in 4Q27; $69,429.50/mo at $75 WTI)"
+        },
+        {
+          "domain": "20-Year Gas-to-Compute & Gulf Coast LNG (TCEQ, PUCT & SEC Filings)",
+          "headline_metric": "Chevron ~2.67 GW Project Kilby (20-yr Microsoft PPA, pre-FID) & NextDecade 18 MTPA Train 6 / RG2 expansion framework",
+          "metered_reality_metric": "TCEQ 2026-1292-AIR applies for 46 off-grid turbines (~2,476 MW + 393 MW early power); PUCT No. 59399 approves 1,200 MW Comanche Peak co-location under PURA §39.169 (30-min recall); Baker Hughes locks Trains 4 & 5 turbine maintenance through 2046"
+        },
+        {
+          "domain": "Reeves Craft Floor, Q1 2027 Gates & DOE DPA Title III (RRC, ERCOT & DOE)",
+          "headline_metric": "472 CY26 Reeves Co. original W-1 approvals (-80% Aug. 76 to Dec. 15) & 185 GW reported ERCOT on-site generation",
+          "metered_reality_metric": "Pecos pipe-welder ads hold $40 to $55/hr (<20,000 non-shop TX welders); ~half of 185 GW backup-only (3% operational) ahead of Jan. 6 Rule 25.252, Jan. 12 90th Session ($6.586B FY27-28 §151.359), Jan. 29 5:00 PM CT Batch Zero / 69% VRT cliff, and $130.40M (3.98:1, ~$3,260/bpd) brownfield refinery upgrades"
+        }
+      ],
+      "citations": [
+        {
+          "index": 1,
+          "anchor_id": "b03-ref-1",
+          "citation_text": "Baker Hughes Company. (2026, December 21). Baker Hughes secures significant long-term lifecycle services agreement supporting NextDecade's Rio Grande LNG operations [Press release]. https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Secures-Significant-Long-Term-Lifecycle-Services-Agreement-Supporting-NextDecades-Rio-Grande-LNG-Operations/default.aspx",
+          "primary_urls": [
+            "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Secures-Significant-Long-Term-Lifecycle-Services-Agreement-Supporting-NextDecades-Rio-Grande-LNG-Operations/default.aspx"
+          ]
+        },
+        {
+          "index": 2,
+          "anchor_id": "b03-ref-2",
+          "citation_text": "The Beachwood Helix Corporation. (2026). GEM Stage 1 operating leverage baseline and standardized clearing exhibit. https://beachwoodquantum.com/gem-archetypes.json ; https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf",
+          "primary_urls": [
+            "https://beachwoodquantum.com/gem-archetypes.json",
+            "https://beachwoodquantum.com/assets/sample-blueprint-exhibit.pdf"
+          ]
+        },
+        {
+          "index": 3,
+          "anchor_id": "b03-ref-3",
+          "citation_text": "Chevron Corporation. (2026, November 5). Investor presentation (Slides 42-43: Project Kilby capacity and Microsoft PPA framework).",
+          "primary_urls": []
+        },
+        {
+          "index": 4,
+          "anchor_id": "b03-ref-4",
+          "citation_text": "Diamondback Energy, Inc. (2026, December 21). Prospectus supplement (Form 424B7, Reg. No. 333-291708). U.S. Securities and Exchange Commission.",
+          "primary_urls": []
+        },
+        {
+          "index": 5,
+          "anchor_id": "b03-ref-5",
+          "citation_text": "Dlouhy, J. A. (2026, December 22). US aims to boost refining 40,000 barrels per day amid crunch. Bloomberg.",
+          "primary_urls": []
+        },
+        {
+          "index": 6,
+          "anchor_id": "b03-ref-6",
+          "citation_text": "Electric Reliability Council of Texas. (2026a, December 18). 2026 Long-Term System Assessment (Current Trends case, Table 10, p. 46).",
+          "primary_urls": []
+        },
+        {
+          "index": 7,
+          "anchor_id": "b03-ref-7",
+          "citation_text": "Electric Reliability Council of Texas. (2026b, December 18). Batch Zero operational deadlines: Market Notice M-E121826-01 and Large Load Working Group VRT communication and update process presentation. https://www.ercot.com/services/comm/mkt_notices/M-E121826-01 ; https://www.ercot.com/files/docs/2026/12/17/BZ-VRT-Communication-and-Update-Process_Dec2026-LLWG.pdf",
+          "primary_urls": [
+            "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+            "https://www.ercot.com/files/docs/2026/12/17/BZ-VRT-Communication-and-Update-Process_Dec2026-LLWG.pdf"
+          ]
+        },
+        {
+          "index": 8,
+          "anchor_id": "b03-ref-8",
+          "citation_text": "Energy Forge One LLC. (2026). Project Kilby: Gas-fired power generation for AI data centers. https://kilby.com/project/",
+          "primary_urls": [
+            "https://kilby.com/project/"
+          ]
+        },
+        {
+          "index": 9,
+          "anchor_id": "b03-ref-9",
+          "citation_text": "Mulder, B. (2026, December 22). Permian Basin oil and gas producers pitch their wastewater to thirsty data centers. The Texas Tribune. https://www.texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water/",
+          "primary_urls": [
+            "https://www.texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water/"
+          ]
+        },
+        {
+          "index": 10,
+          "anchor_id": "b03-ref-10",
+          "citation_text": "NextDecade Corporation. (2026, December 17). NextDecade and TotalEnergies announce strategic Train 6 and RG2 framework agreement (Form 8-K, Exhibit 99.1). U.S. Securities and Exchange Commission. https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+          "primary_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm"
+          ]
+        },
+        {
+          "index": 11,
+          "anchor_id": "b03-ref-11",
+          "citation_text": "Public Utility Commission of Texas. (2026, December). Project No. 58000 (Items 89-90: Adoption of 16 TAC §§25.192, 25.193, and 25.252); Project No. 59142 (Items 100-101 and December 17 open-meeting record on on-site generation); and Docket No. 59399 (Final Order, Item 106: Comanche Peak co-location under PURA §39.169).",
+          "primary_urls": []
+        },
+        {
+          "index": 12,
+          "anchor_id": "b03-ref-12",
+          "citation_text": "Railroad Commission of Texas. (2026). Electronic Workspace Application (EWA) Form W-1 drilling permits query for Reeves County (42-389, CY2026, retrieved December 28, 2026) and 2026 calendar-year pipeline construction list (September 18, 2026: Chevron Power Lateral). https://webapps2.rrc.texas.gov/EWA/drillingPermitsQueryAction.do ; https://www.rrc.texas.gov/media/slyfbohn/pdf_2026-cy-pipeline-construction_sept18-2026.pdf",
+          "primary_urls": [
+            "https://webapps2.rrc.texas.gov/EWA/drillingPermitsQueryAction.do",
+            "https://www.rrc.texas.gov/media/slyfbohn/pdf_2026-cy-pipeline-construction_sept18-2026.pdf"
+          ]
+        },
+        {
+          "index": 13,
+          "anchor_id": "b03-ref-13",
+          "citation_text": "Targa Resources Corp. (2026, November 30). Written communication pursuant to Rule 425 (Delaware Basin gathering and processing combination). U.S. Securities and Exchange Commission.",
+          "primary_urls": []
+        },
+        {
+          "index": 14,
+          "anchor_id": "b03-ref-14",
+          "citation_text": "Texas Commission on Environmental Quality. (2026). Docket No. 2026-1292-AIR: Energy Forge One LLC / Kilby Plant application backup. https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2026/2026-1292-air-appr.pdf",
+          "primary_urls": [
+            "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2026/2026-1292-air-appr.pdf"
+          ]
+        },
+        {
+          "index": 15,
+          "anchor_id": "b03-ref-15",
+          "citation_text": "Texas Comptroller of Public Accounts. (2026, December). Texas data center sales tax exemption revenue report (FY27-28 and FY27-32).",
+          "primary_urls": []
+        },
+        {
+          "index": 16,
+          "anchor_id": "b03-ref-16",
+          "citation_text": "Texas Pacific Land Corp. (2026, June 23). Current report (Form 8-K): Reeves County land and brackish groundwater rights transaction. U.S. Securities and Exchange Commission.",
+          "primary_urls": []
+        },
+        {
+          "index": 17,
+          "anchor_id": "b03-ref-17",
+          "citation_text": "Texas Produced Water Consortium. (2026, November). 2026 Texas Produced Water Consortium report to the Texas Legislature. Texas Tech University. https://www.depts.ttu.edu/research/tx-water-consortium/2026-report.php?v=previous",
+          "primary_urls": [
+            "https://www.depts.ttu.edu/research/tx-water-consortium/2026-report.php?v=previous"
+          ]
+        },
+        {
+          "index": 18,
+          "anchor_id": "b03-ref-18",
+          "citation_text": "U.S. Bureau of Labor Statistics. (2026). Occupational Employment and Wage Statistics (May 2025) and Occupational Outlook Handbook: SOC 51-4121 (Welders, cutters, solderers, and brazers). https://www.bls.gov/oes/current/oes514121.htm ; https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm",
+          "primary_urls": [
+            "https://www.bls.gov/oes/current/oes514121.htm",
+            "https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm"
+          ]
+        },
+        {
+          "index": 19,
+          "anchor_id": "b03-ref-19",
+          "citation_text": "U.S. Department of Energy. (2026, December 21). Project selections: Defense Production Act Title III refinery projects (HGEO table). https://www.energy.gov/hgeo/project-selections-defense-production-act-title-iii-refinery-projects",
+          "primary_urls": [
+            "https://www.energy.gov/hgeo/project-selections-defense-production-act-title-iii-refinery-projects"
+          ]
+        },
+        {
+          "index": 20,
+          "anchor_id": "b03-ref-20",
+          "citation_text": "U.S. Energy Information Administration. (2026, December 8). Short-Term Energy Outlook, Table 2: Energy prices. https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf",
+          "primary_urls": [
+            "https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf"
+          ]
+        }
+      ]
+    },
     {
       "id": "briefing-02",
       "edition_number": 2,

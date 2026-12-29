@@ -519,7 +519,7 @@ jobs:
               ("about.html", "assets/helix-clearing-og-v5.png"),
               ("sow.html", "assets/helix-clearing-og-v5.png"),
               ("agreement.html", "assets/helix-clearing-og-v5.png"),
-              ("ledger.html", "assets/field-ledger-og-v1.png"),
+              ("ledger.html", "assets/field-ledger-og-v2.png"),
               ("commercialization.html", "assets/track02-clearing-og-v1.png"),
               ("commercialization.html", "assets/surface-tolling-boundary-plate.svg"),
               ("commercialization.html", "assets/sample-track02-specification.pdf"),

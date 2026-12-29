@@ -112,7 +112,7 @@
 
   <path d="M 492.8 342.5 Q 626.4 217.6 759.9 259.6" fill="none" stroke="#58b8a6" stroke-width="1.35" stroke-dasharray="5 4" opacity="0.9" marker-end="url(#arrow-teal-sm)" />
 
-  <!-- Original HQ: Oklahoma City, OK (50 Penn Place) — callout cleanly in open Gulf water -->
+  <!-- Original HQ: Oklahoma City, OK (50 Penn Place): callout cleanly in open Gulf water -->
   <g transform="translate(492.8, 342.5)">
     <circle r="9" fill="none" stroke="#cfa75f" stroke-width="1.1" opacity="0.55" />
     <circle r="4.5" fill="#11171b" stroke="#cfa75f" stroke-width="1.6" />

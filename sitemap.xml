@@ -26,31 +26,31 @@
   </url>
   <url>
     <loc>https://beachwoodquantum.com/gem.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://beachwoodquantum.com/agreement.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://beachwoodquantum.com/sow.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://beachwoodquantum.com/spec.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://beachwoodquantum.com/preprint-01.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://beachwoodquantum.com/field-ledger-schema.json</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -92,13 +92,13 @@
   </url>
   <url>
     <loc>https://beachwoodquantum.com/gem-schema.json</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://beachwoodquantum.com/gem-archetypes.json</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -110,13 +110,13 @@
   </url>
   <url>
     <loc>https://beachwoodquantum.com/track02-schema.json</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://beachwoodquantum.com/track02-archetypes.json</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>

@@ -3,7 +3,7 @@
   "specification_schema": "https://beachwoodquantum.com/track02-schema.json",
   "schema_version": "1.0.0",
   "last_verified": "2026-12-17",
-  "architecture_note": "Four counterparty-blind Track 02 reference specifications (three <= 24-month clearing pathways plus one thermodynamic disqualifier) published by The Beachwood Helix Corporation for Turn-1 verification on commercialization.html. Every Track 02 deployment stops strictly downstream of the host operator's tank-battery or heater-treater discharge flange under a Surface Fluid-Tolling or Behind-the-Meter Busbar structure—keeping 0.0% wellbore working interest and zero P&A/ARO liability on The Beachwood Helix Corporation balance sheet while quarantining Track 02 hardware/compute economics from Track 01 bulk PDP well underwriting.",
+  "architecture_note": "Four counterparty-blind Track 02 reference specifications (three <= 24-month clearing pathways plus one thermodynamic disqualifier) published by The Beachwood Helix Corporation for Turn-1 verification on commercialization.html. Every Track 02 deployment stops strictly downstream of the host operator's tank-battery or heater-treater discharge flange under a Surface Fluid-Tolling or Behind-the-Meter Busbar structure, keeping 0.0% wellbore working interest and zero P&A/ARO liability on The Beachwood Helix Corporation balance sheet while quarantining Track 02 hardware/compute economics from Track 01 bulk PDP well underwriting.",
   "deterministic_closure_formula": {
     "annual_net_units": "round(daily_or_busbar_capacity * annual_hours_or_days * capacity_factor, 2)",
     "net_unit_margin_usd": "round(gross_realized_value_per_unit_usd - variable_opex_and_host_toll_per_unit_usd, 4)",
@@ -115,7 +115,7 @@
       "name": "Waxy-Crude Dewaxing & LACT Specification-Uplift Slipstream Skid",
       "engagement_mapping": "05_surface_tolling_25k",
       "pathway_class": "paraffin_lact_slipstream",
-      "feed_summary": "400 BOPD high-pour-point waxy crude slipstream conditioned via low-temperature phase-selective crystallization skid—producing dry solid paraffin totes for industrial FOB sale while eliminating host LACT paraffin/BS&W deducts and hot-oiler cycles.",
+      "feed_summary": "400 BOPD high-pour-point waxy crude slipstream conditioned via low-temperature phase-selective crystallization skid, producing dry solid paraffin totes for industrial FOB sale while eliminating host LACT paraffin/BS&W deducts and hot-oiler cycles.",
       "flange_boundary": {
         "custody_transfer_point": "Downstream of host sales-tank recirculation flange ahead of LACT custody meter (automated fail-closed bypass)",
         "upstream_wi_pct": 0.0,

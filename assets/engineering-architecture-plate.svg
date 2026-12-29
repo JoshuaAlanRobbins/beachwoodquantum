@@ -109,7 +109,7 @@
 
   <!-- BOTTOM-LEFT: 2D STRATIGRAPHIC CROSS-SECTION A-A' -->
   <rect x="34" y="344" width="270" height="174" rx="2" fill="#0f1519" stroke="#2f414b" stroke-width="1" />
-  <text x="46" y="362" fill="#58b8a6" font-size="8.6" font-weight="700" letter-spacing="0.7" class="f-mono">02 · STRATIGRAPHIC SECTION (A–A&apos;)</text>
+  <text x="46" y="362" fill="#58b8a6" font-size="8.6" font-weight="700" letter-spacing="0.7" class="f-mono">02 · STRATIGRAPHIC SECTION (A-A&apos;)</text>
   <line x1="46" y1="368" x2="292" y2="368" stroke="#223038" stroke-width="0.8" />
   <g stroke="#1d2a32" stroke-width="0.7">
     <line x1="52" y1="392" x2="290" y2="392" /><line x1="52" y1="422" x2="290" y2="422" />
@@ -133,7 +133,7 @@
 
   <!-- BOTTOM-CENTER: HELIX PV10-PV40 CLEARING ENVELOPE (ZERO LABEL OVERLAP) -->
   <rect x="316" y="344" width="270" height="174" rx="2" fill="#0f1519" stroke="#2f414b" stroke-width="1" />
-  <text x="328" y="362" fill="#cfa75f" font-size="8.6" font-weight="700" letter-spacing="0.7" class="f-mono">03 · HELIX PV10–PV40 CLEARING CURVE</text>
+  <text x="328" y="362" fill="#cfa75f" font-size="8.6" font-weight="700" letter-spacing="0.7" class="f-mono">03 · HELIX PV10 to PV40 CLEARING CURVE</text>
   <line x1="328" y1="368" x2="574" y2="368" stroke="#223038" stroke-width="0.8" />
   <line x1="354" y1="380" x2="354" y2="492" stroke="#415662" stroke-width="1" />
   <line x1="354" y1="492" x2="568" y2="492" stroke="#415662" stroke-width="1" />
@@ -165,11 +165,11 @@
 
   <rect x="626" y="248" width="340" height="48" rx="2" fill="#132125" stroke="#58b8a6" stroke-width="1" />
   <text x="638" y="266" fill="#58b8a6" font-size="8.6" font-weight="700" class="f-mono">INDEX 01 • ACTIVE COMMERCIAL</text>
-  <text x="638" y="284" fill="#f3f1ea" font-size="10.8" font-weight="700" class="f-sans">Beachwood Helix Corp. (PV10–PV40 Clearing)</text>
+  <text x="638" y="284" fill="#f3f1ea" font-size="10.8" font-weight="700" class="f-sans">The Beachwood Helix Corporation (PV10 to PV40)</text>
 
   <rect x="626" y="304" width="340" height="48" rx="2" fill="#132125" stroke="#58b8a6" stroke-width="1" />
   <text x="638" y="322" fill="#58b8a6" font-size="8.6" font-weight="700" class="f-mono">INDEX 03 • ACTIVE COMMERCIAL</text>
-  <text x="638" y="340" fill="#f3f1ea" font-size="10.8" font-weight="700" class="f-sans">Beachwood Systems — GEM (515,000+ APIs)</text>
+  <text x="638" y="340" fill="#f3f1ea" font-size="10.8" font-weight="700" class="f-sans">Beachwood Systems: GEM (515,000+ APIs)</text>
 
   <line x1="626" y1="364" x2="966" y2="364" stroke="#cfa75f" stroke-width="1.1" stroke-dasharray="4 3" />
   <rect x="706" y="356" width="180" height="16" fill="#131b20" />
@@ -186,7 +186,7 @@
   <rect x="626" y="488" width="340" height="20" rx="2" fill="#10181c" stroke="#2c3a43" stroke-width="0.9" />
   <text x="796" y="501" text-anchor="middle" fill="#58b8a6" font-size="8.2" font-weight="700" class="f-mono">0 COMMERCIAL EPISTEMIC BLEED HITS • CI ENFORCED</text>
 
-  <text x="30" y="549" fill="#9eb2bc" font-size="9.2" font-weight="700" letter-spacing="0.9" class="f-mono">INDEX 01–04</text>
+  <text x="30" y="549" fill="#9eb2bc" font-size="9.2" font-weight="700" letter-spacing="0.9" class="f-mono">INDEX 01-04</text>
   <line x1="120" y1="539" x2="120" y2="553" stroke="#2c3a43" stroke-width="1" />
   <rect x="132" y="539" width="76" height="14" rx="1.5" fill="#152c2a" stroke="#58b8a6" stroke-width="0.8" />
   <text x="170" y="549" text-anchor="middle" fill="#58b8a6" font-size="8.2" font-weight="700" class="f-mono">ZERO THEATER</text>

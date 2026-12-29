@@ -1,4 +1,4 @@
-# Security, Anti-Impersonation & Clean-Data Policy — The Beachwood Helix Corporation
+# Security, Anti-Impersonation & Clean-Data Policy | The Beachwood Helix Corporation
 # Canonical domain: https://beachwoodquantum.com/
 # Official correspondence aliases: desk@beachwoodquantum.com, qhr@beachwoodquantum.com, foundation@beachwoodquantum.com
 # Payment data policy: Zero third-party card processing or payment credentials are housed on beachwoodquantum.com.

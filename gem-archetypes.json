@@ -3,7 +3,7 @@
   "well_file_schema": "https://beachwoodquantum.com/gem-schema.json",
   "schema_version": "1.6.0",
   "last_verified": "2026-12-17",
-  "architecture_note": "Four anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client engagements evaluate target packages across 515,000+ addressable Lower 48 APIs via live regulatory feeds (WellDatabase partnership since 2018), ComboCurve reserve-engineering workflows, U.S. EIA monthly commodity strips, and verified first-party field BOM quotes—never duplicated stale production warehouses and never a 515k-row public bulk download.",
+  "architecture_note": "Four anonymized, counterparty-blind reference well files demonstrating Beachwood Systems' stateless GEM pricing overlay. Real client engagements evaluate target packages across 515,000+ addressable Lower 48 APIs via live regulatory feeds (WellDatabase partnership since 2018), ComboCurve reserve-engineering workflows, U.S. EIA monthly commodity strips, and verified first-party field BOM quotes, never duplicated stale production warehouses and never a 515k-row public bulk download.",
   "origin_and_four_silo_unification": {
     "catalyst": "Originated in Oklahoma City across private-equity-backed STACK asset cycles where Geology and Engineering did not speak the same language, and Land and Legal sat outside the technical conversation entirely. As PE teams repeatedly built and flipped assets, newly capitalized industry insiders needed to understand the full upstream machine at once.",
     "why_gamified": "Explain in money (PV10-PV40 clearing math, first-party BOM, >75% NRI / Operated WI velocity) and explain in pictures (living API well files, 60-month recovery curves, and next-generation visual field-gauger workstations) so every stakeholder sees how disciplined capital cycles compound.",
@@ -15,7 +15,7 @@
     }
   },
   "stage1_formula": {
-    "scope_disclaimer": "Stage 1 computes an undiscounted flat-rate payout-speed screen (30.4 days/mo, zero decline; HX-12 <=12m / HX-24 12-24m / HX-60 24-60m Core / RBL-Paced Window / HX-NC >60m or negative NOI, distinct from Stage 2 DCF IRR). Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories—not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications. Full Stage 2 underwriting (Engagement 02, $5,000 / 48-hr Standardized GEM Verification Run & Clearing Report) runs ComboCurve decline-curve DCF (Di, b, Dmin) under conservative $65-$70/bbl RBL bank decks, certifying true DCF PVxx IRR (where PV39.2 = 39.2% annual IRR at 29.8 mo payout on the 50 BOPD benchmark, while <=12 mo HX-12 workovers exceed 100%+ IRR), plus WI/NRI splits, Waha/basin gas basis & NGL shrink deducts, SWD contracts, and P&A/ARO schedules.",
+    "scope_disclaimer": "Stage 1 computes an undiscounted flat-rate payout-speed screen (30.4 days/mo, zero decline; HX-12 <=12m / HX-24 12-24m / HX-60 24-60m Core / RBL-Paced Window / HX-NC >60m or negative NOI, distinct from Stage 2 DCF IRR). Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories, not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications. Full Stage 2 underwriting (Engagement 02, $5,000 fixed Standardized GEM Verification Run & Clearing Report) runs ComboCurve decline-curve DCF (Di, b, Dmin) under conservative $65-$70/bbl RBL bank decks, certifying true DCF PVxx IRR (where PV39.2 = 39.2% annual IRR at 29.8 mo payout on the 50 BOPD benchmark, while <=12 mo HX-12 workovers exceed 100%+ IRR), plus WI/NRI splits, Waha/basin gas basis & NGL shrink deducts, SWD contracts, and P&A/ARO schedules.",
     "dcf_timing_convention": "Start-of-month effective annual decline q_m = (1 - 0.10)^((m - 1) / 12) with end-of-month effective annual discounting (1 + r)^(-m / 12), constant monthly LOE, 120-month horizon (uniform across all 4 archetypes and the 50 Gross BOPD closed benchmark).",
     "monthly_net_revenue_pre_loe_usd": "(net_bopd * 30.4 * realized_wti_usd_bbl) + (net_mcfd * 30.4 * realized_gas_usd_mcf)",
     "monthly_noi_usd": "monthly_net_revenue_pre_loe_usd - monthly_loe_swd_taxes_usd",
@@ -27,7 +27,7 @@
     "regulatory_source_partner": "WellDatabase (partnered since 2018 for public U.S. regulatory well and production lineage; corroborated via 2021 Newswire.com releases)",
     "engineering_validation_partner": "ComboCurve (reserve and decline-curve engineering workflow)",
     "commodity_basis": "U.S. EIA monthly commodity strip and regional differentials",
-    "warehousing_model": "Stateless bring-your-own-data (BYOD) pricing overlay — zero stale database duplication"
+    "warehousing_model": "Stateless bring-your-own-data (BYOD) pricing overlay: zero stale database duplication"
   },
   "archetypes": [
     {
@@ -54,7 +54,7 @@
       "ownership_and_governance": {
         "operated_control": true,
         "nri_above_75_leverage_rule": "80.0% NRI (+5.0 pts above 75% baseline) paired with 100% Operated WI removes outside non-op AFE approval lag on surface heater installation.",
-        "uneconomic_feature_screen": "PASS — standard oil-emulsion separation; zero uneconomic high-volume trucked-water drag."
+        "uneconomic_feature_screen": "PASS: standard oil-emulsion separation; zero uneconomic high-volume trucked-water drag."
       },
       "first_party_bom": [
         {
@@ -86,7 +86,7 @@
         "legacy_label": "Beta One (Helix 37-40)"
       },
       "stage2_blueprint_scope": [
-        "ComboCurve decline-curve DCF (Di, b, Dmin) & economic limit audit",
+        "ComboCurve decline-curve DCF (Di, b, Dmin) & economic limit tie-out",
         "24-month trailing LOS, check-stub reconciliation & WI/NRI title deck",
         "Surface emulsion/BS&W test, fixed vs. variable LOE/SWD split & P&A/ARO schedule"
       ],
@@ -97,7 +97,7 @@
         "monthly_noi_usd": -2282.4,
         "sixty_month_net_surplus_usd": -672944.0,
         "opportunity_status": "non_clearing_negative_value",
-        "note": "Demonstrates how deferred surface separation and fixed monthly LOE drive an unmanaged well into negative net value—mirroring real multi-county Power BI liability tails."
+        "note": "Demonstrates how deferred surface separation and fixed monthly LOE drive an unmanaged well into negative net value, mirroring real multi-county Power BI liability tails."
       },
       "clearing_gates": {
         "gate_01_3d_price_lock": "VERIFIED",
@@ -135,7 +135,7 @@
       "ownership_and_governance": {
         "operated_control": true,
         "nri_above_75_leverage_rule": "78.0% NRI (+3.0 pts above 75% baseline) paired with 100% Operated WI enables immediate pulling-unit mobilization without non-op ballot lag.",
-        "uneconomic_feature_screen": "PASS — standard rod/tubing mechanical reconnect; normal water cut without uneconomic 20,000+ BWPM trucking drag."
+        "uneconomic_feature_screen": "PASS: standard rod/tubing mechanical reconnect; normal water cut without uneconomic 20,000+ BWPM trucking drag."
       },
       "first_party_bom": [
         {
@@ -169,7 +169,7 @@
       "stage2_blueprint_scope": [
         "ComboCurve decline-curve DCF & post-workover flush-production normalization",
         "Gas/NGL shrink, BTU factor & gathering/processing deduct verification",
-        "Tubing/casing mechanical integrity test (MIT), WI/NRI audit & P&A/ARO schedule"
+        "Tubing/casing mechanical integrity test (MIT), WI/NRI tie-out & P&A/ARO schedule"
       ],
       "unmanaged_stress_case": {
         "net_bopd": 2.5,
@@ -216,7 +216,7 @@
       "ownership_and_governance": {
         "operated_control": true,
         "nri_above_75_leverage_rule": "80.0% NRI (+5.0 pts above 75% baseline) with 100% Operated WI keeps fixed LOE ratio at 30.5% and preserves +27.9% 10-yr decline IRR.",
-        "uneconomic_feature_screen": "PASS — low-cost swab revival with $6,500/mo fixed LOE; Stage 2 verifies full cluster P&A/ARO liability."
+        "uneconomic_feature_screen": "PASS: low-cost swab revival with $6,500/mo fixed LOE; Stage 2 verifies full cluster P&A/ARO liability."
       },
       "first_party_bom": [
         {
@@ -248,8 +248,8 @@
         "legacy_label": "RBL Bank Grade (Helix 15-24)"
       },
       "stage2_blueprint_scope": [
-        "ComboCurve terminal decline & economic-limit audit across full stripper cluster",
-        "Explicit well-by-well P&A / ARO plugging schedule & state bonding audit",
+        "ComboCurve terminal decline & economic-limit tie-out across full stripper cluster",
+        "Explicit well-by-well P&A / ARO plugging schedule & state bonding tie-out",
         "Lease held-by-production (HBP) title verification & NRI revenue deck"
       ],
       "unmanaged_stress_case": {
@@ -297,7 +297,7 @@
       "ownership_and_governance": {
         "operated_control": true,
         "nri_above_75_leverage_rule": "75.0% NRI baseline paired with 100% Operated WI delivers immediate cash-flowing portfolio anchor scale without non-op AFE delays.",
-        "uneconomic_feature_screen": "PASS — piped/normal SWD handling; zero uneconomic trucked-water drag."
+        "uneconomic_feature_screen": "PASS: piped/normal SWD handling; zero uneconomic trucked-water drag."
       },
       "first_party_bom": [
         {
@@ -330,8 +330,8 @@
       },
       "stage2_blueprint_scope": [
         "ComboCurve hyperbolic/exponential decline DCF under conservative $65-$70 RBL bank strip",
-        "Gas/NGL gathering, processing, transportation (GPT) & LACT custody-transfer audit",
-        "Full JOA/PSA operatorship transfer, WI/NRI division-order audit & P&A/ARO schedule"
+        "Gas/NGL gathering, processing, transportation (GPT) & LACT custody-transfer tie-out",
+        "Full JOA/PSA operatorship transfer, WI/NRI division-order tie-out & P&A/ARO schedule"
       ],
       "unmanaged_stress_case": {
         "net_bopd": 10.0,
@@ -395,8 +395,8 @@
         "listing_pct_of_10yr_pv10": 53.5
       }
     ],
-    "ownership_and_governance_rule": "At a fixed gross well acquisition price ($/gross BOPD seller basis), NRI above 75% yields ~2.0x-2.14x linear operating leverage on 60-month net surplus because 100% WI absorbs fixed LOE; at constant $/net BOPD pricing, pure fixed-LOE operating leverage is ~1.27x. In both pricing regimes, pairing >75% NRI with Operated WI control removes non-technical outside AFE/ballot approval lag—a deterministic zero-friction reinvestment formula shows shortening cycles from 38.6 mo (75% NRI + 6m lag) to 27.5 mo (85% NRI + 0m lag) compounds 60-month capital velocity from 2.94x to 4.53x (pre-tax, pre-G&A).",
-    "uneconomic_feature_disqualifier": "Extreme non-productive operating drag—such as 20,000+ bbl/month trucked saltwater ($50,000-$70,000/mo at $2.50-$3.50/bbl)—erases 72%-101% of Monthly NOI at $75 WTI (67%-94% at $80 WTI; 78%-109% at $70 WTI) and flags the asset non-clearing."
+    "ownership_and_governance_rule": "At a fixed gross well acquisition price ($/gross BOPD seller basis), NRI above 75% yields ~2.0x-2.14x linear operating leverage on 60-month net surplus because 100% WI absorbs fixed LOE; at constant $/net BOPD pricing, pure fixed-LOE operating leverage is ~1.27x. In both pricing regimes, pairing >75% NRI with Operated WI control removes non-technical outside AFE/ballot approval lag, a deterministic zero-friction reinvestment formula shows shortening cycles from 38.6 mo (75% NRI + 6m lag) to 27.5 mo (85% NRI + 0m lag) compounds 60-month capital velocity from 2.94x to 4.53x (pre-tax, pre-G&A).",
+    "uneconomic_feature_disqualifier": "Extreme non-productive operating drag (such as 20,000+ bbl/month trucked saltwater at $50,000-$70,000/mo or $2.50-$3.50/bbl) erases 72%-101% of Monthly NOI at $75 WTI (67%-94% at $80 WTI; 78%-109% at $70 WTI) and flags the asset non-clearing."
   },
   "commercial_handoff": {
     "standalone_sow_url": "https://beachwoodquantum.com/sow.html",

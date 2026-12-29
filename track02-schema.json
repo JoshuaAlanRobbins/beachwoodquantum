@@ -28,7 +28,7 @@
       "enum": [
         "track02_industrial_verification"
       ],
-      "description": "Strict epistemic separation: Track 02 specifications model flange-downstream industrial skids, swap-pods, and behind-the-meter busbars—never substituted for Track 01 unenhanced bulk PDP wellhead underwriting (index.html / gem.html)."
+      "description": "Strict epistemic separation: Track 02 specifications model flange-downstream industrial skids, swap-pods, and behind-the-meter busbars, never substituted for Track 01 unenhanced bulk PDP wellhead underwriting (index.html / gem.html)."
     },
     "spec_id": {
       "type": "string",

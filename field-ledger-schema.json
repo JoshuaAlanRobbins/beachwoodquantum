@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://beachwoodquantum.com/field-ledger-schema.json",
-  "title": "Energy For Everyone — The Field SLM Primary Record & Ledger Schema",
+  "title": "Energy For Everyone: The Field SLM Primary Record & Ledger Schema",
   "description": "Strict Draft 2020-12 JSON Schema for The Beachwood Helix Corporation's Field SLM primary record ledger (field-ledger.json), enforcing 1:1 Direct Dispatch parity with ledger.html and strict epistemic separation from Index 02 Horizon R&D.",
   "type": "object",
   "additionalProperties": false,

@@ -6,7 +6,7 @@
   "last_verified": "2026-12-29",
   "publication": {
     "id": "slmefe",
-    "title": "Energy For Everyone — The Field SLM",
+    "title": "Energy For Everyone: The Field SLM",
     "subtitle": "A Specific Language Model of Verified Energy Invariants",
     "publisher": "The Beachwood Helix Corporation",
     "author": "Joshua Alan Robbins",
@@ -18,8 +18,8 @@
   },
   "reference_key": {
     "provenance_date": "2026-12-14",
-    "provenance_note": "From the handwritten field notes of Joshua Alan Robbins (December 14, 2026 — Annapolis, Maryland).",
-    "title": "Field [SLM] Reference Key — 6 Verified Definitions",
+    "provenance_note": "From the handwritten field notes of Joshua Alan Robbins (December 14, 2026, Annapolis, Maryland).",
+    "title": "Field [SLM] Reference Key: 6 Verified Definitions",
     "html_anchor": "https://beachwoodquantum.com/ledger.html#reference-key",
     "terms": [
       {
@@ -35,7 +35,7 @@
       {
         "id": "parasitic-drag",
         "term": "Parasitic Drag",
-        "definition": "Energy, compute, water, or capital consumed internally just to keep the system running before net useful output reaches the consumer or grid—always subtracted upfront, never buried in footnotes."
+        "definition": "Energy, compute, water, or capital consumed internally just to keep the system running before net useful output reaches the consumer or grid; always subtracted upfront, never buried in footnotes."
       },
       {
         "id": "metered-reality-vs-reported-variance",
@@ -45,7 +45,7 @@
       {
         "id": "settlement-boundary",
         "term": "Settlement Boundary",
-        "definition": "The exact point in time, physical custody, and currency where delivery completes and payment liability clears—with zero trailing narrative obligations."
+        "definition": "The exact point in time, physical custody, and currency where delivery completes and payment liability clears, with zero trailing narrative obligations."
       },
       {
         "id": "direct-dispatch",

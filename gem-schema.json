@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://beachwoodquantum.com/gem-schema.json",
-  "title": "GEM Living API Well File — Stateless B2A Pricing & Clearing Contract",
-  "description": "Canonical JSON Schema for a Beachwood Systems GEM Living API Well File. Born out of Oklahoma City / STACK private-equity asset cycles to unify four disconnected upstream silos—Geology, Engineering, Land, and Legal—into one common language (money and pictures). GEM operates as a stateless, zero-stagnation pricing and clearing overlay across 515,000+ addressable Lower 48 APIs validated against WellDatabase (public regulatory filings since 2018), ComboCurve (decline-curve engineering), and EIA monthly commodity pricing—grading assets onto The Helix Price Guide (PV10-PV40).",
+  "title": "GEM Living API Well File: Stateless B2A Pricing & Clearing Contract",
+  "description": "Canonical JSON Schema for a Beachwood Systems GEM Living API Well File. Born out of Oklahoma City / STACK private-equity asset cycles to unify four disconnected upstream silos (Geology, Engineering, Land, and Legal) into one common language (money and pictures). GEM operates as a stateless, zero-stagnation pricing and clearing overlay across 515,000+ addressable Lower 48 APIs validated against WellDatabase (public regulatory filings since 2018), ComboCurve (decline-curve engineering), and EIA monthly commodity pricing, grading assets onto The Helix Price Guide (PV10-PV40).",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -29,7 +29,7 @@
       "enum": [
         "commercial_bankable"
       ],
-      "description": "Strict epistemic boundary: all GEM well files used in client underwriting rest exclusively on physical rock economics, regulatory filings, and first-party vendor BOM quotes—never on unvalidated Horizon R&D (spec.html)."
+      "description": "Strict epistemic boundary: all GEM well files used in client underwriting rest exclusively on physical rock economics, regulatory filings, and first-party vendor BOM quotes, never on unvalidated Horizon R&D (spec.html)."
     },
     "asset_id": {
       "type": "string",
@@ -183,7 +183,7 @@
     "stage1_outputs": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Stage 1 flat-rate indicative payout screen (30.4 days/mo, zero decline) mapped onto internal commercial payout-velocity bands HX-12 (<=12m), HX-24 (12-24m), HX-60 (24-60m Core / RBL-Paced Window), and HX-NC (>60m or negative NOI). Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories—not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications. Stage 2 (Engagement 02, 48-hr Standardized GEM Verification Run & Clearing Report) executes full ComboCurve decline-curve DCF, WI/NRI split, gas/NGL shrink, and P&A/ARO.",
+      "description": "Stage 1 flat-rate indicative payout screen (30.4 days/mo, zero decline) mapped onto internal commercial payout-velocity bands HX-12 (<=12m), HX-24 (12-24m), HX-60 (24-60m Core / RBL-Paced Window), and HX-NC (>60m or negative NOI). Helix clearing bands (HX-12 / HX-24 / HX-60 / HX-NC) are internal commercial payout-velocity screening categories, not NRSRO credit ratings, securities ratings, RBL borrowing-base determinations, or Texas P.E. / SPE-PRMS reserve certifications. Stage 2 (Engagement 02, fixed-scope Standardized GEM Verification Run & Clearing Report) executes full ComboCurve decline-curve DCF, WI/NRI split, gas/NGL shrink, and P&A/ARO.",
       "required": [
         "total_capital_basis_usd",
         "monthly_net_revenue_pre_loe_usd",
@@ -296,7 +296,7 @@
       "items": {
         "type": "string"
       },
-      "description": "Full decline-curve & LOS/AFE/JOA tie-out, WI/NRI, gas/NGL gathering, SWD, and P&A/ARO adjustments executed in Engagement 02 ($5,000 / 48-hr Standardized GEM Verification Run & Clearing Report)."
+      "description": "Full decline-curve & LOS/AFE/JOA tie-out, WI/NRI, gas/NGL gathering, SWD, and P&A/ARO adjustments executed in Engagement 02 ($5,000 fixed Standardized GEM Verification Run & Clearing Report)."
     },
     "clearing_gates": {
       "type": "object",
